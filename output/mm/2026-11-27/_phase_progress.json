@@ -1,7 +1,7 @@
 {
   "phase": "P4_person_enrichment",
   "started_at": "2026-11-28T18:30:00",
-  "last_updated": "2026-11-29T01:50:00",
+  "last_updated": "2026-11-29T08:05:00",
   "completed": [
     "MM-PERSON-000001",
     "MM-PERSON-000010",
@@ -32,7 +32,32 @@
     "MM-PERSON-000026",
     "MM-PERSON-000025",
     "MM-PERSON-000030",
-    "MM-PERSON-000032"
+    "MM-PERSON-000032",
+    "MM-PERSON-000052",
+    "MM-PERSON-000058",
+    "MM-PERSON-000054",
+    "MM-PERSON-000053",
+    "MM-PERSON-000034",
+    "MM-PERSON-000031",
+    "MM-PERSON-000024",
+    "MM-PERSON-000062",
+    "MM-PERSON-000217",
+    "MM-PERSON-000069",
+    "MM-PERSON-000072",
+    "MM-PERSON-000391",
+    "MM-PERSON-000221",
+    "MM-PERSON-000059",
+    "MM-PERSON-000065",
+    "MM-PERSON-000115",
+    "MM-PERSON-000279",
+    "MM-PERSON-000216",
+    "MM-PERSON-000461",
+    "MM-PERSON-000435",
+    "MM-PERSON-000458",
+    "MM-PERSON-000464",
+    "MM-PERSON-000474",
+    "MM-PERSON-000470",
+    "MM-PERSON-000475"
   ],
   "remaining": [
     "MM-PERSON-000001",
@@ -96,7 +121,6 @@
     "MM-PERSON-000476",
     "MM-PERSON-000478",
     "MM-PERSON-000514",
-    "MM-PERSON-000571",
     "MM-PERSON-000576",
     "MM-PERSON-000581",
     "MM-PERSON-000595",
@@ -233,18 +257,20 @@
     "MM-PERSON-000847"
   ],
   "current": [
-    "MM-PERSON-000031",
-    "MM-PERSON-000034",
-    "MM-PERSON-000052",
-    "MM-PERSON-000053",
-    "MM-PERSON-000054",
-    "MM-PERSON-000058",
-    "MM-PERSON-000024",
-    "MM-PERSON-000059",
-    "MM-PERSON-000062",
-    "MM-PERSON-000065"
+    "MM-PERSON-000467",
+    "MM-PERSON-000468",
+    "MM-PERSON-000469",
+    "MM-PERSON-000476",
+    "MM-PERSON-000478",
+    "MM-PERSON-000576",
+    "MM-PERSON-000581",
+    "MM-PERSON-000595",
+    "MM-PERSON-000603",
+    "MM-PERSON-000606"
   ],
   "failed": [],
-  "failed_reason": {},
+  "failed_reason": {
+    "MM-PERSON-000216": "1301 mid-run; retry ultra-minimal + write-early"
+  },
   "note": "P4 trim list confirmed by user: 196 persons (A 87 + B 109) from 481 linked key_people. Rolling 10-concurrent subagents, one person each. P3 completed 138 orgs archived (see git history). Loop bookkeeping: generate_name_index only; resolve_ids deferred to guarded end-of-P4 step (org related_entities backfill hazard documented in _RECOVERY_NOTES.md). Trim lists persisted at _tmp/p4_dispatch_table.json."
 }
