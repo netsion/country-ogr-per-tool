@@ -111,7 +111,7 @@ PERSON_TOP_STRICT_ALLOW = PERSON_TOP_FIELDS | {'org_ids', 'name_ko'}
 KP_FIELDS = {'person_id', 'name', 'name_en', 'title', 'title_description', 'description', 'source'}
 RELATED_FIELDS = {'org_id', 'org_name', 'org_type', 'org_description', 'relationship_type'}
 REL_FIELDS = {'person_id', 'person_name', 'relationship_type', 'description', 'source', 'name', 'corroborating_sources', 'relationship', 'notes', 'org_id', 'description_note', 'related_person_id'}
-WORK_FIELDS = {'organization', 'org_id', 'position', 'start_date', 'end_date', 'description', 'source', 'is_current', 'note', 'notes', 'corroborating_sources', 'position_en', 'end_date_note', 'start_date_note', 'location', 'org_name_note', 'rank_note', 'title_en', 'position_th'}
+WORK_FIELDS = {'organization', 'org_id', 'position', 'start_date', 'end_date', 'description', 'source', 'is_current', 'note', 'notes', 'corroborating_sources', 'position_en', 'end_date_note', 'start_date_note', 'location', 'org_name_note', 'org_id_note', 'rank_note', 'title_en', 'position_th', 'organization_th', 'start_year', 'end_year'}
 EDU_FIELDS = {'institution', 'degree', 'field', 'start_date', 'end_date', 'description', 'source', 'country', 'level', 'note', 'notes', 'degree_zh', 'end_year', 'start_year', 'location', 'source_note', 'institution_zh', 'institution_en', 'period', 'honors', 'credential'}
 
 # Map schema def names to convenient aliases
