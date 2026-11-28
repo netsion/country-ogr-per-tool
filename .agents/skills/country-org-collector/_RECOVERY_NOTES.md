@@ -91,3 +91,13 @@
   把已合并 ID 继续写进索引，导致后续 resolve_ids 引用废弃 ID）
 - 人物计数器双键统一：`person_counters.MM` 与 `MM-PERSON` 均 = 847
   （generate_profiles 使用前者、resolve_ids 使用后者，必须同步）
+
+## P4 期间错配处置（2026-11-28）
+- 000571 幽灵重复（空名注册条目重复 000072 钦貌易）→ 合并墓碑
+  `merged_into_MM-PERSON-000072`，GOV-001 引用改绑，队列 196→195
+- 000483 身份错配：早期派发把「佐佐蕾 (Zaw Zaw Lay，体育记者/IOC 新闻委员会)」
+  错配到 000483，而该 ID 合法归属「吴丹温绥 (U Than Win Swe，IGE 集团 CEO，
+  CORP-008 key_people)」。采集结果为 20+ 轮检索零命中的最小骨架，agent 在
+  notes 标记后主会话核实：Zaw Zaw Lay 不在 person_list/195 队列 →
+  删除错误档案，注册表/person_list 保持吴丹温绥不动（C 档本轮不采集），
+  重建索引清除污染键。教训：派发前 person_id↔name 必须对 person_list 复核
