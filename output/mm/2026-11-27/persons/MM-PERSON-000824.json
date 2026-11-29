@@ -58,7 +58,7 @@
       "official_website",
       "web_search"
     ],
-    "notes": "P4 人物画像限源采集（2026-11-28）。本次限源清单仅允许 Wikidata API、MOGE 官网（moge.com.mm）、能源部官方公告页与 Wikipedia；新闻媒体页面一律未采集（「新闻来源未采集」合规降级）。实际读取来源：Wikidata Q16931764（MOGE 组织条目，确认 org 绑定与 1963 年成立、总部内比都）、Wikidata 英/缅文同名检索（确认本人无独立条目，Q4821898/Q132201846/Q19739386 等同名者逐一排除）、英文维基 MOGE 条目（2023 年 1 月美制裁 MOGE 官员、2023-10-31 美英加协同制裁、2022-02 欧盟制裁等背景）、缅文维基 MOGE 条目（缅文组织名、负责人职衔 ဦးဆောင်ညွှန်ကြားရေးမှူး 与组织结构）、能源部官网 head_office/4（MOGE 董事总经理办公室职能）与 about_us/who_we_are（历任能源部长表：郭郭伦 2023-08-03 至今）。关键事实核验状态：①「昂敏任 MOGE 董事总经理」目前仅本库 Phase3 机构档案（orgs/MM-SOE-001.json key_people，与本 person_id 绑定，其外链证据为美国财政部 JY1233，属本次限源外）单一直接来源；英文维基仅确认 MOGE 官员被制裁的背景事实，未点名——不足双独立来源，已在 work_experience.note 与 position_note 中标注降级。②MOGE 官网 moge.com.mm 实测 502 不可达（http/https 均然），Wayback 无任何存档快照，官网管理层页未能采集。③缅文姓名拼写未能核实，见 name_note。④社媒检索无本人可确认账号，见 social_accounts_note。检索期间未遇平台内容过滤拦截（Bing 对缅文 site: 查询返回空结果一次，改用其他查询方式，未重试同一 URL）。",
+    "notes": "P4 人物画像限源采集（2026-11-28）。本次限源清单仅允许 Wikidata API、MOGE 官网（moge.com.mm）、能源部官方公告页与 Wikipedia；新闻媒体页面一律未采集（「新闻来源未采集」合规降级）。实际读取来源：Wikidata Q16931764（MOGE 组织条目，确认 org 绑定与 1963 年成立、总部内比都）、Wikidata 英/缅文同名检索（确认本人无独立条目，Q4821898/Q132201846/Q19739386 等同名者逐一排除）、英文维基 MOGE 条目（2023 年 1 月美制裁 MOGE 官员、2023-10-31 美英加协同制裁、2022-02 欧盟制裁等背景）、缅文维基 MOGE 条目（缅文组织名、负责人职衔 ဦးဆောင်ညွှန်ကြားရေးမှူး 与组织结构）、能源部官网 head_office/4（MOGE 董事总经理办公室职能）与 about_us/who_we_are（历任能源部长表：郭郭伦 2023-08-03 至今）。关键事实核验状态：①「昂敏任 MOGE 董事总经理」目前仅本库 Phase3 机构档案（orgs/MM-SOE-001.json key_people，与本 person_id 绑定，其外链证据为美国财政部 JY1233，属本次限源外）单一直接来源；英文维基仅确认 MOGE 官员被制裁的背景事实，未点名——不足双独立来源，已在 work_experience.note 与 position_note 中标注降级。②MOGE 官网 moge.com.mm 实测 502 不可达（http/https 均然），Wayback 无任何存档快照，官网管理层页未能采集。③缅文姓名拼写未能核实，见 name_note。④社媒检索无本人可确认账号，见 social_accounts_note。检索期间未遇平台内容过滤拦截（Bing 对缅文 site: 查询返回空结果一次，改用其他查询方式，未重试同一 URL）。 【2026-11-29 头像补弱：代理中断(1301)+多源无果，profile=null】",
     "quotes": [
       {
         "title": "Myanma Oil and Gas Enterprise (Q16931764) - Wikidata",
@@ -86,5 +86,6 @@
       }
     ],
     "completeness_score": 30
-  }
+  },
+  "profile_note": "头像补检终态（2026-11-29，P5 补强）：子代理检索穷尽 Wikidata（无本人实体/P18）、Wikimedia Commons、Wayback（Internet Archive 临时下线）、官媒站点（myawady/mdn/energy 新闻区）均无可合规回填直链，会话后段因平台内容过滤中断（1301）；profile 维持 null，P6 如获官方肖像可再补。"
 }

@@ -69,7 +69,7 @@
       "other"
     ],
     "completeness_score": 31,
-    "notes": "限源采集（Wikipedia/Wikidata、官方/准官方页、学术与百科类），新闻媒体报道页一律未抓取：新闻类信息（出生、教育、家庭、个人言论等）缺失，相关字段按铁律留空（合规降级，不算失败）。职务事实双源核验：规划司司长（2015年5月在任）＝MPRL E&P企业刊物Insight!第4期＋DFDL第二届缅甸油气大会议程；副董事总经理（2023年1月31日在任）＝美国财政部官方新闻稿jy1233＋百度百科MOGE词条。OFAC制裁记录仅财政部单一官方来源，已在字段中注明。关键发现：Wikidata无本人实体（wbsearchentities检索无果），英文/缅文维基百科均无本人条目，wikidata_qid留空；中文名「丹敏」取自库内注册（person_list.json、_name_index.json与orgs/MM-SOE-001.json关键人物表一致）。MOGE官网moge.com.mm经代理与直连均不可达（502/连接失败），未能获取管理层页面。社媒：facebook与linkedin站内检索各一次，无本人账号。OpenSanctions检索页遇反爬拦截一次，未重试；未遭遇内容过滤。",
+    "notes": "限源采集（Wikipedia/Wikidata、官方/准官方页、学术与百科类），新闻媒体报道页一律未抓取：新闻类信息（出生、教育、家庭、个人言论等）缺失，相关字段按铁律留空（合规降级，不算失败）。职务事实双源核验：规划司司长（2015年5月在任）＝MPRL E&P企业刊物Insight!第4期＋DFDL第二届缅甸油气大会议程；副董事总经理（2023年1月31日在任）＝美国财政部官方新闻稿jy1233＋百度百科MOGE词条。OFAC制裁记录仅财政部单一官方来源，已在字段中注明。关键发现：Wikidata无本人实体（wbsearchentities检索无果），英文/缅文维基百科均无本人条目，wikidata_qid留空；中文名「丹敏」取自库内注册（person_list.json、_name_index.json与orgs/MM-SOE-001.json关键人物表一致）。MOGE官网moge.com.mm经代理与直连均不可达（502/连接失败），未能获取管理层页面。社媒：facebook与linkedin站内检索各一次，无本人账号。OpenSanctions检索页遇反爬拦截一次，未重试；未遭遇内容过滤。 【2026-11-29 头像补弱：仅合影类图源+代理中断(1301)，无可核验单人像，profile=null】",
     "quotes": [
       {
         "title": "Treasury Sanctions Officials and Military-Affiliated Cronies in Burma (2023-01-31, U.S. Department of the Treasury)",
@@ -92,5 +92,6 @@
         "url": "https://en.wikipedia.org/wiki/Myanma_Oil_and_Gas_Enterprise"
       }
     ]
-  }
+  },
+  "profile_note": "头像补检终态（2026-11-29，P5 补强）：子代理检索发现的相关图片均为合影/全景图（无法逐人核验为本人），会话后段因平台内容过滤中断（1301）；无单人口像直链可合规回填，profile 维持 null。"
 }

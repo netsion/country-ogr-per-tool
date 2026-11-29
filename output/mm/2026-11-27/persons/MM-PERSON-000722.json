@@ -121,9 +121,9 @@
   "rank": "空军中将 (ဒုတိယဗိုလ်ချုပ်ကြီး / Lieutenant General)",
   "position_note": "2026年4月就任缅甸空军总司令；官方名录与维基百科对上任具体日期记载不一（国防服务博物馆名录记2026-04-20，英文维基百科列表记2026-04-10，BBC缅甸语报道日为2026-04-21），故归档为2026-04",
   "social_accounts_note": "社交媒体定向检索未发现可核实的本人账号。已按规范执行两个平台检索：「Tun Win Myanmar air force site:facebook.com」与「Tun Win site:linkedin.com Myanmar」，facebook结果均为航空资讯页/媒体报道页，linkedin结果均为缅甸同名平民人士（医生、工程师等），无任何账号可确认属于空军总司令敦温本人，故 social_accounts 保持为空",
-  "profile_note": "未找到可用肖像：英文维基百科指挥官列表对该人物使用占位图，缅文维基百科条目无配图，官方页面未获取到可引用的图片直链",
+  "profile_note": "已获取官方肖像直链：国防服务博物馆（dsmuseum.gov.mm）空军总司令名录页第16任（2026-04-20至今）条目配图，为本人着空军将官礼服官方标准照（683x1024 PNG，页面上紧跟「ဗိုလ်ချုပ်ကြီးထွန်းဝင်း」姓名标题与任职日期）。英文维基百科指挥官列表对该人物仍使用占位图（File:no image.png），缅文维基百科条目无配图，Wikidata 无本人实体故无 P18",
   "profile": {
-    "source_url": null,
+    "source_url": "https://dsmuseum.gov.mm/wp-content/uploads/2026/08/3-683x1024.png",
     "local_path": null,
     "minio_path": null
   },
@@ -136,8 +136,12 @@
       "official_website"
     ],
     "completeness_score": 52,
-    "notes": "限源补充采集完成。已核实关键事实（各≥2个独立来源）：现任空军总司令（英/缅文维基百科+国防服务博物馆官方名录+官方媒体）、缅文名「ထွန်းဝင်း」（缅文维基+国防服务博物馆）、约1970年出生（英文维基+缅文维基）、前任司令敦昂及2026年4月交接（维基百科+博物馆名录）、2025年11月起任空军参谋长（缅文维基+宣传部官方报道）、勃生空军基地司令（缅文维基+缅甸官方媒体MDN 2022年报道）。西部空军司令部司令与英国国防学院研修为单一直接来源（缅文维基，其引用官方媒体），已在字段note中注明。Wikidata无此人物实体（仅同名的国际象棋棋手与1944年生政客），wikidata_qid保持null；无中文维基条目，name_zh「敦温」采用数据集_name_index.json既有通行译名。履历中1993年入伍、早期飞行员经历等细节仅见于缅文维基，归入biography_summary不作结构化展开。合规声明：本次采集未抓取任何新闻媒体报道页作为事实来源，新闻来源未采集；引用均来自维基百科条目页、维基数据API及缅甸官方/准官方页面",
+    "notes": "限源补充采集完成。已核实关键事实（各≥2个独立来源）：现任空军总司令（英/缅文维基百科+国防服务博物馆官方名录+官方媒体）、缅文名「ထွန်းဝင်း」（缅文维基+国防服务博物馆）、约1970年出生（英文维基+缅文维基）、前任司令敦昂及2026年4月交接（维基百科+博物馆名录）、2025年11月起任空军参谋长（缅文维基+宣传部官方报道）、勃生空军基地司令（缅文维基+缅甸官方媒体MDN 2022年报道）。西部空军司令部司令与英国国防学院研修为单一直接来源（缅文维基，其引用官方媒体），已在字段note中注明。Wikidata无此人物实体（仅同名的国际象棋棋手与1944年生政客），wikidata_qid保持null；无中文维基条目，name_zh「敦温」采用数据集_name_index.json既有通行译名。履历中1993年入伍、早期飞行员经历等细节仅见于缅文维基，归入biography_summary不作结构化展开。合规声明：本次采集未抓取任何新闻媒体报道页作为事实来源，新闻来源未采集；引用均来自维基百科条目页、维基数据API及缅甸官方/准官方页面。【2026-11-29 头像补采】重新检索 Wikidata（仍无本人实体、无P18）、英/缅文维基百科（英文列表仍为占位图 File:no image.png、缅文条目无图）后，在国防服务博物馆官方空军总司令名录页（dsmuseum.gov.mm/air-force-b-1/）第16任条目发现本人官方礼服标准照，已回填 profile.source_url 为该图直链（uploads/2026/08/3-683x1024.png），curl 验证 HTTP 200、Content-Type image/png",
     "quotes": [
+      {
+        "title": "ဒုတိယကာကွယ်ရေးဦးစီးချုပ်(လေ)/ ကာကွယ်ရေးဦးစီးချုပ်(လေ) တာဝန်ထမ်းဆောင်ခဲ့သူများ - Defence Services Museum (肖像来源页)",
+        "url": "https://dsmuseum.gov.mm/wp-content/uploads/2026/08/3-683x1024.png"
+      },
       {
         "title": "Commander-in-Chief of the Myanmar Air Force - Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Commander-in-Chief_of_the_Myanmar_Air_Force"
