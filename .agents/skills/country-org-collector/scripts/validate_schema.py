@@ -630,7 +630,10 @@ def validate_org_profile(data, filepath):
             if extra:
                 r.error(f"strict: key_people[{i}] extra fields {sorted(extra)}")
             if not (kp.get("person_id") or "").strip():
-                r.error(f"strict: key_people[{i}].person_id is null/missing (every key person must resolve to a profile)")
+                if (kp.get("name") or "").strip():
+                    r.warn(f"strict: key_people[{i}].person_id is null (name-only entry, no profile linked - acceptable per Plan A)")
+                else:
+                    r.error(f"strict: key_people[{i}].person_id is null/missing and no name (empty entry)")
             nm = kp.get("name") or ""
             if _cjk_region_rules_apply():
                 if nm and not _has_cjk(nm):

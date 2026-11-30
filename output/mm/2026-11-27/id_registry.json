@@ -4363,12 +4363,6 @@
       "org_ids": []
     },
     {
-      "person_id": "MM-PERSON-000804",
-      "name_en": "Ngwe Lin（အောင်ငွေလင်း）",
-      "importance_level": "low",
-      "org_ids": []
-    },
-    {
       "person_id": "MM-PERSON-000805",
       "name_en": "Myint Naing",
       "importance_level": "low",
@@ -4461,12 +4455,6 @@
     {
       "person_id": "MM-PERSON-000820",
       "name_en": "奈觉林(Nai Kaung Lwin)",
-      "importance_level": "low",
-      "org_ids": []
-    },
-    {
-      "person_id": "MM-PERSON-000821",
-      "name_en": "奈散丁(Naing San Tin)",
       "importance_level": "low",
       "org_ids": []
     },
@@ -4629,20 +4617,36 @@
         "MM-GOV-008"
       ],
       "note": "联邦选举委员会委员，与电力与能源部长郭郭伦同名不同人"
-    },
-    {
-      "person_id": "MM-PERSON-000847",
-      "name": "吴佐佐（民航局局长）(ဦးဇော်ဇော် / U Zaw Zaw)",
-      "wikidata_qid": null,
-      "status": "listed",
-      "source_orgs": [
-        "MM-GOV-014"
-      ],
-      "note": "民航局局长，与企业家吴佐佐同名不同人"
     }
   ],
   "person_counters": {
     "MM": 847,
     "MM-PERSON": 847
-  }
+  },
+  "deprecated": [
+    {
+      "person_id": "MM-PERSON-000804",
+      "name_en": "Ngwe Lin（အောင်ငွေလင်း）",
+      "importance_level": "low",
+      "org_ids": [],
+      "status": "deprecated_skeleton"
+    },
+    {
+      "person_id": "MM-PERSON-000821",
+      "name_en": "奈散丁(Naing San Tin)",
+      "importance_level": "low",
+      "org_ids": [],
+      "status": "deprecated_skeleton"
+    },
+    {
+      "person_id": "MM-PERSON-000847",
+      "name": "吴佐佐（民航局局长）(ဦးဇော်ဇော် / U Zaw Zaw)",
+      "wikidata_qid": null,
+      "status": "deprecated_skeleton",
+      "source_orgs": [
+        "MM-GOV-014"
+      ],
+      "note": "民航局局长，与企业家吴佐佐同名不同人"
+    }
+  ]
 }
