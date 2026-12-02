@@ -1,0 +1,359 @@
+{
+  "org_id": "MR-MEDIA-005",
+  "basic_info": {
+    "name_original": "Cridem.org",
+    "name_zh": "克里代姆新闻网",
+    "name_en": "Cridem.org",
+    "aliases": [
+      "CRIDEM",
+      "Carrefour de la République Islamique DE Mauritanie",
+      "كريديم",
+      "Cridem新闻网 (Cridem)",
+      "克里代姆新闻网 (Cridem)",
+      "克里代姆新闻网 (Cridem.org)"
+    ],
+    "org_type": "MEDIA",
+    "org_subtype": "digital_media",
+    "country_iso3": "MRT",
+    "hq_country_iso3": "MRT",
+    "founded_date": "2004-02-01",
+    "website": "https://www.cridem.org/",
+    "wikidata_qid": "Q135973576"
+  },
+  "social_accounts": [
+    {
+      "platform": "facebook",
+      "account_name": "Cridem",
+      "url": "https://www.facebook.com/p/Cridem-100076856828479/",
+      "source": 6,
+      "source_note": "官方Facebook主页，页面定位努瓦克肖特Tevragh Zeïna区，约4.5万关注，联系邮箱cridem2014@gmail.com"
+    },
+    {
+      "platform": "twitter",
+      "account_name": "cridem_org",
+      "url": "https://x.com/cridem_org",
+      "source": 3,
+      "source_note": "官方X账号，2010年4月注册，约4900关注，推文逾6.7万条"
+    }
+  ],
+  "digital_assets": [
+    {
+      "name": "Cridem论坛子站",
+      "url": "http://forum.cridem.org/",
+      "description": "门户的论坛子域名，当前访问返回与主站一致的门户首页内容；该平台早期以侨民网络论坛社区起家，第三方站点目录（sur.ly等）至今仍以forum为其标签。",
+      "source": "official_website"
+    },
+    {
+      "name": "Cridem聚合供稿页面（L'info en continu）",
+      "url": "https://cridem.org/C_InfoCon.php",
+      "description": "24小时滚动新闻流页面，按时间序聚合AMI、Sahara Medias、Le Calame、Madar、RFI等多家来源的稿件，标注原文出处。",
+      "source": "official_website"
+    }
+  ],
+  "key_people": [
+    {
+      "person_id": null,
+      "name": "穆罕默德·努尔丁·赫卢瓦 (Mohamed Nourredine Kheloua, dit Claude K)",
+      "title": "创始人兼站长 (Fondateur et Webmaster)",
+      "title_description": "官网关于页署名「Fondateur : KHELOUA Claude, Nordin」；讣告媒体通用全名为Mohamed Nourredine Kheloua，绰号Claude K（皈依伊斯兰教前的教名Claude Nourredine Kheloua）。",
+      "description": "Cridem（Carrefour de la République Islamique DE Mauritanie）创始人及首任站长，同时运营其公司实体CRIDEM Communication SARL。2014年9月26日14时许在努瓦克肖特家中病逝，此前长期患病并曾在突尼斯住院。毛里塔尼亚业界悼念其「以娴熟、热忱与同行情谊服务新闻界」，认为其门户为国内众多媒体机构提供了媒体可见度；生前曾希望推出Cridem阿语版。官网关于页至今保留其创始人署名。"
+    },
+    {
+      "person_id": "MR-PERSON-000190",
+      "name": "巴巴卡尔·巴耶·恩迪亚耶 (Babacar Baye Ndiaye)",
+      "title": "站长/网站管理员 (Webmaster)，记者",
+      "title_description": "Cridem编辑部公告称其「自2014年起担任Cridem的webmaster」；RapideInfo称其为「Cridem网站自2014年以来的管理员」；CPJ称其为Cridem主编（editor-in-chief）；LinkedIn资料另显示其为毛里塔尼亚电视台记者。",
+      "description": "创始人病逝前数月已实际主持网站运营并在其身后接续至今。2018年8月8日因诽谤诉讼与 Taqadoum 出版人塞布特一同被捕（CPJ 原始案记；阿米娜塔·胡杜系2017-08-25另案传唤对象），拘押约一周后获暂时释放。2023年10月获毛里塔尼亚Cultura奖，2020年12月为泛非经济杂志榜单报道撰稿（Trust Magazine 署名作者，非入选者——P5 更正误读）。"
+    }
+  ],
+  "departments": [
+    {
+      "name": "健康与卫生 (Santé / Hygiène)",
+      "dept_id": "MR-MEDIA-005-DEPT-001",
+      "description": "门户一级新闻版块。"
+    },
+    {
+      "name": "综合政治 (Politique Générale)",
+      "dept_id": "MR-MEDIA-005-DEPT-002",
+      "description": "门户一级新闻版块。"
+    },
+    {
+      "name": "经济与金融 (Économie / Finance)",
+      "dept_id": "MR-MEDIA-005-DEPT-003",
+      "description": "门户一级新闻版块（栏目cat=16）。"
+    },
+    {
+      "name": "司法与民主 (Justice / Démocratie)",
+      "dept_id": "MR-MEDIA-005-DEPT-004",
+      "description": "门户一级新闻版块（栏目cat=11），下设三个子版块。"
+    },
+    {
+      "name": "人权与非政府组织 (Droits humains, ONG)",
+      "dept_id": "MR-MEDIA-005-DEPT-005",
+      "description": "司法与民主子版块。",
+      "parent_dept_id": "MR-MEDIA-005-DEPT-004"
+    },
+    {
+      "name": "社会保障与儿童 (Protection sociale, Enfance)",
+      "dept_id": "MR-MEDIA-005-DEPT-006",
+      "description": "司法与民主子版块。",
+      "parent_dept_id": "MR-MEDIA-005-DEPT-004"
+    },
+    {
+      "name": "公民社会与工会 (Société Civile, Syndicats)",
+      "dept_id": "MR-MEDIA-005-DEPT-007",
+      "description": "司法与民主子版块。",
+      "parent_dept_id": "MR-MEDIA-005-DEPT-004"
+    },
+    {
+      "name": "总统选举 (Élection Présidentielle)",
+      "dept_id": "MR-MEDIA-005-DEPT-008",
+      "description": "门户导航中的选举专题入口。"
+    },
+    {
+      "name": "文化与体育 (Culture / Sports)",
+      "dept_id": "MR-MEDIA-005-DEPT-009",
+      "description": "门户一级新闻版块（栏目cat=2），下设六个子版块。"
+    },
+    {
+      "name": "旅游与手工业 (Tourisme, Artisanat)",
+      "dept_id": "MR-MEDIA-005-DEPT-010",
+      "description": "文化与体育子版块。",
+      "parent_dept_id": "MR-MEDIA-005-DEPT-009"
+    },
+    {
+      "name": "文学与诗歌 (Littérature, Poésie)",
+      "dept_id": "MR-MEDIA-005-DEPT-011",
+      "description": "文化与体育子版块。",
+      "parent_dept_id": "MR-MEDIA-005-DEPT-009"
+    },
+    {
+      "name": "音乐与舞蹈 (Musique, Danse)",
+      "dept_id": "MR-MEDIA-005-DEPT-012",
+      "description": "文化与体育子版块。",
+      "parent_dept_id": "MR-MEDIA-005-DEPT-009"
+    },
+    {
+      "name": "电影与戏剧 (Cinéma, Théâtre)",
+      "dept_id": "MR-MEDIA-005-DEPT-013",
+      "description": "文化与体育子版块。",
+      "parent_dept_id": "MR-MEDIA-005-DEPT-009"
+    },
+    {
+      "name": "历史与社会 (Histoire, société)",
+      "dept_id": "MR-MEDIA-005-DEPT-014",
+      "description": "文化与体育子版块。",
+      "parent_dept_id": "MR-MEDIA-005-DEPT-009"
+    },
+    {
+      "name": "绘画、摄影与艺术 (Peinture, Photo, Arts)",
+      "dept_id": "MR-MEDIA-005-DEPT-015",
+      "description": "文化与体育子版块。",
+      "parent_dept_id": "MR-MEDIA-005-DEPT-009"
+    },
+    {
+      "name": "体育与休闲 (Sport, Loisirs)",
+      "dept_id": "MR-MEDIA-005-DEPT-016",
+      "description": "文化与体育子版块。",
+      "parent_dept_id": "MR-MEDIA-005-DEPT-009"
+    },
+    {
+      "name": "教育与就业 (Éducation / Emploi)",
+      "dept_id": "MR-MEDIA-005-DEPT-017",
+      "description": "门户一级新闻版块（栏目cat=4）。"
+    },
+    {
+      "name": "渔业、畜牧业与农业 (Pêche, Élevage / Agriculture)",
+      "dept_id": "MR-MEDIA-005-DEPT-018",
+      "description": "门户一级新闻版块（栏目cat=7）。"
+    },
+    {
+      "name": "城市规划与环境 (Urbanisme / Environnement)",
+      "dept_id": "MR-MEDIA-005-DEPT-019",
+      "description": "门户一级新闻版块（栏目cat=8）。"
+    },
+    {
+      "name": "伊斯兰与宗教 (Islam / Religion)",
+      "dept_id": "MR-MEDIA-005-DEPT-020",
+      "description": "门户一级新闻版块（栏目cat=14）。"
+    },
+    {
+      "name": "社会新闻与奇闻 (Faits divers / Insolite)",
+      "dept_id": "MR-MEDIA-005-DEPT-021",
+      "description": "门户一级新闻版块（栏目cat=144）。"
+    },
+    {
+      "name": "媒体信息 (Infos Médias)",
+      "dept_id": "MR-MEDIA-005-DEPT-022",
+      "description": "行业媒体动态版块（栏目cat=1），含新闻与视听最高管理局（HAPA）等机构动态转载。"
+    },
+    {
+      "name": "法语报刊转载专区 (Journaux francophones)",
+      "dept_id": "MR-MEDIA-005-DEPT-023",
+      "description": "门户导航聚合的毛塔法语报刊专栏：Biladi、La Tribune、Le Quotidien de Nouakchott、Le Véridique等。"
+    },
+    {
+      "name": "全国语言报刊 (Presse langues nationales)",
+      "dept_id": "MR-MEDIA-005-DEPT-024",
+      "description": "门户导航中的阿拉伯语/哈桑尼亚语民族语言报刊入口。"
+    },
+    {
+      "name": "讣告 (Nécrologie)",
+      "dept_id": "MR-MEDIA-005-DEPT-025",
+      "description": "门户常年保留的讣告栏目（栏目cat=146）。"
+    }
+  ],
+  "recent_events": [
+    {
+      "date": "2014-09-26",
+      "title": "创始人「克洛德·K」病逝，网站由继任站长接续运营",
+      "description": "Cridem创始人兼站长穆罕默德·努尔丁·赫卢瓦（Mohamed Nourredine Kheloua，绰号Claude K）于2014年9月26日14时许在努瓦克肖特家中病逝（Le Calame当日讣告：lecalame.info/?q=node/730；Rimweb悼文经Cridem于9月28日转载）。悼文指出，在其患病离岗的数月间，年轻同事巴巴卡尔·巴耶·恩迪亚耶已实际主持运营并证明「Cridem可以在创始人缺席的情况下继续前行」。Kassataya、Taqadoumy等毛塔媒体亦发布悼念，肯定其对毛里塔尼亚新闻业可见度与表达空间的贡献。",
+      "impact": "创始人逝世未导致平台停摆：网站其后由恩迪亚耶接续运营至今（2026年仍在日更，文章编号已逾79.8万条），印证其「转载聚合+轻量原创」模式的低人力依赖与可持续性；官网关于页至今保留创始人署名，运营主体CRIDEM Communication SARL沿用。",
+      "source": "https://www.cridem.org/C_Info.php?article=661391"
+    },
+    {
+      "date": "2018-08-08",
+      "title": "站长恩迪亚耶因诽谤指控被捕，Cridem公开道歉后获暂时释放",
+      "description": "因旅法毛里塔尼亚律师贾马勒·乌尔德·穆罕默德（Gamal Ould Mohamed）就平台刊载内容提起诽谤诉讼，保护记者委员会（CPJ）记录显示Cridem主编（站长）巴巴卡尔·巴耶·恩迪亚耶与出版人阿米娜塔·胡杜（Aminata Houdou，绰号Rela Ba）于2018年8月8日被捕并拘押约一周；据Alakhbar Media报道，Cridem曾于8月9日晚在首页向该律师公开致歉；Cridem 8月15日报道两人获暂时释放（Liberté provisoire），9月7日转载《Eveil Hebdo》对判决的抗议（cridem.org文章714389、715060及alakhbarmedia.net/node/1934）。",
+      "impact": "该案是毛里塔尼亚2011年将新闻犯罪非刑罪化后仍以诽谤罪名追诉网络媒体的代表性案例，被CPJ、西非媒体基金会（MFWA）言论自由监测报告收录；凸显聚合门户在转载与用户评论内容上承担的直接法律风险，以及侨民关联诉讼（当事人旅法）对国内平台的跨境压力。",
+      "source": "https://cpj.org/tags/cridem/"
+    },
+    {
+      "date": "2023-10-04",
+      "title": "站长恩迪亚耶获2023年Cultura奖，业界确认其自2014年主持网站",
+      "description": "Cridem编辑部当日发布公告祝贺其记者巴巴卡尔·巴耶·恩迪亚耶获Cultura奖，并注明「Babacar BAYE NDIAYE自2014年起亦是Cridem的webmaster」；本地媒体RapideInfo（2023年10月5日）亦以「Babacar BAYE NDIAYE，Cridem站长，获Cultura奖」为题报道，称其为该网站2014年以来的管理员。颁奖仪式定于2023年11月11日举行。",
+      "impact": "第三方奖项与行业报道独立确认了创始人2014年病逝后平台运营权的平稳交接；站长个人获业界奖项也反映该聚合门户在毛里塔尼亚网络新闻生态中的行业地位。",
+      "source": "https://cridem.org/C_Info.php?article=768892"
+    }
+  ],
+  "related_entities": [
+    {
+      "org_id": null,
+      "org_name": "毛里塔尼亚新闻与视听最高管理局 (Haute Autorité de la Presse et de l'Audiovisuel / HAPA)",
+      "org_type": "GOV",
+      "org_description": "毛里塔尼亚媒体监管机构（现任主席Mohamed Abdallahi Ould Lehbib）。HAPA官网「数字媒体」名录收录Cridem，描述其为「独立的毛里塔尼亚新闻网站，专门发布新闻并记录干部与官员的职业履历」。",
+      "relationship_type": "regulated_by"
+    },
+    {
+      "org_id": "MR-MEDIA-003",
+      "org_name": "毛里塔尼亚通讯社 (Agence Mauritanienne d'Information / AMI)",
+      "org_type": "MEDIA",
+      "org_description": "毛里塔尼亚官方通讯社。Cridem首页及滚动新闻流常态化转载标注AMI署名的官方通稿（如总理活动、央行动态等）。",
+      "relationship_type": "supplier"
+    },
+    {
+      "org_id": "MR-MEDIA-006",
+      "org_name": "撒哈拉媒体 (Sahara Medias / Saharamedias)",
+      "org_type": "MEDIA",
+      "org_description": "毛里塔尼亚私营新闻门户。Cridem首页多条稿件标注SAHARAMEDIAS/SAHARA MEDIAS来源转载。",
+      "relationship_type": "supplier"
+    },
+    {
+      "org_id": "MR-MEDIA-004",
+      "org_name": "消息报 (Al Akhbar / Alakhbar)",
+      "org_type": "MEDIA",
+      "org_description": "毛里塔尼亚独立阿语新闻门户。2018年诽谤风波中，Alakhbar系媒体网（alakhbarmedia.net）报道了Cridem向律师贾马勒·乌尔德·穆罕默德公开道歉一事，属同业相互报道。",
+      "relationship_type": "partner"
+    },
+    {
+      "org_id": "MR-GOV-014",
+      "org_name": "勒卡拉姆报 (Le Calame)",
+      "org_type": "MEDIA",
+      "org_description": "毛里塔尼亚知名法语媒体。其稿件被Cridem常态转载（首页多处标注LE CALAME来源），并曾在2014年率先刊发Cridem创始人讣告。",
+      "relationship_type": "supplier"
+    },
+    {
+      "org_id": null,
+      "org_name": "马达尔新闻网 (Madar / Madar21)",
+      "org_type": "MEDIA",
+      "org_description": "毛里塔尼亚网络媒体。Cridem首页多条稿件标注Madar (Nouakchott)来源转载。",
+      "relationship_type": "supplier"
+    },
+    {
+      "org_id": null,
+      "org_name": "法国国际广播电台 (RFI)",
+      "org_type": "MEDIA",
+      "org_description": "国际法语媒体。Cridem常态转载RFI及RFI Afrique关于毛里塔尼亚的报道，构成其国际稿源之一。",
+      "relationship_type": "supplier"
+    },
+    {
+      "org_id": null,
+      "org_name": "OVH (OVH sas / OVHcloud)",
+      "org_type": "CORP",
+      "org_description": "法国头部主机托管商（总部鲁贝Roubaix）。Cridem官网关于页明示「Site hébergé par la Société OVH (France)」，域名注册商亦为OVH（RDAP）。",
+      "relationship_type": "supplier"
+    }
+  ],
+  "core_business": "Cridem.org（全称Carrefour de la République Islamique DE Mauritanie，毛里塔尼亚伊斯兰共和国十字路口，缩写CRIDEM）是毛里塔尼亚最具影响力的法语新闻门户，自我定位为「毛里塔尼亚第一大法语网站」（premier site francophone de Mauritanie）。其运营主体为在努瓦克肖特注册的CRIDEM Communication SARL（注册资本100万乌吉亚，商业登记号RC Nouakchott 54.360，通讯地址BP 1001努瓦克肖特），网站托管于法国OVH，域名2004年2月1日注册。业务模式为「转载聚合为主、轻量原创为辅」：门户以法语为主轴，按约十个一级版块（健康、政治、经济金融、司法民主、文化体育、教育就业、渔业畜牧农业、城市规划环境、宗教、社会新闻等）24小时滚动转载毛塔及国际媒体的毛里塔尼亚相关报道，稿源覆盖官方通稿（毛通社AMI）、私营门户（Sahara Medias、Le Quotidien de Nouakchott、Rimnow、Info Plus、Trust Magazine、Shems Maarif等）、独立媒体（Le Calame、Madar）以及RFI、TV5 Monde、摩洛哥L'Opinion/Hespress/Yabiladi、Atalayar、Mondafrique等区域与国际媒体，每条转载均标注原文出处；同时设有「EN BREF | #Cridem」品牌简讯等自采内容，并经营用户投稿（Proposer un article）、注册评论、在线人数实时统计（常时显示8000余人在线）与讣告等社区型栏目。毛里塔尼亚新闻与视听最高管理局（HAPA）在其数字媒体名录中将其定性为「独立的毛里塔尼亚新闻网站，专门发布新闻并记录干部与官员的职业履历」；旅行指南Petit Futé称其为侨民、本地人与旅行者的必参信息源，瑞士Europa Varietas新闻聚合器亦将其列为毛里塔尼亚条目固定供稿源。对阿语新闻生态而言，Cridem是阿语报道经法语门户二次分发、触达侨民与法语读者的重要中继节点，也因此成为观察毛里塔尼亚侨民舆情与国内政治经济议程的风向标式平台。",
+  "industries": [
+    "broadcasting"
+  ],
+  "apec_stance": "毛里塔尼亚不是APEC成员（APEC现有21个成员经济体，均位于亚太地区）。毛里塔尼亚实际参与的国际合作框架包括非洲联盟、阿拉伯国家联盟、阿拉伯马格里布联盟、塞内加尔河开发组织等。",
+  "profile": null,
+  "collection_meta": {
+    "collection_date": "2026-11-22",
+    "phase": "phase3_enriched",
+    "data_sources": [
+      "wikidata",
+      "official_website",
+      "news_search",
+      "regulator_website",
+      "social_media",
+      "domain_rdap",
+      "press_freedom_ngo",
+      "web_directory"
+    ],
+    "completeness_score": 68,
+    "notes": "Phase3 enrichment: 官网关于页确认运营实体CRIDEM Communication SARL（资本100万UM，RC Nouakchott 54.360）与创始人Kheloua Claude Nordin；讣告（Cridem 661391/Le Calame node 730）与CPJ交叉确认创始人2014-09-26病逝及继任站长Babacar Baye Ndiaye；域名2004-02-01注册（RDAP）；HAPA名录收录（hapa.mr）；论坛子站forum.cridem.org现镜像门户首页。创始人姓名官网署名（KHELOUA Claude, Nordin）与讣告全名（Mohamed Nourredine Kheloua）并存，已如实并列。近三年（2024-2026）未检索到平台自身的重大独立新闻事件，recent_events按提示收录有来源的历史里程碑（2014/2018/2023）并如实标注日期。2012年度网民文化奖（cridem文章638054）因仅单一来源且页面日期未能精确提取，未列入recent_events。",
+    "quotes": [
+      {
+        "title": "Wikidata Q135973576 Cridem.org (EntityData)",
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q135973576.json"
+      },
+      {
+        "title": "Informations sur CRIDEM (官网关于页：运营实体/创始人/托管信息)",
+        "url": "https://www.cridem.org/C_Informations.php"
+      },
+      {
+        "title": "Condoléances Rimweb à Cridem : Mohamed Nourredine Kheloua dit Claude K. n'est plus",
+        "url": "https://www.cridem.org/C_Info.php?article=661391"
+      },
+      {
+        "title": "Claude K s'en est allé ! (Le Calame讣告)",
+        "url": "https://www.lecalame.info/?q=node/730"
+      },
+      {
+        "title": "Cridem - HAPA数字媒体名录",
+        "url": "https://www.hapa.mr/espace-mediatique/digital/cridem"
+      },
+      {
+        "title": "CPJ tag page: Cridem (2018年站长被捕案)",
+        "url": "https://cpj.org/tags/cridem/"
+      },
+      {
+        "title": "موقع Cridem يعتذر للمحامي الدولي جمال ولد محمد (Alakhbar Media)",
+        "url": "http://www.alakhbarmedia.net/node/1934"
+      },
+      {
+        "title": "La rédaction de Cridem félicite son journaliste Babacar BAYE NDIAYE (2023 Cultura奖)",
+        "url": "https://cridem.org/C_Info.php?article=768892"
+      },
+      {
+        "title": "Babacar BAYE NDIAYE, webmaster Cridem honoré du prix Cultura (RapideInfo)",
+        "url": "https://rapideinfo.mr/babacar-baye-ndiaye-webmaster-cridem-honore-du-prix-cultura/"
+      },
+      {
+        "title": "Cridem (@cridem_org) / X",
+        "url": "https://x.com/cridem_org"
+      },
+      {
+        "title": "Cridem | Facebook",
+        "url": "https://www.facebook.com/p/Cridem-100076856828479/"
+      },
+      {
+        "title": "RDAP cridem.org (域名2004-02-01注册，注册商OVH)",
+        "url": "https://rdap.org/domain/cridem.org"
+      }
+    ]
+  }
+}

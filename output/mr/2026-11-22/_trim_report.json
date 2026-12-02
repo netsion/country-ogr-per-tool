@@ -1,0 +1,53 @@
+{
+  "date": "2026-11-22",
+  "audit": {
+    "files_checked": 83,
+    "cross_file_issues": 0,
+    "external_verify_items": 11,
+    "external_verify_refuted": 1
+  },
+  "fixes": [
+    {
+      "org": "MR-SOE-003",
+      "fix": "removed wrong QID Q131815698 (French SAS), removed wrong founded_date 1965-01-01, backfilled names, L3"
+    },
+    {
+      "org": "MR-GOV-006",
+      "fix": "renamed to Constitutional Council (2017 referendum refuted the 2023-renaming hypothesis)"
+    },
+    {
+      "org": "MR-SOE-001",
+      "fix": "founded_date 1974 (Wikidata 1978 = weak nl-wiki source)"
+    },
+    {
+      "org": "MR-FIN-002",
+      "fix": "QID kept with P3 must-verify flag (bnm.mr, 1989 private bank)"
+    }
+  ],
+  "trims": [
+    {
+      "org_id": "MR-INTL-001",
+      "name": "OMVS",
+      "reason": "HQ Dakar, Senegal - violates §8 INTL definition (HQ must be in country)"
+    },
+    {
+      "org_id": "MR-INTL-002",
+      "name": "AMU",
+      "reason": "HQ Rabat, Morocco - violates §8 INTL definition (HQ must be in country)"
+    }
+  ],
+  "trimmed_persons_removed": [],
+  "post_trim_counts": {
+    "ACAD": 7,
+    "CORP": 2,
+    "FIN": 6,
+    "GOV": 37,
+    "MEDIA": 6,
+    "MIL": 1,
+    "NGO": 4,
+    "PARTY": 15,
+    "SOE": 5
+  },
+  "post_trim_total": 83,
+  "restored": "2026-11-22: INTL trims reverted per user decision (no trimming); 85 orgs back in scope"
+}

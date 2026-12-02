@@ -1,0 +1,196 @@
+{
+  "phase": "P3_org_enrichment",
+  "started_at": "2026-11-22T04:30:00",
+  "last_updated": "2026-11-22T04:30:00",
+  "mode": "rolling_concurrency_3 (platform hard limit, 4-way rejected 2026-11-22)",
+  "completed": [
+    "MR-GOV-003",
+    "MR-GOV-002",
+    "MR-GOV-001",
+    "MR-GOV-006",
+    "MR-GOV-004",
+    "MR-GOV-005",
+    "MR-GOV-008",
+    "MR-GOV-011",
+    "MR-GOV-029",
+    "MR-MIL-001",
+    "MR-SOE-002",
+    "MR-SOE-003",
+    "MR-FIN-001",
+    "MR-SOE-001",
+    "MR-FIN-002",
+    "MR-CORP-001",
+    "MR-CORP-002",
+    "MR-GOV-031",
+    "MR-GOV-022",
+    "MR-GOV-025",
+    "MR-GOV-024",
+    "MR-SOE-005",
+    "MR-GOV-020",
+    "MR-FIN-003",
+    "MR-GOV-014",
+    "MR-FIN-005",
+    "MR-SOE-004",
+    "MR-FIN-006",
+    "MR-FIN-004",
+    "MR-GOV-007",
+    "MR-GOV-009",
+    "MR-GOV-010",
+    "MR-GOV-013",
+    "MR-GOV-012",
+    "MR-GOV-015",
+    "MR-GOV-017",
+    "MR-GOV-016",
+    "MR-GOV-019",
+    "MR-GOV-018",
+    "MR-GOV-023",
+    "MR-GOV-021",
+    "MR-GOV-026",
+    "MR-GOV-027",
+    "MR-GOV-028",
+    "MR-GOV-030",
+    "MR-GOV-033",
+    "MR-GOV-032",
+    "MR-GOV-034",
+    "MR-GOV-035",
+    "MR-GOV-036",
+    "MR-GOV-037",
+    "MR-NGO-001",
+    "MR-NGO-002",
+    "MR-NGO-003",
+    "MR-NGO-004",
+    "MR-ACAD-001",
+    "MR-ACAD-002",
+    "MR-ACAD-003",
+    "MR-ACAD-004",
+    "MR-ACAD-005",
+    "MR-ACAD-006",
+    "MR-ACAD-007",
+    "MR-MEDIA-001",
+    "MR-MEDIA-002",
+    "MR-MEDIA-003",
+    "MR-MEDIA-004",
+    "MR-MEDIA-005",
+    "MR-MEDIA-006",
+    "MR-PARTY-001",
+    "MR-PARTY-002",
+    "MR-PARTY-003",
+    "MR-PARTY-004",
+    "MR-PARTY-005",
+    "MR-PARTY-006",
+    "MR-PARTY-007",
+    "MR-PARTY-008",
+    "MR-PARTY-009",
+    "MR-PARTY-010",
+    "MR-PARTY-011",
+    "MR-PARTY-012",
+    "MR-PARTY-014",
+    "MR-PARTY-013",
+    "MR-PARTY-015",
+    "MR-INTL-002",
+    "MR-INTL-001"
+  ],
+  "remaining": [],
+  "current": [],
+  "failed": [],
+  "p5_pending_decisions": [
+    {
+      "type": "duplicate_entries",
+      "orgs": [
+        "MR-GOV-018",
+        "MR-GOV-019"
+      ],
+      "finding": "Same current entity (数字转型与行政现代化部). GOV-018 Wikidata label Ministry of Digital Economy never existed in any cabinet 2019-2026. Both agents recommend merge; GOV-019 lists GOV-018 as predecessor. Deferred to P5/user.",
+      "date": "2026-11-23"
+    },
+    {
+      "type": "person_name_conflict",
+      "subject": "MR-PERSON-000087 + GOV-016 key_people",
+      "finding": "GOV-016 agent attributed youth/sports portfolio to El Vadil Ould Sidaty Ould Ahmed Louly (MR-PERSON-000087, ex-fisheries minister). GOV-021 agent contradicts: 2026-10-10 youth minister is Mohamed Abdallah Ould Louly (different person, similar name). Verify GOV-016 key_people entry and 000087 bindings before P4.",
+      "date": "2026-11-23"
+    },
+    {
+      "type": "duplicate_entries",
+      "orgs": [
+        "MR-GOV-033",
+        "MR-GOV-034"
+      ],
+      "finding": "Primary + secondary education merged 2024-08 into MERSE (国民教育与教育系统改革部), minister Houda Mint Babah retained through 2026-10. GOV-033 profile written as current entity; GOV-034 expected to adjudicate as predecessor. Merge decision deferred to P5/user.",
+      "date": "2026-11-23"
+    },
+    {
+      "type": "duplicate_entries",
+      "orgs": [
+        "MR-GOV-032"
+      ],
+      "finding": "Planning ministry not independent in 2026-10; functions with 经济事务与发展部 (minister Mheimid=MR-PERSON-000126). Successor documented in related_entities. ALSO: verify GOV-020 (经济与财政部) profile against the 2025-09 split (finance/economy separate ministries since 2025-09-18) — GOV-020 written pre-split-info.",
+      "date": "2026-11-23"
+    },
+    {
+      "type": "date_correction_needed",
+      "orgs": [
+        "MR-GOV-033"
+      ],
+      "finding": "GOV-033 profile claims education merge happened 2024-08; GOV-034 agent verified actual merge date is 2020-08-09 (Bilal I government). GOV-034 is the 2019-2020 predecessor entity (minister Eyih = MR-PERSON-000137). Fix GOV-033 merge-date statements and relationship framing during P5.",
+      "date": "2026-11-23"
+    },
+    {
+      "type": "duplicate_entries",
+      "orgs": [
+        "MR-GOV-036"
+      ],
+      "finding": "Tourism line NEVER independent - Q141015792 residual label (media shorthand). Successor MR-GOV-014 anchored. Merge/rename decision deferred to P5/user. Same pattern as GOV-018.",
+      "date": "2026-11-23"
+    },
+    {
+      "type": "entity_status",
+      "orgs": [
+        "MR-ACAD-002"
+      ],
+      "finding": "USTM terminated as independent entity July 2016 (merged into UNA). Profile correctly written as historical entity. GOV-026 related_entities still lists USTM as regulator target - consider noting defunct status at P5. Prompt claim of 2014 split was refuted (2014 was campus relocation).",
+      "date": "2026-11-23"
+    },
+    {
+      "type": "cross_file_date_conflict",
+      "orgs": [
+        "MR-PARTY-001",
+        "MR-PARTY-004"
+      ],
+      "finding": "PARTY-001 says El Insaf founded 2023-06 (by Ghazouani); PARTY-004 verifies UPR renamed to El Insaf at 2022-07-03 congress (trilingual wiki + Anadolu + AMI). Reconcile founding/renaming dates and relationship framing in both profiles at P5.",
+      "date": "2026-11-23"
+    },
+    {
+      "type": "entity_status",
+      "orgs": [
+        "MR-PARTY-005"
+      ],
+      "finding": "PRDR dissolved 2023-10-19 by Interior Ministry (1% threshold law, 4 sources). Profile written as defunct entity. Also corrects founding narrative: renamed from PRDS (Taya ruling party) 2005-10 post-CMJD coup, NOT 2009 junta creation. Aziz vehicle party = El Ribat.",
+      "date": "2026-11-23"
+    },
+    {
+      "type": "entity_status",
+      "orgs": [
+        "MR-PARTY-007"
+      ],
+      "finding": "RDU dissolved 2019-03-05 under 1% threshold law (76 parties deregistered in same batch). First registered party (1991). No successor. Profile written as defunct entity with 7 historical milestones.",
+      "date": "2026-11-23"
+    },
+    {
+      "type": "catalog_gap",
+      "orgs": [
+        "MR-PARTY-009"
+      ],
+      "finding": "AJD/MR identity corrected: Fulani/southern minority party by Ibrahima Moctar Sarr (MR-PERSON-000011), NOT Biram Dahm Abeid anti-slavery party. Biram (2024 runner-up 22.10%) leads IRA org + RAG party - NEITHER is in catalog. Consider adding RAG as new entry at P5 (user decision).",
+      "date": "2026-11-23"
+    },
+    {
+      "type": "entity_status",
+      "orgs": [
+        "MR-PARTY-013"
+      ],
+      "finding": "El Wiam merged into UPR 2018-10-29 (party terminated; 3-source AMI verification; predates dissolution waves). Historical third-largest 2013 (10 seats), 2014 presidential 3rd place 4.50%. Founder Boidiel Ould Houmeid = MR-PERSON-000223 (registered).",
+      "date": "2026-11-23"
+    }
+  ],
+  "completed_at": "2026-11-23"
+}

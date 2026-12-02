@@ -1,0 +1,333 @@
+{
+ "generated": "2026-12-01",
+ "total": 35,
+ "items": [
+  {
+   "type": "duplicate_entries",
+   "orgs": [
+    "MR-GOV-018",
+    "MR-GOV-019"
+   ],
+   "finding": "Same current entity (数字转型与行政现代化部). GOV-018 Wikidata label Ministry of Digital Economy never existed in any cabinet 2019-2026. Both agents recommend merge; GOV-019 lists GOV-018 as predecessor. Deferred to P5/user.",
+   "date": "2026-11-23",
+   "p5_status": "resolved",
+   "p5_action": "GOV-019 合并入 GOV-018（同一现行数字转型部，7 处引用重定向，别名/事件并入，档案归档）",
+   "p5_date": "2026-12-01"
+  },
+  {
+   "type": "person_name_conflict",
+   "subject": "MR-PERSON-000087 + GOV-016 key_people",
+   "finding": "GOV-016 agent attributed youth/sports portfolio to El Vadil Ould Sidaty Ould Ahmed Louly (MR-PERSON-000087, ex-fisheries minister). GOV-021 agent contradicts: 2026-10-10 youth minister is Mohamed Abdallah Ould Louly (different person, similar name). Verify GOV-016 key_people entry and 000087 bindings before P4.",
+   "date": "2026-11-23",
+   "p5_status": "resolved",
+   "p5_action": "GOV-016 姓名冲突已由 P3 代理自行修正（000087 已裁剪且 org 无残留引用），无需再动",
+   "p5_date": "2026-12-01"
+  },
+  {
+   "type": "duplicate_entries",
+   "orgs": [
+    "MR-GOV-033",
+    "MR-GOV-034"
+   ],
+   "finding": "Primary + secondary education merged 2024-08 into MERSE (国民教育与教育系统改革部), minister Houda Mint Babah retained through 2026-10. GOV-033 profile written as current entity; GOV-034 expected to adjudicate as predecessor. Merge decision deferred to P5/user.",
+   "date": "2026-11-23",
+   "p5_status": "resolved_keep",
+   "p5_action": "GOV-033/GOV-034 保留为历史沿革链（034=2019-08~2020-08 中等教育部，033=2020-08 起合并建制），不合并",
+   "p5_date": "2026-12-01"
+  },
+  {
+   "type": "duplicate_entries",
+   "orgs": [
+    "MR-GOV-032"
+   ],
+   "finding": "Planning ministry not independent in 2026-10; functions with 经济事务与发展部 (minister Mheimid=MR-PERSON-000126). Successor documented in related_entities. ALSO: verify GOV-020 (经济与财政部) profile against the 2025-09 split (finance/economy separate ministries since 2025-09-18) — GOV-020 written pre-split-info.",
+   "date": "2026-11-23",
+   "p5_status": "resolved",
+   "p5_action": "GOV-032 正名为经济事务与发展部（2025-09 财政/经济拆分后现状），计划与发展部移入别名",
+   "p5_date": "2026-12-01"
+  },
+  {
+   "type": "date_correction_needed",
+   "orgs": [
+    "MR-GOV-033"
+   ],
+   "finding": "GOV-033 profile claims education merge happened 2024-08; GOV-034 agent verified actual merge date is 2020-08-09 (Bilal I government). GOV-034 is the 2019-2020 predecessor entity (minister Eyih = MR-PERSON-000137). Fix GOV-033 merge-date statements and relationship framing during P5.",
+   "date": "2026-11-23",
+   "p5_status": "resolved",
+   "p5_action": "GOV-033 core_business 合并日期 2024-08-06 → 2020-08-09（含 notes 勘误注记）",
+   "p5_date": "2026-12-01"
+  },
+  {
+   "type": "duplicate_entries",
+   "orgs": [
+    "MR-GOV-036"
+   ],
+   "finding": "Tourism line NEVER independent - Q141015792 residual label (media shorthand). Successor MR-GOV-014 anchored. Merge/rename decision deferred to P5/user. Same pattern as GOV-018.",
+   "date": "2026-11-23",
+   "p5_status": "resolved",
+   "p5_action": "GOV-036 合并入 GOV-014（旅游条线 2019 以来从未独立建制，残留命名条目归档）",
+   "p5_date": "2026-12-01"
+  },
+  {
+   "type": "entity_status",
+   "orgs": [
+    "MR-ACAD-002"
+   ],
+   "finding": "USTM terminated as independent entity July 2016 (merged into UNA). Profile correctly written as historical entity. GOV-026 related_entities still lists USTM as regulator target - consider noting defunct status at P5. Prompt claim of 2014 split was refuted (2014 was campus relocation).",
+   "date": "2026-11-23",
+   "p5_status": "resolved",
+   "p5_action": "GOV-026 related_entities 的 USTM 项补注「2016-07 已并入努瓦克肖特大学，终止独立实体」",
+   "p5_date": "2026-12-01"
+  },
+  {
+   "type": "cross_file_date_conflict",
+   "orgs": [
+    "MR-PARTY-001",
+    "MR-PARTY-004"
+   ],
+   "finding": "PARTY-001 says El Insaf founded 2023-06 (by Ghazouani); PARTY-004 verifies UPR renamed to El Insaf at 2022-07-03 congress (trilingual wiki + Anadolu + AMI). Reconcile founding/renaming dates and relationship framing in both profiles at P5.",
+   "date": "2026-11-23",
+   "p5_status": "resolved",
+   "p5_action": "PARTY-001 founded_date 已为 2022-07-03（UPR 更名日），本项此前已修正，无需再动",
+   "p5_date": "2026-12-01"
+  },
+  {
+   "type": "entity_status",
+   "orgs": [
+    "MR-PARTY-005"
+   ],
+   "finding": "PRDR dissolved 2023-10-19 by Interior Ministry (1% threshold law, 4 sources). Profile written as defunct entity. Also corrects founding narrative: renamed from PRDS (Taya ruling party) 2005-10 post-CMJD coup, NOT 2009 junta creation. Aziz vehicle party = El Ribat.",
+   "date": "2026-11-23",
+   "p5_status": "resolved_keep",
+   "p5_action": "PARTY-005 已按已解散实体（2023-10-19）记载正确，不动作",
+   "p5_date": "2026-12-01"
+  },
+  {
+   "type": "entity_status",
+   "orgs": [
+    "MR-PARTY-007"
+   ],
+   "finding": "RDU dissolved 2019-03-05 under 1% threshold law (76 parties deregistered in same batch). First registered party (1991). No successor. Profile written as defunct entity with 7 historical milestones.",
+   "date": "2026-11-23",
+   "p5_status": "resolved_keep",
+   "p5_action": "PARTY-007 已按已解散实体（2019-03-05）记载正确，不动作",
+   "p5_date": "2026-12-01"
+  },
+  {
+   "type": "catalog_gap",
+   "orgs": [
+    "MR-PARTY-009"
+   ],
+   "finding": "AJD/MR identity corrected: Fulani/southern minority party by Ibrahima Moctar Sarr (MR-PERSON-000011), NOT Biram Dahm Abeid anti-slavery party. Biram (2024 runner-up 22.10%) leads IRA org + RAG party - NEITHER is in catalog. Consider adding RAG as new entry at P5 (user decision).",
+   "date": "2026-11-23",
+   "p5_status": "resolved",
+   "p5_action": "PARTY-009 定位已为「富拉尼为主体的南部黑人少数族群政党」（core_business 明载），RAG/IRA 缺口记入 _p5_org_gaps.json",
+   "p5_date": "2026-12-01"
+  },
+  {
+   "type": "entity_status",
+   "orgs": [
+    "MR-PARTY-013"
+   ],
+   "finding": "El Wiam merged into UPR 2018-10-29 (party terminated; 3-source AMI verification; predates dissolution waves). Historical third-largest 2013 (10 seats), 2014 presidential 3rd place 4.50%. Founder Boidiel Ould Houmeid = MR-PERSON-000223 (registered).",
+   "date": "2026-11-23",
+   "p5_status": "resolved_keep",
+   "p5_action": "PARTY-013 已按 2018-10-29 并入 UPR 的终止状态记载正确，不动作",
+   "p5_date": "2026-12-01"
+  },
+  {
+   "type": "org_profile_stale",
+   "orgs": [
+    "MR-CORP-001"
+   ],
+   "finding": "Mauritel GM Mohamed Baba Ahmed transferred to Moov Africa Gabon 2026-11-13 (3 sources); successor Mohamed Zehaf (first internal promotion). CORP-001 profile still lists him as current GM - update at P5.",
+   "date": "2026-11-24",
+   "p5_status": "resolved",
+   "p5_action": "CORP-001 总经理更替：000069 标为前总经理（2022-05~2026-11），新增 Mohamed Zehaf 总经理条目",
+   "p5_date": "2026-12-01"
+  },
+  {
+   "type": "possible_same_person",
+   "orgs": [
+    "MR-PERSON-000028",
+    "MR-PERSON-000222"
+   ],
+   "finding": "Third VP Baha (000028, El Karama, Mbout constituency) vs trimmed 000222 (El Karama MP Mbout 2018-2023, businessman) — highly likely same person (same name family/party/constituency). Agent treated as different per instruction. Recommend merge review at P5; if merged, restore 2018-2023 experience into 000028 profile.",
+   "date": "2026-11-28",
+   "p5_status": "resolved",
+   "p5_action": "000028/000222 已完成合并（7 组之一），本条销项",
+   "p5_date": "2026-12-01"
+  },
+  {
+   "type": "org_profile_correction",
+   "orgs": [
+    "MR-MIL-001"
+   ],
+   "finding": "Army profile: chief of staff took office 2024-12-26 (announced)/12-30 (handover), NOT 2024-12-22. Predecessor was Moctar Bella Chaabane (retired at age limit), NOT Cheikh Menni (who filled the DEPUTY chief vacancy in same decree batch, later 2025-10-16 became presidential special chief of staff). Update MR-MIL-001 key_people/events at P5.",
+   "date": "2026-11-28",
+   "p5_status": "resolved",
+   "p5_action": "MIL-001 总参谋长就职日 2024-12-22 → 2024-12-26 宣布/12-30 交接，前任到龄退役表述补全",
+   "p5_date": "2026-12-01"
+  },
+  {
+   "item": "P4-000046: ANLC 国家反腐败权力机构不在组织目录，叶达利 2025-09 起的任职 org_id=null（法令211-2025，2025-023号法律设立）",
+   "date": "2026-11-28",
+   "source": "persons/MR-PERSON-000046.json work_experience",
+   "p5_status": "documented",
+   "p5_action": "ANLC 不在组织目录 → 记入 _p5_org_gaps.json（暂不补录，org_id 保持 null）",
+   "p5_date": "2026-12-01"
+  },
+  {
+   "item": "P4-000012: 外交部、卫生部、2018国民教育与职业培训部不在组织目录（穆克纳斯外长2009-2011/卫生部长2026-10起 org_id=null）——建议P5评估是否补录 GOV 组织",
+   "date": "2026-11-28",
+   "source": "persons/MR-PERSON-000012.json work_experience",
+   "p5_status": "documented",
+   "p5_action": "外交部/卫生部/2018 教育与职业培训部 → 记入 _p5_org_gaps.json",
+   "p5_date": "2026-12-01"
+  },
+  {
+   "item": "P4-000200: 变革力量联盟（UFC）2025-10 由 RFD 分裂派别另立、2025-12 获内政部许可（35 正式政党之一）不在组织目录——建议P5评估是否补录 PARTY 组织",
+   "date": "2026-11-28",
+   "source": "persons/MR-PERSON-000200.json",
+   "p5_status": "documented",
+   "p5_action": "UFC 变革力量联盟 → 记入 _p5_org_gaps.json",
+   "p5_date": "2026-12-01"
+  },
+  {
+   "item": "P4-000049: 税务总局（Direction Générale des Impôts）不在组织目录（提斯两度任局长 org_id=null）——建议P5评估是否补录 GOV 组织",
+   "date": "2026-11-28",
+   "source": "persons/MR-PERSON-000049.json work_experience",
+   "p5_status": "documented",
+   "p5_action": "税务总局 → 记入 _p5_org_gaps.json",
+   "p5_date": "2026-12-01"
+  },
+  {
+   "item": "P4-000034: 国防部不在组织目录（巴蒂亚 2014.8-2018.10 任国防部长 org_id=null）——建议P5评估是否补录 GOV 组织",
+   "date": "2026-11-28",
+   "source": "persons/MR-PERSON-000034.json work_experience",
+   "p5_status": "documented",
+   "p5_action": "国防部 → 记入 _p5_org_gaps.json",
+   "p5_date": "2026-12-01"
+  },
+  {
+   "item": "P4-000126: MR-GOV-032（计划与发展部）key_people 讹误——称姆海米德 2020-2023 任经济事务与生产部门促进部长不成立（同期任职者另有其人：Kane/Abdessalam Ould Mohamed Saleh 三源），需修订该条目",
+   "date": "2026-11-28",
+   "source": "persons/MR-PERSON-000126.json work_note",
+   "p5_status": "resolved",
+   "p5_action": "GOV-032 kp 姆海米德：删除被证伪的「2020-2023 经济事务与生产部门促进部长」段并加勘误注记",
+   "p5_date": "2026-12-01"
+  },
+  {
+   "item": "P4-000139: MR-GOV-021 key_people 滞后——哈比卜已于 2026-02-18 转任国家职业培训署副总司长（部长会议公报双源），部职业培训总司长现由 Mohamed Lemine Ould Seyid 接任，org 条目需更新",
+   "date": "2026-11-28",
+   "source": "persons/MR-PERSON-000139.json position_note",
+   "p5_status": "resolved",
+   "p5_action": "GOV-021 kp 哈比卜：title 改「前总司长（至2026-02-18）」，desc 补转任培训署副总司长与继任者",
+   "p5_date": "2026-12-01"
+  },
+  {
+   "item": "P4-000150: MR-GOV-035 key_people 注记有误——萨菲娅首次入阁为 2022-03-31（AMI+cadre 双源），非 2024-08；2023-07/2024-08 两次连任、2026-10-10 第四次入阁同职位，org 条目需更新",
+   "date": "2026-11-28",
+   "source": "persons/MR-PERSON-000150.json notes",
+   "p5_status": "resolved",
+   "p5_action": "GOV-035 kp 萨菲娅：desc 补入阁时间勘误（2022-03-31 首任、四次入阁）",
+   "p5_date": "2026-12-01"
+  },
+  {
+   "item": "P4-000149: SEMAF（马南塔利与费卢水电开发运营公司，塞内加尔河开发组织体系）不在组织目录——西迪亚 2026-10-12 起任总经理，建议P5评估是否补录 SOE/INTL 组织",
+   "date": "2026-11-28",
+   "source": "persons/MR-PERSON-000149.json work_experience",
+   "p5_status": "documented",
+   "p5_action": "SEMAF → 记入 _p5_org_gaps.json（SOE）",
+   "p5_date": "2026-12-01"
+  },
+  {
+   "item": "P4-000152: MR-GOV-037 key_people 两处需复核——(1)「2026-08 部长会议再任汉达为水利部秘书长」未能证实（tefassil 页脚实为 2024-08-14，搜索引擎误标日期；2026-08 继任者乌尔德·阿卜杜拉在任多源）；(2)「教育部秘书长」系误，实为 2023-01~2024-08 高等教育与研究部秘书长；其最后可确证职务为塔祖尔秘书长（2025-10-21 在任）",
+   "date": "2026-11-28",
+   "source": "persons/MR-PERSON-000152.json position_note",
+   "p5_status": "resolved",
+   "p5_action": "GOV-037 kp 汉达：title 改「前秘书长（2024-08至2025-05）」，desc 重写为已核实的职务链",
+   "p5_date": "2026-12-01"
+  },
+  {
+   "item": "P4-000183: MR-MEDIA-003 key_people 滞后——乌达已于 2026-08-20 AMI 社内改组转任特派任务专员（三站全文交叉），编辑主任职务由斯奈贝接任 HORIZON 板块，org 条目职务需更新",
+   "date": "2026-11-28",
+   "source": "persons/MR-PERSON-000183.json current_positions",
+   "p5_status": "resolved",
+   "p5_action": "MEDIA-003 kp 乌达：title 改「前编辑主任（至2026-08-20）」，desc 补转任特派任务专员与继任者",
+   "p5_date": "2026-12-01"
+  },
+  {
+   "item": "P4-000190: MR-MEDIA-005 org 条目两处需更正——(1) 2018-08-08 与恩迪亚耶同捕者为 Taqadoum 出版人塞布特（CPJ 原始案记），非阿米娜塔·胡杜（胡杜系 2017-08-25 传唤对象）；(2)「2020 入选改变非洲的 100 人」系误读——恩迪亚耶为该报道撰稿人而非入选者",
+   "date": "2026-11-28",
+   "source": "persons/MR-PERSON-000190.json notes",
+   "p5_status": "resolved",
+   "p5_action": "MEDIA-005 kp 恩迪亚耶：两处更正（同捕者为塞布特；「入选100人」改为撰稿误读更正）",
+   "p5_date": "2026-12-01"
+  },
+  {
+   "item": "P4-000158: MR-NGO-003 key_people 需复核——萨米拉·达乌德已卸任大赦国际区域主任（末次署名 2024-12-09），2025 起转任 ILO 达喀尔国家办公室主任（ILO GB.353 文件）；国籍实为阿尔及利亚（UN/ILO 双官方源）非任务所记突尼斯；org 条目现任职务需更新",
+   "date": "2026-11-28",
+   "source": "persons/MR-PERSON-000158.json position_note",
+   "p5_status": "resolved",
+   "p5_action": "NGO-003 kp 达乌德：title 改「前区域主任（至2024-12）」，desc 补 ILO 达喀尔任职与国籍更正",
+   "p5_date": "2026-12-01"
+  },
+  {
+   "item": "P4-000159: MR-NGO-004 key_people 滞后——惠特尼已于 2025-11 卸任毛塔国家主任（FB 送别帖），2025-12-17 起任世界宣明会塞拉利昂国家主任（WV Sierra Leone 官方 X/FB 多帖）；毛塔继任者未检索到新任信息，org 条目需更新",
+   "date": "2026-11-28",
+   "source": "persons/MR-PERSON-000159.json position_note",
+   "p5_status": "resolved",
+   "p5_action": "NGO-004 kp 惠特尼：title 改「前国家主任（2020-03至2025-11）」，desc 补塞拉利昂现任",
+   "p5_date": "2026-12-01"
+  },
+  {
+   "item": "P4-000160: 多佐档案与 MR-PERSON-000159（惠特尼）档案时间线矛盾——多佐双 LinkedIn 记录显示 2013-10 获任毛塔国别主任、2016-09 转马里-毛塔监督职，与 000159 档案「惠特尼 2019-10 自述转任马里与毛塔」冲突，疑 000159 上轮误读，P5 需裁定；另建议在 000159 档案 notes 补充修订",
+   "date": "2026-11-28",
+   "source": "persons/MR-PERSON-000160.json notes",
+   "p5_status": "resolved",
+   "p5_action": "000159 notes 补时间线澄清（与 000160 不重叠，2019-10 系误读）",
+   "p5_date": "2026-12-01"
+  },
+  {
+   "item": "P4-000193: MR-PARTY-001 key_people 两处需复核——(1) 阿马尔已非现任党团主席：2026-07-30 当选全国律师公会第13任会长后于 2026-08 卸任党团主席，继任者 زين العابدين ولد المنير；(2) org 条目将前党主席西德·艾哈迈德登记为 MR-PERSON-000146，而 ID 索引为 MR-PERSON-000334，需统一",
+   "date": "2026-11-28",
+   "source": "persons/MR-PERSON-000193.json position_note",
+   "p5_status": "resolved",
+   "p5_action": "PARTY-001 kp 阿马尔：title 改「前党团主席（至2026-08）」，desc 补律师会长当选与继任者；registry 000146 合并→000334",
+   "p5_date": "2026-12-01"
+  },
+  {
+   "item": "P4-000214: (1) 000011 萨尔 2024-01 交棒对象实为马马杜·博卡尔·巴（Mamadou Bocar Ba，registry 记 000213 excluded）而非现任主席布巴卡尔·奥马尔·巴——000011 档案 work_experience 需核实继任者姓名；(2) MR-PARTY-009 定位口径统一：应为「富拉尼为主体的南部黑人少数族群政党」（org 画像口径），非「哈拉廷运动政党」",
+   "date": "2026-11-28",
+   "source": "persons/MR-PERSON-000214.json identity_note",
+   "p5_status": "resolved",
+   "p5_action": "000011 继任者已为「马马杜·博卡尔·巴」（bio 明载）；PARTY-009 定位已正确——本项已满足",
+   "p5_date": "2026-12-01"
+  },
+  {
+   "item": "P4-000220: MR-PARTY-012 key_people 两处需更新——(1) 比拉勒 2023-05 市政选举连任成功（8991票/28.80%）且 2026-01/11 仍「议员兼市长」在任，非「前市长(2018-2023)」；(2) 000219 塔赫拉亦 2023 连任在任，两人 title 均需改为现任",
+   "date": "2026-11-29",
+   "source": "persons/MR-PERSON-000220.json + persons/MR-PERSON-000219.json",
+   "p5_status": "resolved",
+   "p5_action": "PARTY-012 kp：比拉勒/塔赫拉/巴哈 title 全部改为现任（2023-05 连任），并补选情/就职细节",
+   "p5_date": "2026-12-01"
+  },
+  {
+   "item": "P4-000222/000028: 已合并——五重证据链确认哈桑·巴哈（现任国民议会第三副议长）同一人；保留 000028 为主 ID（MR-GOV-004 org 锚定），000222 档案内容并入后归档 _tmp/",
+   "date": "2026-11-29",
+   "source": "persons/MR-PERSON-000028.json collection_meta.notes",
+   "p5_status": "resolved",
+   "p5_action": "000222→000028 合并已完成，销项",
+   "p5_date": "2026-12-01"
+  },
+  {
+   "item": "P4-000161: MR-NGO-004 key_people 滞后——迪亚洛已于 2021-01 离开世界宣明会（现任 EXCO GHA 传播经理+CEM 副主席，LinkedIn 首尾衔接+Kreston 官方 bio 逐字级一致），org 条目「传播联络人」需更新或标注离职",
+   "date": "2026-11-29",
+   "source": "persons/MR-PERSON-000161.json position_note",
+   "p5_status": "resolved",
+   "p5_action": "NGO-004 kp 迪亚洛：title 改「前传播联络人（2016-02至2021-01）」，desc 补 EXCO GHA/CEM 现任",
+   "p5_date": "2026-12-01"
+  }
+ ]
+}
