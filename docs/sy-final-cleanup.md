@@ -25,9 +25,10 @@
 - 1 个骨架降级：引用置空 3 处、registry deprecated 1、备份至 `output/_id_audit/skeleton_downgrade_backup/sy/`
 
 ### 4. 头像
-- **216/259 在盘并已关联**（下载期间遭遇两波网络中断，含 Wikimedia 全断时段）
-- 剩余 **43 张**因网络中断未完成（24 Wikimedia + 14 syrianmemory + 5 杂项），看门狗脚本已挂：网络恢复自动慢速补下（`scripts_tmp/sy_avatar_retry.py`）
-- 清单：`output/_id_audit/sy_avatar_missing.json`
+- **238/259（92%）在盘并已关联**
+- 首轮因网络故障（代理断网+git push 同一波）全挂，代理恢复后慢速配方补下 84 张
+- 剩余 **21 张无解/暂缓**：syrianmemory.org 14 张（多轮全挂死站）、Wikimedia 4 张（当日连续下载触发 429，冷却后可重跑 `scripts_tmp/sy_avatar_retry.py`）、杂项死链 3
+- 清单：`output/_id_audit/sy_avatar_missing.json`、`sy_avatar_final_missing.json`
 
 ### 5. 收尾验证
 - **strict 0 errors**（334 文件）
