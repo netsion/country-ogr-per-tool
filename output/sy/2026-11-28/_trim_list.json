@@ -1,0 +1,447 @@
+{
+  "metadata": {
+    "generated": "2026-12-05",
+    "basis": "OSINT价值裁剪（政治/情报优先），主会话拟定+用户确认终版（含9项保留调整）",
+    "note": "tier3 仅本轮不做P3/P4深度丰富，档案与线索保留在 _target_orgs.json"
+  },
+  "tier1_core": [
+    "SY-MIL-001",
+    "SY-MIL-002",
+    "SY-MIL-003",
+    "SY-MIL-004",
+    "SY-MIL-005",
+    "SY-GOV-001",
+    "SY-GOV-002",
+    "SY-GOV-003",
+    "SY-GOV-004",
+    "SY-GOV-005",
+    "SY-GOV-006",
+    "SY-GOV-007",
+    "SY-GOV-008",
+    "SY-GOV-009",
+    "SY-GOV-010",
+    "SY-GOV-016",
+    "SY-GOV-017",
+    "SY-GOV-020",
+    "SY-GOV-021",
+    "SY-GOV-028",
+    "SY-GOV-029",
+    "SY-GOV-030",
+    "SY-GOV-031",
+    "SY-GOV-032",
+    "SY-GOV-036",
+    "SY-GOV-040",
+    "SY-FIN-001",
+    "SY-MEDIA-001",
+    "SY-MEDIA-002",
+    "SY-NGO-010",
+    "SY-PARTY-001"
+  ],
+  "tier2_support": [
+    "SY-GOV-011",
+    "SY-GOV-012",
+    "SY-GOV-013",
+    "SY-GOV-014",
+    "SY-GOV-015",
+    "SY-GOV-018",
+    "SY-GOV-019",
+    "SY-GOV-022",
+    "SY-GOV-023",
+    "SY-GOV-024",
+    "SY-GOV-025",
+    "SY-GOV-026",
+    "SY-GOV-027",
+    "SY-GOV-033",
+    "SY-GOV-035",
+    "SY-GOV-039",
+    "SY-SOE-001",
+    "SY-SOE-002",
+    "SY-SOE-003",
+    "SY-SOE-004",
+    "SY-SOE-005",
+    "SY-SOE-006",
+    "SY-CORP-001",
+    "SY-CORP-002",
+    "SY-CORP-003",
+    "SY-CORP-006",
+    "SY-CORP-009",
+    "SY-FIN-002",
+    "SY-FIN-007",
+    "SY-FIN-008",
+    "SY-FIN-013",
+    "SY-FIN-014",
+    "SY-ACAD-001",
+    "SY-ACAD-002",
+    "SY-ACAD-010",
+    "SY-ACAD-017",
+    "SY-MEDIA-003",
+    "SY-MEDIA-004",
+    "SY-MEDIA-005",
+    "SY-MEDIA-006",
+    "SY-MEDIA-011",
+    "SY-NGO-001",
+    "SY-NGO-002",
+    "SY-NGO-003",
+    "SY-NGO-004",
+    "SY-NGO-005",
+    "SY-NGO-006",
+    "SY-PARTY-002",
+    "SY-PARTY-003",
+    "SY-PARTY-004"
+  ],
+  "tier3_deferred": [
+    {
+      "id": "SY-ACAD-003",
+      "name": "Latakia University",
+      "category": "ACAD",
+      "reason": "教学为主，非研究/国防相关"
+    },
+    {
+      "id": "SY-ACAD-004",
+      "name": "Homs University",
+      "category": "ACAD",
+      "reason": "教学为主，非研究/国防相关"
+    },
+    {
+      "id": "SY-ACAD-005",
+      "name": "Al-Furat University",
+      "category": "ACAD",
+      "reason": "教学为主，非研究/国防相关"
+    },
+    {
+      "id": "SY-ACAD-006",
+      "name": "Hama University",
+      "category": "ACAD",
+      "reason": "教学为主，非研究/国防相关"
+    },
+    {
+      "id": "SY-ACAD-007",
+      "name": "University of Tartus",
+      "category": "ACAD",
+      "reason": "教学为主，非研究/国防相关"
+    },
+    {
+      "id": "SY-ACAD-008",
+      "name": "Idlib University",
+      "category": "ACAD",
+      "reason": "教学为主，非研究/国防相关"
+    },
+    {
+      "id": "SY-ACAD-009",
+      "name": "Syrian Virtual University",
+      "category": "ACAD",
+      "reason": "教学为主，非研究/国防相关"
+    },
+    {
+      "id": "SY-ACAD-011",
+      "name": "Higher Institute of Business Administration (Damascus)",
+      "category": "ACAD",
+      "reason": "教学为主，非研究/国防相关"
+    },
+    {
+      "id": "SY-ACAD-012",
+      "name": "Arab International University",
+      "category": "ACAD",
+      "reason": "教学为主，非研究/国防相关"
+    },
+    {
+      "id": "SY-ACAD-013",
+      "name": "Syrian Private University",
+      "category": "ACAD",
+      "reason": "教学为主，非研究/国防相关"
+    },
+    {
+      "id": "SY-ACAD-014",
+      "name": "University of Kalamoon",
+      "category": "ACAD",
+      "reason": "教学为主，非研究/国防相关"
+    },
+    {
+      "id": "SY-ACAD-015",
+      "name": "Wadi International University",
+      "category": "ACAD",
+      "reason": "教学为主，非研究/国防相关"
+    },
+    {
+      "id": "SY-ACAD-016",
+      "name": "Al-Sham Private University",
+      "category": "ACAD",
+      "reason": "教学为主，非研究/国防相关"
+    },
+    {
+      "id": "SY-CORP-004",
+      "name": "Hmisho Trading Group",
+      "category": "CORP",
+      "reason": "中小企业，无精英政治联结证据"
+    },
+    {
+      "id": "SY-CORP-005",
+      "name": "Cham Palaces and Hotels",
+      "category": "CORP",
+      "reason": "中小企业，无精英政治联结证据"
+    },
+    {
+      "id": "SY-CORP-007",
+      "name": "Horanos",
+      "category": "CORP",
+      "reason": "中小企业，无精英政治联结证据"
+    },
+    {
+      "id": "SY-CORP-008",
+      "name": "Oubari Habboush Pharma (Syria)",
+      "category": "CORP",
+      "reason": "中小企业，无精英政治联结证据"
+    },
+    {
+      "id": "SY-FIN-003",
+      "name": "Agricultural Cooperative Bank (Syria)",
+      "category": "FIN",
+      "reason": "小体量银行，无助于金融情报主线"
+    },
+    {
+      "id": "SY-FIN-004",
+      "name": "Real Estate Bank (Syria)",
+      "category": "FIN",
+      "reason": "小体量银行，无助于金融情报主线"
+    },
+    {
+      "id": "SY-FIN-005",
+      "name": "Industrial Bank (Syria)",
+      "category": "FIN",
+      "reason": "小体量银行，无助于金融情报主线"
+    },
+    {
+      "id": "SY-FIN-006",
+      "name": "Popular Credit Bank (Syria)",
+      "category": "FIN",
+      "reason": "小体量银行，无助于金融情报主线"
+    },
+    {
+      "id": "SY-FIN-009",
+      "name": "Bank Al-Sharq",
+      "category": "FIN",
+      "reason": "小体量银行，无助于金融情报主线"
+    },
+    {
+      "id": "SY-FIN-010",
+      "name": "Syria Gulf Bank",
+      "category": "FIN",
+      "reason": "小体量银行，无助于金融情报主线"
+    },
+    {
+      "id": "SY-FIN-011",
+      "name": "Cham Bank",
+      "category": "FIN",
+      "reason": "小体量银行，无助于金融情报主线"
+    },
+    {
+      "id": "SY-FIN-012",
+      "name": "Syria International Islamic Bank",
+      "category": "FIN",
+      "reason": "小体量银行，无助于金融情报主线"
+    },
+    {
+      "id": "SY-GOV-034",
+      "name": "Directorate-General of Antiquities and Museums (Syria)",
+      "category": "GOV",
+      "reason": "例行服务机构，无决策权/情报价值"
+    },
+    {
+      "id": "SY-GOV-037",
+      "name": "General Commission for Scientific Agricultural Research (Syria)",
+      "category": "GOV",
+      "reason": "例行服务机构，无决策权/情报价值"
+    },
+    {
+      "id": "SY-GOV-038",
+      "name": "National Standards and Calibration Laboratory (Syria)",
+      "category": "GOV",
+      "reason": "例行服务机构，无决策权/情报价值"
+    },
+    {
+      "id": "SY-MEDIA-007",
+      "name": "United Group for Publishing Advertising and Marketing",
+      "category": "MEDIA",
+      "reason": "影响力/信源价值低于保留层"
+    },
+    {
+      "id": "SY-MEDIA-008",
+      "name": "Rozana Media",
+      "category": "MEDIA",
+      "reason": "影响力/信源价值低于保留层"
+    },
+    {
+      "id": "SY-MEDIA-009",
+      "name": "Al-Jumhuriya Network (The Republic)",
+      "category": "MEDIA",
+      "reason": "影响力/信源价值低于保留层"
+    },
+    {
+      "id": "SY-MEDIA-010",
+      "name": "Arta for Media and Development",
+      "category": "MEDIA",
+      "reason": "影响力/信源价值低于保留层"
+    },
+    {
+      "id": "SY-NGO-007",
+      "name": "Women Now for Development",
+      "category": "NGO",
+      "reason": "信源重复、无独特档案价值"
+    },
+    {
+      "id": "SY-NGO-008",
+      "name": "Dawlaty",
+      "category": "NGO",
+      "reason": "信源重复、无独特档案价值"
+    },
+    {
+      "id": "SY-NGO-009",
+      "name": "Badael",
+      "category": "NGO",
+      "reason": "信源重复、无独特档案价值"
+    },
+    {
+      "id": "SY-NGO-011",
+      "name": "Justice for Life Organization",
+      "category": "NGO",
+      "reason": "信源重复、无独特档案价值"
+    },
+    {
+      "id": "SY-NGO-012",
+      "name": "Access Center for Human Rights",
+      "category": "NGO",
+      "reason": "信源重复、无独特档案价值"
+    },
+    {
+      "id": "SY-NGO-013",
+      "name": "Huquqyat",
+      "category": "NGO",
+      "reason": "信源重复、无独特档案价值"
+    },
+    {
+      "id": "SY-NGO-014",
+      "name": "PEL - Civil Waves",
+      "category": "NGO",
+      "reason": "信源重复、无独特档案价值"
+    },
+    {
+      "id": "SY-PARTY-005",
+      "name": "People's Will Party",
+      "category": "PARTY",
+      "reason": "边缘党派/未注册，低影响力"
+    },
+    {
+      "id": "SY-PARTY-006",
+      "name": "Syrian Social Nationalist Party - Intifada Wing",
+      "category": "PARTY",
+      "reason": "边缘党派/未注册，低影响力"
+    },
+    {
+      "id": "SY-PARTY-007",
+      "name": "Syrian Democratic Left Party",
+      "category": "PARTY",
+      "reason": "边缘党派/未注册，低影响力"
+    },
+    {
+      "id": "SY-PARTY-008",
+      "name": "National Development Party (Syria)",
+      "category": "PARTY",
+      "reason": "边缘党派/未注册，低影响力"
+    },
+    {
+      "id": "SY-PARTY-009",
+      "name": "Syria Homeland Party",
+      "category": "PARTY",
+      "reason": "边缘党派/未注册，低影响力"
+    },
+    {
+      "id": "SY-PARTY-010",
+      "name": "Kurdish Future Movement in Syria",
+      "category": "PARTY",
+      "reason": "边缘党派/未注册，低影响力"
+    }
+  ],
+  "p3_queue": [
+    "SY-MIL-001",
+    "SY-MIL-002",
+    "SY-MIL-003",
+    "SY-MIL-004",
+    "SY-MIL-005",
+    "SY-GOV-001",
+    "SY-GOV-002",
+    "SY-GOV-003",
+    "SY-GOV-004",
+    "SY-GOV-005",
+    "SY-GOV-006",
+    "SY-GOV-007",
+    "SY-GOV-008",
+    "SY-GOV-009",
+    "SY-GOV-010",
+    "SY-GOV-016",
+    "SY-GOV-017",
+    "SY-GOV-020",
+    "SY-GOV-021",
+    "SY-GOV-028",
+    "SY-GOV-029",
+    "SY-GOV-030",
+    "SY-GOV-031",
+    "SY-GOV-032",
+    "SY-GOV-036",
+    "SY-GOV-040",
+    "SY-FIN-001",
+    "SY-MEDIA-001",
+    "SY-MEDIA-002",
+    "SY-NGO-010",
+    "SY-PARTY-001",
+    "SY-GOV-011",
+    "SY-GOV-012",
+    "SY-GOV-013",
+    "SY-GOV-014",
+    "SY-GOV-015",
+    "SY-GOV-018",
+    "SY-GOV-019",
+    "SY-GOV-022",
+    "SY-GOV-023",
+    "SY-GOV-024",
+    "SY-GOV-025",
+    "SY-GOV-026",
+    "SY-GOV-027",
+    "SY-GOV-033",
+    "SY-GOV-035",
+    "SY-GOV-039",
+    "SY-SOE-001",
+    "SY-SOE-002",
+    "SY-SOE-003",
+    "SY-SOE-004",
+    "SY-SOE-005",
+    "SY-SOE-006",
+    "SY-CORP-001",
+    "SY-CORP-002",
+    "SY-CORP-003",
+    "SY-CORP-006",
+    "SY-CORP-009",
+    "SY-FIN-002",
+    "SY-FIN-007",
+    "SY-FIN-008",
+    "SY-FIN-013",
+    "SY-FIN-014",
+    "SY-ACAD-001",
+    "SY-ACAD-002",
+    "SY-ACAD-010",
+    "SY-ACAD-017",
+    "SY-MEDIA-003",
+    "SY-MEDIA-004",
+    "SY-MEDIA-005",
+    "SY-MEDIA-006",
+    "SY-MEDIA-011",
+    "SY-NGO-001",
+    "SY-NGO-002",
+    "SY-NGO-003",
+    "SY-NGO-004",
+    "SY-NGO-005",
+    "SY-NGO-006",
+    "SY-PARTY-002",
+    "SY-PARTY-003",
+    "SY-PARTY-004"
+  ]
+}

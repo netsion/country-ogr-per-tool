@@ -1,0 +1,337 @@
+{
+  "org_id": "SY-MIL-005",
+  "wikidata_qid": "Q21096224",
+  "basic_info": {
+    "name_original": "قوات سوريا الديمقراطية",
+    "name_zh": "叙利亚民主军",
+    "name_en": "Syrian Democratic Forces",
+    "aliases": [
+      "SDF",
+      "QSD",
+      "قسد",
+      "HSD",
+      "Hêzên Sûriya Demokratîk",
+      "Qiwaat Suriyya al-Dimoqratiyya",
+      "叙利亚民主力量"
+    ],
+    "org_type": "MIL",
+    "org_subtype": "coalition",
+    "country_iso3": "SYR",
+    "hq_country_iso3": "SYR",
+    "founded_date": "2015-10-10",
+    "website": "https://sdf-press.com/en/"
+  },
+  "social_accounts": [
+    {
+      "platform": "twitter",
+      "account_name": "SDF_Syria",
+      "url": "https://x.com/SDF_Syria",
+      "source": 3,
+      "source_note": "官方X账号，账号自述「Official account of the Syrian Democratic Forces」，2026-12经网页搜索确认"
+    },
+    {
+      "platform": "twitter",
+      "account_name": "sdf_press_1",
+      "url": "https://twitter.com/sdf_press_1",
+      "source": 3,
+      "source_note": "wikidata收录的SDF新闻发布账号"
+    },
+    {
+      "platform": "facebook",
+      "account_name": "QSDMedia",
+      "url": "https://facebook.com/QSDMedia",
+      "source": 6,
+      "source_note": "wikidata + 阿语维基百科外链双重印证"
+    }
+  ],
+  "digital_assets": [
+    {
+      "name": "SDF Press 官方新闻网站（英语版入口）",
+      "url": "https://sdf-press.com/en/",
+      "description": "2015-2026年间叙利亚民主军的官方新闻发布与声明渠道，英语与阿语维基百科外部链接均指向该站。",
+      "source": "wikipedia_external_links + phase2骨架website字段"
+    }
+  ],
+  "key_people": [
+    {
+      "person_id": "SY-PERSON-000008",
+      "name": "马兹卢姆·阿卜迪 (مظلوم عبدي)",
+      "title": "总司令 (القائد العام)",
+      "title_description": "SDF最高军事指挥官；2025年3月10日代表SDF与叙过渡政府总统沙拉签署整合协议；2026年8月25日在大马士革宣布SDF解散并全面并入国家机构。",
+      "description": "库尔德族人，英语与阿语维基百科SDF条目信息框均列其为领导人；2026年1月停火协议、8月20日整合完成声明与8月25日解散声明均由其签署或宣布。"
+    },
+    {
+      "person_id": "SY-PERSON-000036",
+      "name": "基诺·加布里埃尔 (كينو غابرييل)",
+      "title": "发言人 (المتحدث الرسمي)",
+      "title_description": "叙利亚礼军事委员会发言人；2018年1月20日起兼任SDF发言人。",
+      "description": "据英语维基百科SDF条目2018年1月记载，其同时担任叙利亚礼军事委员会与SDF两级发言人。"
+    },
+    {
+      "person_id": "SY-PERSON-000037",
+      "name": "法尔哈德·沙米 (فرهاد شامي)",
+      "title": "官方发言人 (الناطق الرسمي)",
+      "title_description": "SDF官方发言人，直至2026年解散。",
+      "description": "英语与阿语维基百科SDF条目信息框领导层均列有其名。"
+    },
+    {
+      "person_id": "SY-PERSON-000038",
+      "name": "努罗兹·艾哈迈德 (نوروز أحمد)",
+      "title": "妇女保卫部队（YPJ）指挥官 (قيادي في وحدات حماية المرأة)",
+      "title_description": "SDF旗下全女性库尔德部队YPJ的指挥官。",
+      "description": "2026年8月25日随阿卜迪赴大马士革出席解散记者会；因国防部拒绝整编YPJ，该部队随后转与内务部谈判（英语维基百科、法国24）。"
+    },
+    {
+      "person_id": "SY-PERSON-000039",
+      "name": "塔拉勒·西洛 (طلال سيلو)",
+      "title": "前发言人 (المتحدث السابق)",
+      "title_description": "2015-2017年SDF发言人，土库曼族，原塞尔柱旅指挥官。",
+      "description": "2016年曾表示联盟由成立时13个派别增至32个、九成新增成员为阿拉伯人；2017年11月15日投向土耳其军方，此后不再担任发言人（英语维基百科）。"
+    }
+  ],
+  "departments": [
+    {
+      "dept_id": "SY-MIL-005-DEPT-001",
+      "name": "人民保卫部队 (وحدات حماية الشعب، YPG)",
+      "head": null,
+      "description": "库尔德族为主的核心武装，SDF的军事骨干与实际指挥核心，2015年创始成员；《经济学人》称SDF「本质上即YPG的分支」；土耳其（及卡塔尔）将其定性为库尔德工人党（PKK）分支。",
+      "parent_dept_id": null
+    },
+    {
+      "dept_id": "SY-MIL-005-DEPT-002",
+      "name": "妇女保卫部队 (وحدات حماية المرأة، YPJ)",
+      "head": null,
+      "description": "全女性库尔德部队，2015年创始成员；2026年8月国防部以「与伊斯兰教相悖」为由拒绝将其纳入陆军，YPJ随后与内务部就女性武装入编展开谈判。",
+      "parent_dept_id": null
+    },
+    {
+      "dept_id": "SY-MIL-005-DEPT-003",
+      "name": "反恐部队 (وحدات مكافحة الإرهاب، YAT)",
+      "head": null,
+      "description": "YPG与YPJ联合编制的特种反恐单位，负责突袭与反恐行动。",
+      "parent_dept_id": null
+    },
+    {
+      "dept_id": "SY-MIL-005-DEPT-004",
+      "name": "叙利亚礼军事委员会 (المجلس العسكري السرياني، MFS)",
+      "head": null,
+      "description": "亚述/叙利亚礼族武装，2015年创始成员；发言人基诺·加布里埃尔出身该部；2019年7月与哈布尔卫队、纳托雷联合组建叙利亚礼-亚述军事委员会。",
+      "parent_dept_id": null
+    },
+    {
+      "dept_id": "SY-MIL-005-DEPT-005",
+      "name": "萨纳德军 (قوات الصناديد)",
+      "head": null,
+      "description": "阿拉伯沙马尔部落的武装，2013年起即与YPG合作打击IS，2015年创始成员。",
+      "parent_dept_id": null
+    },
+    {
+      "dept_id": "SY-MIL-005-DEPT-006",
+      "name": "革命军 (جيش الثوار، JAT)",
+      "head": null,
+      "description": "原自由叙利亚军背景的世俗派阿拉伯/库尔德武装联盟，2015年创始成员，下辖第99步兵旅、北方太阳营等；曾主导曼比季方向作战。",
+      "parent_dept_id": null
+    },
+    {
+      "dept_id": "SY-MIL-005-DEPT-007",
+      "name": "代尔祖尔军事委员会 (المجلس العسكري لدير الزور)",
+      "head": null,
+      "description": "2016年12月8日组建的代尔祖尔方向指挥机构，辖巴加拉青年会等阿拉伯部落武装；2023年其负责人阿布·哈夫拉被捕曾引发东部部落骚乱。",
+      "parent_dept_id": null
+    },
+    {
+      "dept_id": "SY-MIL-005-DEPT-008",
+      "name": "曼比季军事委员会 (المجلس العسكري لمنبج)",
+      "head": null,
+      "description": "2016年4月2日为攻取与治理曼比季而组建，辖曼比季革命营、北方太阳营等；2024年12月经美方斡旋撤出曼比季。",
+      "parent_dept_id": null
+    },
+    {
+      "dept_id": "SY-MIL-005-DEPT-009",
+      "name": "努巴尔·奥扎尼扬烈士旅 (لواء الشهيد نوبار أوزانيان)",
+      "head": null,
+      "description": "亚美尼亚族部队，2019年4月24日（亚美尼亚种族灭绝纪念日104周年）在泰勒戈兰的马尔齐亚教堂成立。",
+      "parent_dept_id": null
+    },
+    {
+      "dept_id": "SY-MIL-005-DEPT-010",
+      "name": "国际革命营/YPG国际营 (الكتيبة الدولية الثورية)",
+      "head": null,
+      "description": "外籍志愿者部队，2017年5月4日由国际反法西斯营更名并入YPG序列。",
+      "parent_dept_id": null
+    }
+  ],
+  "recent_events": [
+    {
+      "date": "2025-03-10",
+      "title": "SDF与叙过渡政府签署整合协议（「3月10日协议」，八点）",
+      "description": "SDF总司令马兹卢姆·阿卜迪在大马士革与叙过渡政府总统艾哈迈德·沙拉签署八点协议：全叙停火；承认库尔德社群为叙利亚国家固有组成部分并保障其公民权与宪法权利；东北部全部民政与军事机构（含边境口岸、机场、油气田）并入国家体制；保障流离失所者回归并支持国家打击阿萨德残余势力；组建联合委员会，最迟于2025年年底前落实协议。协议在美国与欧洲共同推动下签署，获阿拉伯与海湾国家广泛欢迎。",
+      "impact": "开启SDF并入国家机构的转型进程；但因整编方式（保留旅级建制 vs 个人化整编）等分歧，执行长期停滞，双方互指对方阻挠并多次爆发零星冲突（据英语维基百科、半岛电视台分析）。",
+      "source": "https://www.mc-doualiya.com/الشرق-الأوسط/20250311-ماهي-بنود-اتفاق-الإدارة-السورية-مع-سوريا-الديمقراطية-وما-هي-الأليات-التي-نص-عليها"
+    },
+    {
+      "date": "2025-03-29",
+      "title": "东北自治行政机构宣布不遵守过渡政府决定，整合进程遇阻",
+      "description": "叙东北民主自治行政机构（DAANES）表示不遵守新组建的过渡政府的决定，理由是其组成让单一派别得以维持控制、未能代表叙利亚的多元构成。3月10日协议执行因此陷入僵局。",
+      "impact": "2025年下半年协议履行持续延迟，双方零星冲突不断，为2026年1月的军事升级埋下伏笔（英语与阿语维基百科一致记载）。",
+      "source": "https://en.wikipedia.org/wiki/Syrian_Democratic_Forces"
+    },
+    {
+      "date": "2026-01-18",
+      "title": "「一月攻势」后SDF接受十四点停火与全面整合协议",
+      "description": "2026年1月叙过渡政府对东北部SDF控制区发动攻势，SDF相继撤出阿勒颇省及代尔祖尔、拉卡等阿拉伯多数地区，退守哈塞克核心区。1月18日经美国特使汤姆·巴拉克斡旋，总统府公布沙拉与阿卜迪签署的十四点「停火与全面整合协议」：SDF并入国防部，库尔德安全部队（Asayish）并入内务部；立即移交拉卡、代尔祖尔两省行政；移交IS战俘营管理权、全部边境口岸与油气田；哈塞克民政机构并入国家体制；SDF提交高级军事、安全与文职职位名单；含阿夫林与谢赫马克苏德流离失所者回归的人道条款。此前沙拉已于1月16日颁布承认库尔德民族权利、库尔德语列为官方语言的总统令。1月31日双方在大马士革正式签署机构并入协议（法国24）。",
+      "impact": "SDF控制范围大幅收缩至哈塞克一带，东北自治体系进入解体倒计时；后续共识为SDF大部成员编为三个旅并入由阿瓦德·贾塞姆指挥的第60师，另以科巴尼旅编入阿勒颇省方向一个师（英语维基百科）。",
+      "source": "https://www.dw.com/ar/الاتفاق-بين-دمشق-وقوات-قسد-نهاية-الحلم-الكردي-بإدارة-ذاتية/a-75554862"
+    },
+    {
+      "date": "2026-08-20",
+      "title": "阿卜迪宣布军事、安全与行政机构整合完成",
+      "description": "在卡米什利建城百年庆典上，SDF总司令马兹卢姆·阿卜迪宣布SDF军事、安全与行政机构并入叙利亚国家的进程已经完成，并称与SDF相关的非叙利亚籍战斗人员已经撤离。",
+      "impact": "独立武装实体实质终结，仅余政治宣示层面的解散步骤；政府方已接管卡米什利机场与主要油气田等设施（据法国24报道）。",
+      "source": "https://en.wikipedia.org/wiki/Syrian_Democratic_Forces"
+    },
+    {
+      "date": "2026-08-25",
+      "title": "SDF正式宣布解散，全面并入叙利亚国家机构",
+      "description": "阿卜迪与YPJ指挥官努罗兹·艾哈迈德、东北自治区行政委员会共同主席伊尔哈姆·艾哈迈德赴大马士革，与总统沙拉会面后在人民宫举行记者会，以阿拉伯语和库尔德语宣布：「今天我们宣布叙利亚民主军使命的终结，并以负责任的态度宣布将其作为独立军事力量予以解散」，同时宣布解散自治行政机构及其全部军政单位、全面并入国家机构。国防部拒绝将YPJ及部分亲SDF阿拉伯部队纳入陆军（国防部长穆尔哈夫·阿布·卡斯拉称女性服役「与伊斯兰教相悖」），YPJ随后与内务部展开谈判。美国特使巴拉克称此举「历史性」，土耳其表示欢迎。",
+      "impact": "2015年成立、鼎盛期约10万人的SDF作为独立武装联盟正式终结；东北部（AANES）军政体系同步并入大马士革中央体制，叙利亚境内主要武装力量的国家整合基本完成。",
+      "source": "https://www.france24.com/ar/الشرق-الأوسط/20260825-مظلوم-عبدي-يعلن-حل-قوات-سوريا-الديمقراطية-الاندماج-الجيش-السوري-أحمد-الشرع"
+    }
+  ],
+  "related_entities": [
+    {
+      "org_id": null,
+      "org_name": "人民保卫部队 (وحدات حماية الشعب)",
+      "org_type": "MIL",
+      "org_description": "库尔德族为主的核心武装，SDF军事骨干与实际指挥核心，2015年创始成员；土耳其（及卡塔尔）将其定性为库尔德工人党分支。",
+      "relationship_type": "member_of"
+    },
+    {
+      "org_id": null,
+      "org_name": "妇女保卫部队 (وحدات حماية المرأة)",
+      "org_type": "MIL",
+      "org_description": "全女性库尔德部队，2015年创始成员；2026年8月国防部拒绝接收，转与叙内务部谈判入编。",
+      "relationship_type": "member_of"
+    },
+    {
+      "org_id": "SY-PARTY-001",
+      "org_name": "民主联盟党 (حزب الاتحاد الديمقراطي)",
+      "org_type": "PARTY",
+      "org_description": "库尔德政党（PYD），东北自治体系的主导政治力量，被视为SDF背后的政治支柱。",
+      "relationship_type": "affiliated"
+    },
+    {
+      "org_id": null,
+      "org_name": "叙利亚东北自治行政机构（DAANES/AANES） (الإدارة الذاتية لشمال وشرق سوريا)",
+      "org_type": "GOV",
+      "org_description": "俗称「罗贾瓦」的东北自治行政体系；2015-2026年间SDF为其官方军事力量；2026年8月25日与SDF同步宣布解散并入国家机构。",
+      "relationship_type": "parent_org"
+    },
+    {
+      "org_id": null,
+      "org_name": "叙利亚民主委员会 (مجلس سوريا الديمقراطية)",
+      "org_type": "PARTY",
+      "org_description": "SDF的政治代表机构，2015年12月10日成立，人权活动家海赛姆·曼纳与伊尔哈姆·艾哈迈德当选共同主席。",
+      "relationship_type": "affiliated"
+    },
+    {
+      "org_id": "SY-MIL-001",
+      "org_name": "叙利亚武装力量 (القوات المسلحة السورية)",
+      "org_type": "MIL",
+      "org_description": "叙利亚国家军队；2026年8月25日SDF解散后为其整编承接方，英语维基百科明确标注其为SDF的successor。",
+      "relationship_type": "successor"
+    },
+    {
+      "org_id": "SY-GOV-006",
+      "org_name": "叙利亚国防部 (وزارة الدفاع)",
+      "org_type": "GOV",
+      "org_description": "2025年3月协议与2026年1月十四点协议规定的SDF整编接收机构；按共识SDF大部编为三个旅并入第60师；国防部长穆尔哈夫·阿布·卡斯拉。",
+      "relationship_type": "parent_org"
+    },
+    {
+      "org_id": "SY-GOV-001",
+      "org_name": "叙利亚过渡政府 (الحكومة السورية الانتقالية)",
+      "org_type": "GOV",
+      "org_description": "2025年3月10日整合协议的签约对手方；2025-2026年间为SDF法律上的指挥归属（de jure allegiance，据英语维基百科信息框）；2026年1月攻势后主导全面整合。",
+      "relationship_type": "partner"
+    },
+    {
+      "org_id": null,
+      "org_name": "幼发拉底火山联合作战室 (بركان الفرات)",
+      "org_type": "MIL",
+      "org_description": "YPG与自由叙利亚军派别的联合行动组织，科巴尼保卫战中的合作平台，2015年SDF成立前的直接前身（英语维基百科标注其predecessor）。",
+      "relationship_type": "predecessor"
+    },
+    {
+      "org_id": null,
+      "org_name": "美军主导的国际联盟 (التحالف الدولي بقيادة الولايات المتحدة)",
+      "org_type": "MIL",
+      "org_description": "2015年起向SDF提供空投武器、空中支援、特种部队嵌入、训练与装备（至2017年9月军援约22亿美元，美国国防部每年提供数亿美元武器装备训练与津贴）；2015-2026年为SDF最重要的国际伙伴，约900名美军驻叙利亚东部。",
+      "relationship_type": "strategic_alliance"
+    },
+    {
+      "org_id": "SY-MIL-004",
+      "org_name": "叙利亚国民军 (الجيش الوطني السوري)",
+      "org_type": "MIL",
+      "org_description": "土耳其支持的武装联盟，2016-2026年间与SDF长期交战（阿夫林、拉斯艾因、曼比季、科巴尼等）；2025年先行并入国防部，与SDF同为整编对象，故列为sibling并注其对抗历史。",
+      "relationship_type": "sibling"
+    },
+    {
+      "org_id": "SY-MEDIA-011",
+      "org_name": "哈瓦尔通讯社 (وكالة هوار)",
+      "org_type": "MEDIA",
+      "org_description": "ANHA；与东北自治体系和SDF关系密切的库尔德语/阿语新闻机构，SDF时期主要的随军报道媒体。",
+      "relationship_type": "affiliated"
+    }
+  ],
+  "core_business": "叙利亚民主军（SDF，阿语简称「قسد」）是2015年10月10日在哈塞克宣布成立的多族裔武装联盟，库尔德人主导，以人民保卫部队（YPG）为军事骨干和实际指挥核心，旗下包括妇女保卫部队（YPJ）、反恐部队（YAT）、叙利亚礼军事委员会、萨纳德军、革命军等库尔德、阿拉伯、亚述/叙利亚礼、土库曼及亚美尼亚族武装和部分原自由叙利亚军派别，成立时有8个创始签署单位，鼎盛期兵力约10万人（2021年估计约10万，2025年估计5万至10万），2019年起阿拉伯成员占比过半（威尔逊中心2019年调查阿拉伯人占68.7%）。它是叙利亚东北部民主自治行政机构（DAANES/AANES，俗称「罗贾瓦」）的官方军事力量，鼎盛时控制叙利亚约四分之一领土及主要油气田，公开使命是建立一个世俗、民主、联邦化、权力下放的叙利亚。2015年至2019年，SDF在美军主导的国际联盟空中支援与特种部队嵌入下主导打击「伊斯兰国」，先后收复曼比季、泰勒艾卜耶德、塔布卡、拉卡等地，2019年3月攻下巴古兹并宣布IS在叙领土上被彻底击败；此后与土耳其军队及其支持的叙利亚国民军反复交战，土耳其将SDF视为库尔德工人党（PKK）的延伸并多次发动越境军事行动。2024年12月阿萨德政权倒台后，SDF于2025年3月10日与叙过渡政府签署整合协议；2026年1月停火协议后按十四点方案并入国防部（大部编为三个旅并入第60师，科巴尼旅编入阿勒颇方向部队），YPJ未被国防部接收而转与内务部谈判；2026年8月25日总司令马兹卢姆·阿卜迪在大马士革宣布SDF解散并全面并入叙利亚国家机构，东北自治区军政体系同步并入中央体制。另据大赦国际2024年报告，SDF管理的IS嫌疑人员拘留与审判体系存在酷刑、强迫失踪等大规模侵权指控。本档案按「历史/转型机构」原则如实标注其2015-2026年存续及2026年8月解散转型的沿革。",
+  "industries": [
+    "defence_military"
+  ],
+  "apec_stance": "叙利亚不是APEC成员（APEC现有21个成员经济体，均为环太平洋及东亚、大洋洲经济体，叙利亚等西亚北非国家均未加入），因此叙利亚民主军及其后继整编单位与APEC不存在任何关联，亦无任何「参与APEC会议」的事实，不得虚构。该组织的实际国际合作框架是2015年成立以来同美国主导的打击「伊斯兰国」国际联盟的军事伙伴关系——美国国防部每年提供数亿美元武器、装备、训练与津贴，法国曾派顾问部队协助训练；2026年并入叙利亚国家军队后，其成员成为叙利亚武装力量组成部分，适用叙利亚国家层面的国际合作平台，即联合国、阿拉伯国家联盟与伊斯兰合作组织等框架。",
+  "profile": {
+    "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Flag_of_Syrian_Democratic_Forces.svg/330px-Flag_of_Syrian_Democratic_Forces.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "local_path": "minio-store/default/popular-org-profile/sy/SY-MIL-005.png",
+    "minio_path": "default/popular-org-profile/sy/SY-MIL-005.png"
+  },
+  "collection_meta": {
+    "collection_date": "2026-11-28",
+    "phase": "phase3_enriched",
+    "data_sources": [
+      "wikipedia",
+      "wikidata",
+      "official_website",
+      "social_media",
+      "news_search",
+      "web_search"
+    ],
+    "completeness_score": 95,
+    "notes": "2026-08-25宣布解散并全面并入叙利亚武装力量/国防部，按「历史/转型机构」原则如实建档；org schema无dissolved_date字段，解散-整合时间线由recent_events五条覆盖（2025-03-10协议→2025-03-29自治机构抵制→2026-01-18十四点停火协议→2026-08-20整合完成→2026-08-25解散）。related_entities未单列土耳其武装部队：标准relationship_type枚举无「对手/敌对」类型，强行套用合作类枚举将与事实不符，其对抗关系已在core_business、SY-MIL-004条目description及recent_events中说明。人物中文译名采用新华社/主流中文媒体通行音译；基诺·加布里埃尔、法尔哈德·沙米、努罗兹·艾哈迈德、塔拉勒·西洛未注册person_id，按ID规则写null。昵称「قسد」为阿语媒体通用简称。",
+    "quotes": [
+      {
+        "title": "Wikipedia (en): Syrian Democratic Forces",
+        "url": "https://en.wikipedia.org/wiki/Syrian_Democratic_Forces"
+      },
+      {
+        "title": "Wikipedia (ar): قوات سوريا الديمقراطية",
+        "url": "https://ar.wikipedia.org/wiki/%D9%82%D9%88%D8%A7%D8%AA_%D8%B3%D9%88%D8%B1%D9%8A%D8%A7_%D8%A7%D9%84%D8%AF%D9%8A%D9%85%D9%82%D8%B1%D8%A7%D8%B7%D9%8A%D8%A9"
+      },
+      {
+        "title": "France 24 (ar): مظلوم عبدي يعلن حل قوات سوريا الديمقراطية ودمجها في مؤسسات الدولة (2026-08-25)",
+        "url": "https://www.france24.com/ar/الشرق-الأوسط/20260825-مظلوم-عبدي-يعلن-حل-قوات-سوريا-الديمقراطية-الاندماج-الجيش-السوري-أحمد-الشرع"
+      },
+      {
+        "title": "DW (ar): الاتفاق بين دمشق و「قسد」 نهاية الحلم الكردي بإدارة ذاتية؟ (2026-01-18)",
+        "url": "https://www.dw.com/ar/الاتفاق-بين-دمشق-وقوات-قسد-نهاية-الحلم-الكردي-بإدارة-ذاتية/a-75554862"
+      },
+      {
+        "title": "Monte Carlo Doualiya (ar): ماهي بنود اتفاق الإدارة السورية مع سوريا الديمقراطية (2025-03-11)",
+        "url": "https://www.mc-doualiya.com/الشرق-الأوسط/20250311-ماهي-بنود-اتفاق-الإدارة-السورية-مع-سوريا-الديمقراطية-وما-هي-الأليات-التي-نص-عليها"
+      },
+      {
+        "title": "X (official): Syrian Democratic Forces @SDF_Syria",
+        "url": "https://x.com/SDF_Syria"
+      }
+    ]
+  }
+}

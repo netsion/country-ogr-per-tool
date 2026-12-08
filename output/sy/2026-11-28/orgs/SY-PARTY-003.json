@@ -1,0 +1,244 @@
+{
+  "org_id": "SY-PARTY-003",
+  "wikidata_qid": "Q605331",
+  "basic_info": {
+    "name_original": "المنظمة الآثورية الديمقراطية",
+    "name_zh": "亚述民主组织",
+    "name_en": "Assyrian Democratic Organization",
+    "aliases": [
+      "亚述人民主组织",
+      "ADO",
+      "Mtakasto",
+      "Mtakasta",
+      "متكستا",
+      "ܡܛܟܣܬܐ ܐܬܘܪܝܬܐ ܕܝܡܩܪܛܝܬܐ",
+      "Assyrian Democratic Organization (ADO)"
+    ],
+    "org_type": "PARTY",
+    "org_subtype": "opposition_party",
+    "country_iso3": "SYR",
+    "hq_country_iso3": "SYR",
+    "founded_date": "1957-07-15",
+    "website": "https://ado-world.com/"
+  },
+  "social_accounts": [
+    {
+      "platform": "facebook",
+      "account_name": "ADONews (آدو الإخباري)",
+      "url": "https://www.facebook.com/ADONews",
+      "source": 6,
+      "source_note": "WebSearch确认（2026-12-05）：该页标注为「المنظمة الآثورية الديمقراطية - الصفحة الرسمية」官方页，10K+关注，持续发布ADO声明"
+    }
+  ],
+  "digital_assets": [
+    {
+      "name": "官方网站阿语主站",
+      "url": "https://ado-world.com/",
+      "description": "ADO官方网站（WordPress），阿语为主站点，设新闻、声明、出版物等栏目",
+      "source": "curl读取验证（2026-12-05，HTTP 200）；注意骨架原网址 ado-world.org 已失效（301跳转无关停放域名）"
+    },
+    {
+      "name": "官方网站英语版",
+      "url": "https://ado-world.com/en/",
+      "description": "ADO官网英语频道，含大会声明、新闻稿、出版物（Publications）栏目",
+      "source": "官网读取验证（2026-12-05，web_reader）"
+    },
+    {
+      "name": "官网新闻稿/声明栏",
+      "url": "https://ado-world.com/en/press-releases/",
+      "description": "官方声明与新闻稿汇总页（含第14届大会最终声明、对伊拉克联邦法院裁决的声明等）",
+      "source": "搜索结果确认存在（2026-12-05）"
+    }
+  ],
+  "key_people": [
+    {
+      "person_id": "SY-PERSON-000251",
+      "name": "加布里埃尔·穆什·加夫里耶 (Gabriel Moushe Gawrieh)",
+      "title": "主席 (2023-04-29至今)",
+      "title_description": "第14届常规大会当选总秘书处负责人并出任主席，接替达乌德·达乌德；2026年7月获任过渡人民议会议员",
+      "description": "1962年生于卡米什利叙利亚克（东正教）家庭，阿勒颇大学农业工程专业毕业（1982年）；2000年代起进入ADO领导层，系「大马士革宣言」世俗派代表人物之一；2013年12月19日遭巴沙尔政权在卡米什利逮捕，2016年6月获释；2011年起参与反对派政治，个人全国联盟（SNC）会籍标注2012-2025年（英文维基信息框）"
+    },
+    {
+      "person_id": "SY-PERSON-000252",
+      "name": "巴希尔·伊沙克·萨阿迪 (Bashir Isshaq Sa'di)",
+      "title": "副主席 (2023-04-29至今)",
+      "title_description": "第14届大会当选，作为主席副手共同领导总秘书处",
+      "description": "2022年参与ADO与亚述统一党《政治谅解文件》相关事务并被官方通稿点名；英文维基信息框与官网第14届大会最终声明交叉印证其副职地位"
+    },
+    {
+      "person_id": "SY-PERSON-000253",
+      "name": "达乌德·达乌德 (Daoud Daoud)",
+      "title": "前主席 (至2023年4月)",
+      "title_description": "第13届任期主席，因健康原因在第14届大会（2023-04-29）前数月提前卸任",
+      "description": "官网大会最终声明对其任内工作致以高度肯定；英文维基「Gabriel Moushe Gawrieh」条目信息框列其为加夫里耶的前任，两来源交叉印证"
+    },
+    {
+      "person_id": "SY-PERSON-000254",
+      "name": "阿卜杜勒-阿哈德·阿斯特福 (Abdul-Ahad Astepho)",
+      "title": "资深领导人",
+      "title_description": "曾代表ADO出任叙利亚反对派全国联盟（SNC）执行委员会委员",
+      "description": "ADO官网发布的署名报道以其「SNC执行委员会委员」身份刊发（否认SNC与「过渡政府构成」关联的传闻），系该组织在联盟机构中的代表性人物"
+    }
+  ],
+  "departments": [
+    {
+      "name": "总秘书处",
+      "dept_id": "SY-PARTY-003-DEPT-001",
+      "head": "加布里埃尔·穆什·加夫里耶",
+      "description": "最高领导与执行机构，2023年4月第14届常规大会以民主程序选举产生（主席1名、副主席1名及委员若干，任期4年）",
+      "parent_dept_id": null
+    },
+    {
+      "name": "执行办公室（执行委员会）",
+      "dept_id": "SY-PARTY-003-DEPT-002",
+      "head": null,
+      "description": "负责政治与组织两条线日常工作，向大会提交政治与组织报告；第14届大会改选产生新一届成员",
+      "parent_dept_id": null
+    },
+    {
+      "name": "亚述妇女办公室",
+      "dept_id": "SY-PARTY-003-DEPT-003",
+      "head": null,
+      "description": "专门办公室之一，2022年《政治谅解文件》签署相关活动中被官方通稿点名（萨拉·巴尔索姆为该办公室相关人物）；大会同期设专门办公室并强调妇女与青年参与",
+      "parent_dept_id": null
+    }
+  ],
+  "recent_events": [
+    {
+      "date": "2023-04-29",
+      "title": "第14届常规大会在卡米什利举行：加夫里耶当选主席",
+      "description": "ADO于2023年4月29日在叙东北部卡米什利举行第14届常规大会，口号为「为叙利亚克-亚述民族的宪法承认与叙利亚民主而斗争」；大会选举新一届总秘书处，加布里埃尔·穆什·加夫里耶当选主席、巴希尔·萨阿迪为副手，并改选执行委员会；前主席达乌德·达乌德因健康原因于会前数月卸任并获大会致意。大会确认继续深耕「和平与自由阵线」、发展同库尔德民族运动政党的关系、激活国内亚述政党协调与协商委员会机制，并主张联合国安理会第2254号决议框架下的过渡方案",
+      "impact": "确立延续至今的领导层（2026年7月媒体报道仍以该架构称呼），并奠定其「宪法承认+跨族反对派协作」路线（依据官网大会最终声明）",
+      "source": "https://ado-world.com/en/final-statement-of-the-fourteenth-general-conference-of-the-assyrian-democratic-organization-ado/"
+    },
+    {
+      "date": "2024-12-01",
+      "title": "政权更迭后公开庆贺阿萨德政权倒台",
+      "description": "2024年12月8日阿萨德政权垮台后，ADO通过社交媒体发布庆祝内容：视频显示支持者挥舞亚述旗帜与叙利亚反对派旗帜，表达对亚述族群及全体叙利亚人更好未来的期待；加夫里耶称这是叙利亚人民与国家的转折点（具体日期未见于来源，按2024年12月上旬月份级精度记录）",
+      "impact": "由长期被禁/半地下与在野状态转入公开政治参与的标志性节点（依据英文维基百科「Post-Ba'athist rule」章节）",
+      "source": "https://en.wikipedia.org/wiki/Assyrian_Democratic_Organization"
+    },
+    {
+      "date": "2025-01-08",
+      "title": "与亚述统一党发表联合声明：勾勒包容性后阿萨德愿景",
+      "description": "ADO与亚述统一党（SUP）于2025年1月发表联合声明，呼吁叙利亚主导、国际与阿拉伯力量支持的和平过渡，要求建立非教派政府、宪法承认叙利亚克-亚述族群为叙利亚原住民组成部分、保障其文化与语言权利、落实正当代表名额并归还被侵占的亚述村庄（SyriacPress 2025-01-08报道，Welat TV同期刊发）",
+      "impact": "两大亚述政党以2022年《政治谅解文件》为基础统一过渡期诉求，构成叙利亚少数民族阵营对新当局的主要纲领性表态",
+      "source": "https://syriacpress.com/blog/2025/01/08/assyrian-democratic-organization-and-syriac-union-party-outline-vision-for-inclusive-post-assad-syria"
+    },
+    {
+      "date": "2025-03-15",
+      "title": "要求修改3月13日《宪法声明》",
+      "description": "针对2025年3月13日颁布的过渡期《宪法声明》，ADO发表声明呼吁总统艾哈迈德·沙拉予以修改，删除基于宗教或族裔制造分野与冲突的条款；主张建立世俗国家、将少数民族权利写入宪法、组建囊括所有叙利亚社群代表的宪法委员会起草新宪法，并警告过渡期不应延长以防人口结构改变（Welat TV 2025-03-15报道）",
+      "impact": "将其「宪法承认」核心诉求首次直接对准新政权核心法律文件，预示其后与过渡当局在代表权与身份条款上的持续张力",
+      "source": "https://www.welattv.net/en/node/10877"
+    },
+    {
+      "date": "2025-04-01",
+      "title": "亚述新年（Akitu）声明批评过渡当局表现「令人失望」",
+      "description": "ADO在2025年4月1日亚述/巴比伦新年（Kha b'Nissan/Akitu）贺词中指出，新当局对过渡期要务的回应与施政「令人失望、低于许多叙利亚人的预期」，未采取参与性和协商性方式解决难题；批评独揽与垄断、排斥政治力量作用、边缘化民族族群的做法，并要求将Akitu与诺鲁孜一并列为叙利亚国家节日（Welat TV 2025-04-01阿语报道原文）",
+      "impact": "与英文维基所载「Kha b'Nissan感言失望」相呼应，确认其对过渡进程的公开不满立场，亦为其后续进入建制的谈判筹码",
+      "source": "https://welattv.com/en/node/11351"
+    },
+    {
+      "date": "2026-07-01",
+      "title": "主席加夫里耶获任过渡人民议会议员",
+      "description": "叙利亚总统府2026年7月1日公布补全新议会组成的「总统名单」70名委任议员，ADO主席加布里埃尔·穆什·加夫里耶位列其中，作为代表各族群与地方的人选进入过渡期人民议会（SyriacPress 2026-07-01报道；Assyria TV与英文维基「Gabriel Moushe Gawrieh」条目交叉印证）；英文维基ADO条目信息框显示该党在210席议会中占1席",
+      "impact": "该党由在野反对派首次进入正式国家建制，标志叙利亚少数民族政党参与过渡政治的制度化；其在议会内推动少数民族权利与宪法承认议程的实际成效有待观察",
+      "source": "https://syriacpress.com/blog/2026/07/01/ado-leader-gabriel-moushe-gawrieh-appointed-to-syrias-new-peoples-assembly-by-president-al-sharaa/"
+    }
+  ],
+  "related_entities": [
+    {
+      "org_id": "SY-PARTY-004",
+      "org_name": "亚述统一党 (Syriac Union Party)",
+      "org_type": "PARTY",
+      "org_description": "叙利亚叙利亚克族政党，主要活动于东北部；2022年亚述新年（Akitu）前与ADO在美国斡旋下签署《政治谅解文件》（相互承认亚述/叙利亚克/迦勒底等称谓并开展联合政治工作），2025年1月再与ADO发表过渡期联合声明",
+      "relationship_type": "strategic_alliance"
+    },
+    {
+      "org_id": "SY-PARTY-002",
+      "org_name": "库尔德全国委员会 (Kurdish National Council in Syria)",
+      "org_type": "PARTY",
+      "org_description": "叙利亚库尔德族反对派政党联盟（ENKS）；与ADO同属叙利亚反对派全国联盟，并同为2020年7月成立的「和平与自由阵线」成员；据SY-PARTY-002档案，ENKS已于2025年2月宣布退出全国联盟",
+      "relationship_type": "partner"
+    },
+    {
+      "org_id": null,
+      "org_name": "叙利亚反对派全国联盟 (Syrian National Coalition)",
+      "org_type": "PARTY",
+      "org_description": "叙利亚反对派伞形联盟；ADO于2011年10月联盟成立时即加入（英文维基），主席加夫里耶个人会籍标注2012-2025年；政权更迭后联盟架构式微（ENKS 2025年2月退出），ADO自身会籍现状未见单独报道",
+      "relationship_type": "member_of"
+    },
+    {
+      "org_id": null,
+      "org_name": "和平与自由阵线 (Syrian Front for Peace and Freedom)",
+      "org_type": "PARTY",
+      "org_description": "2020年7月由ADO与库尔德全国委员会、叙利亚明日运动、杰济拉与幼发拉底阿拉伯委员会等组成的政党联盟；ADO第14届大会确认继续强化其作用",
+      "relationship_type": "member_of"
+    },
+    {
+      "org_id": "SY-GOV-003",
+      "org_name": "叙利亚人民议会 (People's Assembly of Syria)",
+      "org_type": "GOV",
+      "org_description": "2026年组建的过渡期议会：2026年7月1日ADO主席加夫里耶经「总统名单」获委任为70名议员之一，该党在210席中占1席",
+      "relationship_type": "affiliated"
+    }
+  ],
+  "core_business": "亚述民主组织（ADO，叙利亚克语称Mtakasto/Mtakasta）是叙利亚历史最悠久的亚述/叙利亚克族政党，1957年7月15日由大学生与知识分子在卡布雷霍韦雷（Qabre Hewore）创立，总部设于叙东北部卡米什利，活动重心为杰济拉-幼发拉底地区。其建党宗旨为维护亚述民族的生存与在历史家园的正当民族诉求（政治、文化、行政权利），主张建立统一的世俗、民主、非教派的叙利亚国家，推动宪法层面对叙利亚克-亚述民族身份与语言文化权利的承认，并强调跨教派的民族统一。在复兴党政权时期其活动长期被禁、被迫转入地下（1986年曾遭大规模逮捕，大批成员流亡德国、瑞典），2011年内战爆发后转向公开政治：2011年10月加入叙利亚反对派全国联盟（SNC），2020年7月与库尔德全国委员会等组成「和平与自由阵线」，2022年与亚述统一党（SUP）在美国斡旋下签署《政治谅解文件》。据英文维基百科，该党现有约5000名党员，组织上由总秘书处（2023年4月第14届大会选出）及执行办公室、国内外分部与专门办公室（含妇女办公室）构成，与美国等西方国家保持良好关系。政权更迭后，该党主张包容性政治过渡、批评《宪法声明》中的排他条款，关注哈布尔河谷亚述村庄安全与流离失所者回归、世俗教育与少数民族权利；2026年7月其主席加夫里耶获任过渡人民议会议员，由在野反对派转入正式建制渠道。",
+  "industries": [
+    "public_administration"
+  ],
+  "apec_stance": "叙利亚不是APEC成员（APEC现有21个成员经济体，西亚/中东国家均未加入），亚述民主组织作为叙利亚政党与APEC及其议程不存在任何官方关联，本条目不涉及任何「加入APEC」或「参与APEC会议」的内容。叙利亚实际参与的国际合作框架为联合国、阿拉伯国家联盟与伊斯兰合作组织等；该党的对外交往主要体现为叙利亚反对派全国联盟与「和平与自由阵线」的成员身份、对美国等西方国家的关系经营，以及推动联合国安理会第2254号决议框架下的政治过渡，本身不承担对外经贸职能。",
+  "profile": {
+    "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Mtakasto.svg/330px-Mtakasto.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "local_path": "minio-store/default/popular-org-profile/sy/SY-PARTY-003.png",
+    "minio_path": "default/popular-org-profile/sy/SY-PARTY-003.png"
+  },
+  "collection_meta": {
+    "collection_date": "2026-11-28",
+    "phase": "phase3_enriched",
+    "data_sources": [
+      "wikidata",
+      "wikipedia",
+      "official_website",
+      "news_search",
+      "web_search"
+    ],
+    "completeness_score": 88,
+    "quotes": [
+      {
+        "title": "Assyrian Democratic Organization - Wikipedia（英文维基：创立、SNC、和平与自由阵线、2022谅解文件、政权更迭后动态、2026-07-01议会任命）",
+        "url": "https://en.wikipedia.org/wiki/Assyrian_Democratic_Organization"
+      },
+      {
+        "title": "المنظمة الآثورية الديمقراطية - Wikipedia（阿语维基：1957年7月15日创立、1986年大逮捕、阿语官方名核实）",
+        "url": "https://ar.wikipedia.org/wiki/المنظمة_الآثورية_الديمقراطية"
+      },
+      {
+        "title": "ADO官网：第14届大会最终声明（2023-05-11，大会2023-04-29于卡米什利；加夫里耶当选、萨阿迪副职、达乌德卸任）",
+        "url": "https://ado-world.com/en/final-statement-of-the-fourteenth-general-conference-of-the-assyrian-democratic-organization-ado/"
+      },
+      {
+        "title": "SyriacPress：ADO Leader Gabriel Moushe Gawrieh appointed to Syria's new People's Assembly（2026-07-01，总统名单70人）",
+        "url": "https://syriacpress.com/blog/2026/07/01/ado-leader-gabriel-moushe-gawrieh-appointed-to-syrias-new-peoples-assembly-by-president-al-sharaa/"
+      },
+      {
+        "title": "Welat TV：ADO要求修改《宪法声明》（2025-03-15，世俗国家、少数民族权利入宪、包容宪法委员会）",
+        "url": "https://www.welattv.net/en/node/10877"
+      },
+      {
+        "title": "Welat TV：ADO Akitu声明「排挤政治力量作用与边缘化民族族群不会取得任何成果」（2025-04-01）",
+        "url": "https://welattv.com/en/node/11351"
+      },
+      {
+        "title": "Gabriel Moushe Gawrieh - Wikipedia（1962年生、阿勒颇大学农学、2013-2016被捕、主席任期2023-04-29起、SNC 2012-2025）",
+        "url": "https://en.wikipedia.org/wiki/Gabriel_Moushe_Gawrieh"
+      },
+      {
+        "title": "Welat TV：ADO与叙利亚克联盟党呼吁全面过渡（2025年1月联合声明）",
+        "url": "https://welattv.net/en/node/8689"
+      }
+    ],
+    "notes": "1) 现任领导核实：主席加布里埃尔·穆什·加夫里耶（2023-04-29第14届大会当选，官网大会声明与英文维基交叉印证；2026-07-01 SyriacPress仍以head of the ADO称呼），副主席巴希尔·伊沙克·萨阿迪；任务提示提及的「Elias Nader」经英/阿语多轮检索未发现与ADO领导职务的任何关联，未采信、留空。2) 官网：骨架所载http://ado-world.org已失效（2026-12-05 curl验证：301跳转至无关停放域名thetroutclub.com等），现用官网为ado-world.com（阿语主站，HTTP 200）与/en/英语版；英语维基信息框亦列ado-world.com。3) 译名：name_zh取通行「亚述民主组织」，别名保留「亚述人民主组织」（ID索引键）与Mtakasto/Mtakasta；人名加夫里耶/萨阿迪/达乌德/阿斯特福无新华社通行译名，为规范音译并全文一致。4) 成立日期：阿语维基作1957年7月15日（英语维基仅1957年），取1957-07-15；阿语官方名المنظمة الآثورية الديمقراطية经英/阿语维基双重核实。5) 全国联盟会籍：ADO于2011年10月加入SNC（英文维基），加夫里耶个人会籍标注2012-2025（其维基信息框）；ENKS于2025-02-07宣布退出SNC与叙利亚谈判委员会（见SY-PARTY-002档案），ADO自身会籍现状未见单独报道，存在不确定性。6) 任务提示之「2023年哈塞克袭击案后续」：未检索到ADO就该具体事件的直接声明，本档案以哈布尔河谷亚述村庄流离失所与少数民族安全诉求（官网Khabur专文、英文维基）代述其安全关切；2025年7月苏韦达事件声明亦见于其FB官号（未单独核实URL，未列入recent_events）。7) SNC军事发言人基诺·加布里埃尔（SY-PERSON-000036）的ADO隶属关系未获独立来源确认，未列入key_people。8) 本次为纯在线检索，未产生本地证据散件，_tmp无需清理。"
+  }
+}

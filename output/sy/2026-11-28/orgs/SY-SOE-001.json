@@ -1,0 +1,315 @@
+{
+  "org_id": "SY-SOE-001",
+  "basic_info": {
+    "name_original": "الشركة السورية للبترول",
+    "name_zh": "叙利亚石油公司",
+    "name_en": "Syrian Petroleum Company",
+    "aliases": [
+      "الشركة السورية للنفط",
+      "Syria Petroleum",
+      "SPC"
+    ],
+    "org_type": "SOE",
+    "org_subtype": "state_owned_enterprise",
+    "country_iso3": "SYR",
+    "hq_country_iso3": "SYR",
+    "founded_date": "1974-01-01",
+    "website": "https://spc.sy/",
+    "wikidata_qid": "Q2376438"
+  },
+  "social_accounts": [
+    {
+      "platform": "facebook",
+      "account_name": "SPC.SYR",
+      "url": "https://facebook.com/SPC.SYR",
+      "source": 6,
+      "source_note": "wikidata + english wikipedia"
+    },
+    {
+      "platform": "twitter",
+      "account_name": "SPC_syr",
+      "url": "https://x.com/SPC_syr",
+      "source": 3,
+      "source_note": "公司官方X账号（2026-04-26帖文可确认）"
+    }
+  ],
+  "digital_assets": [
+    {
+      "name": "SPC 平台（现行官方网站）",
+      "url": "https://spc.sy/",
+      "description": "公司现行官方门户（阿语/英语），自述为「负责规范和管理石油部门、监督其政策以确保资源可持续性并实现公共利益的政府机构」平台",
+      "source": "official_website"
+    },
+    {
+      "name": "旧版官方网站（存档状态）",
+      "url": "http://www.spc-sy.com/",
+      "description": "旧政权时期官网，2026年12月实测仍可访问，但内容停留在2011-2012年（国际招标公告、法规PDF、第450号法令、1974年第195号法令等），已停止更新",
+      "source": "official_website"
+    },
+    {
+      "name": "叙利亚石油地图",
+      "url": "http://www.spc-sy.com/ar/images/oil_map.png",
+      "description": "旧官网发布的叙利亚油田分布图页面链接",
+      "source": "official_website"
+    }
+  ],
+  "key_people": [
+    {
+      "person_id": "SY-PERSON-000170",
+      "name": "马希尔·哈利勒·哈桑 (ماهر خليل الحسن)",
+      "title": "首席执行官 (الرئيس التنفيذي)",
+      "title_description": "2026年10月18日第190号总统法令任命",
+      "description": "石油工程师，1986年1月1日生于哈马省，绰号「阿布·穆阿兹」(أبو معتز)；接替离任的尤素福·卡巴拉维出任公司现任首席执行官，任命消息由叙利亚通讯社、半岛电视台等多家媒体报道"
+    },
+    {
+      "person_id": "SY-PERSON-000171",
+      "name": "尤素福·卡巴拉维 (يوسف قبلاوي)",
+      "title": "前首席执行官 (رئيس تنفيذي سابق)",
+      "title_description": "约2025年11月至2026年10月在任",
+      "description": "工程师，出身阿勒颇巴勒斯坦裔家庭；任内代表公司与康菲石油、Novaterra、雪佛龙等谈判并推动炼厂检修（路透社2025-11-18与彭博社2026-10-08报道均以其CEO身份引述）；2026年9月底公司陷入贪腐争议后其公开道歉，10月离任，11月在Eram Business采访中以「前CEO」身份将2030年产量预期下调至60-65万桶/日"
+    },
+    {
+      "person_id": "SY-PERSON-000045",
+      "name": "穆罕默德·巴希尔 (محمد البشير)",
+      "title": "董事会主席 (رئيس مجلس الإدارة)",
+      "title_description": "依2025年第189号法令由能源部长兼任",
+      "description": "现任叙利亚能源部长；依第189号法令第7条，SPC董事会由9人组成、能源部长任主席，CEO为成员，另含财政部、经济与工业部、叙利亚投资局等代表及油气/投资专家2人、法律专家1人"
+    }
+  ],
+  "departments": [
+    {
+      "name": "阿尔富拉特石油公司 (شركة الفرات للبترول)",
+      "dept_id": null,
+      "description": "SPC持股50%的旗舰合资公司，叙利亚最大石油生产商；历史股东包括壳牌、印度石油天然气公司(ONGC)与中国石油天然气集团(CNPC)"
+    },
+    {
+      "name": "代尔祖尔石油公司 (شركة دير الزور للبترول)",
+      "dept_id": null,
+      "description": "SPC持股50%的附属合资公司"
+    },
+    {
+      "name": "阿姆里特石油公司 (شركة عمريت للنفط)",
+      "dept_id": null,
+      "description": "SPC持股50%的附属合资公司"
+    },
+    {
+      "name": "奥达石油公司 (شركة عودة للنفط)",
+      "dept_id": null,
+      "description": "SPC持股50%的附属合资公司"
+    },
+    {
+      "name": "底格里斯石油公司 (شركة دجلة للنفط)",
+      "dept_id": null,
+      "description": "SPC持股50%的附属合资公司"
+    },
+    {
+      "name": "哈扬石油公司 (شركة حيان للنفط)",
+      "dept_id": null,
+      "description": "SPC持股50%的附属合资公司"
+    },
+    {
+      "name": "卡瓦卡布石油公司 (شركة كوكب للنفط، KOC)",
+      "dept_id": null,
+      "description": "SPC持股50%的附属合资公司"
+    }
+  ],
+  "recent_events": [
+    {
+      "date": "2025-09-29",
+      "title": "第189号总统法令：公司重建为国家全资公共持股公司",
+      "description": "总统艾哈迈德·沙拉签发第189号法令，设立「叙利亚石油公司(SPC)」——具有经济性质、国家全资、享有法人及财务行政独立地位的公共持股公司，总部大马士革；公司整体承接石油总局(1974-2025)与精炼总局(2009-2025)及其附属公司在立法文本、合同与协议中的全部权利义务，员工自动转隶；法令将「良治、透明与问责」「进入全球油气市场」列为公司目标",
+      "impact": "旧政权时期分散的石油体制整合为统一国家平台，为后续与国际石油公司签署协议提供法律载体（依据：能源部官网法令全文）",
+      "source": "https://moenergy.gov.sy/ar/decisions/decree-189-of-2025-establishing-the-syrian-petroleum-company-1"
+    },
+    {
+      "date": "2025-11-14",
+      "title": "与阿联酋Dana Gas签署气田再开发谅解备忘录",
+      "description": "Dana Gas与SPC签署MoU，探讨多个气田的潜在再开发与扩建（另见伍德马肯兹2026-01-21新闻稿回顾）",
+      "impact": "政权更迭后首批外资油气合作之一，先于康菲石油协议落地",
+      "source": "https://www.mees.com/2025/11/14/geopolitical-risk/dana-gas-signs-up-to-syrian-gas-development-plan/e11192b0-c167-11f0-ba58-f1bb26e49772"
+    },
+    {
+      "date": "2025-11-18",
+      "title": "与美国康菲石油、Novaterra签署天然气开发勘探谅解备忘录",
+      "description": "SPC、康菲石油与Novaterra签署MoU，覆盖以更新技术标准开发现有气田并勘探新气田，旨在提高国内产量、巩固能源安全；时任CEO尤素福·卡巴拉维表示一年内天然气产量有望提升400-500万立方米/日（2023年叙利亚国内天然气产量已从2011年的87亿立方米跌至约30亿立方米）",
+      "impact": "美国能源巨头重返叙利亚的首个正式合作框架，为公司角度的复产转型标志事件",
+      "source": "https://www.reuters.com/business/energy/syria-signs-gas-cooperation-deal-with-conocophillips-novaterra-2025-11-18/"
+    },
+    {
+      "date": "2026-02-04",
+      "title": "与美国雪佛龙、卡塔尔UCC Holding签署叙利亚首个海上油气勘探谅解备忘录",
+      "description": "SPC、雪佛龙与卡塔尔UCC Holding（Power International Holding旗下）在大马士革签署MoU，探索叙利亚地中海海域海上油气；为叙利亚首个正式海上勘探步骤",
+      "impact": "标志叙利亚油气版图从陆上扩展到海上，政府借此扩大烃产量并吸引外资（阿拉伯电视台、美联社等报道）",
+      "source": "https://english.alarabiya.net/News/middle-east/2026/02/04/syria-signs-landmark-offshore-oil-field-deal-with-chevron-and-a-qatari-investor"
+    },
+    {
+      "date": "2026-06-16",
+      "title": "与康菲石油、Novaterra签署正式气田开发协议",
+      "description": "在能源部主持下，SPC与康菲石油、Novaterra签署正式开发合同，将2025年11月的MoU升级为执行协议（据energyconnects 2026-06-17报道，康菲合作目标为一年内增气400-500万立方米/日）",
+      "impact": "叙利亚战后能源重建进入合同执行阶段，公司国际融资瓶颈有望缓解",
+      "source": "https://moenergy.gov.sy/en/news/under-the-auspices-of-the-ministry-of-energy-a-new-strategic-agreement-enhances-the-development-of-gas-fields-in-syria"
+    },
+    {
+      "date": "2026-06-01",
+      "title": "招标新建40万桶/日重质原油管道",
+      "description": "据贝克研究所2026-09-03研究报告，SPC于2026年6月发布招标，拟新建输量40万桶/日的重质原油管道",
+      "impact": "原油外输瓶颈改造的关键基础设施投资信号（日期仅知月份，源为研究报告回顾）",
+      "source": "https://www.bakerinstitute.org/research/leveraging-oil-gas-and-geography-syrias-postwar-recovery"
+    },
+    {
+      "date": "2026-09-28",
+      "title": "公司治理争议：贪腐指控传闻与CEO公开道歉",
+      "description": "社交媒体流传「财务挪用」指控及一段涉CEO卡巴拉维的视频引发广泛不满，卡巴拉维于9月28日公开道歉；半岛电视台9月29日梳理争议始末；事实核查平台（verify-sy、安纳哈尔）证实当时并未发布免职法令或冻结其资产的命令",
+      "impact": "显示过渡期国企治理与公众监督的张力，公司进入管理层调整前夜（依据：半岛电视台及事实核查报道）",
+      "source": "https://www.aljazeera.net/news/2026/9/29/شبهات-فساد-وقطيع-واعتذار-ما-قصة-الجدل"
+    },
+    {
+      "date": "2026-10-08",
+      "title": "CEO彭博专访：产量约11万桶/日、2027年底目标25万桶/日；两炼厂扩能",
+      "description": "CEO卡巴拉维在伦敦能源情报论坛接受彭博专访：公司当前原油产量约11万桶/日，计划2027年底提升至约25万桶/日；巴尼亚斯炼厂检修后将处理能力由8万桶/日提升至13万桶/日，霍姆斯炼厂拟于2027年1-2月检修、产能由约4.5万桶/日提升至约7万桶/日；并与沙特阿美签柴油长期供货协议（首船10月6日抵叙），另有Trafigura（首船美国休斯敦汽油）、Vitol等每月约20万吨柴油供应安排",
+      "impact": "公司复产路线图最权威公开表述：2026年产量约11万桶/日仍远低于战前38-40万桶/日水平；同时显示公司采购网络由伊朗体系转向海湾和美国供应商",
+      "source": "https://www.rigzone.com/news/wire/syria_expects_to_double_oil_output_in_a_year-08-oct-2026-184797-article/"
+    },
+    {
+      "date": "2026-10-18",
+      "title": "第190号总统法令：马希尔·哈利勒·哈桑出任首席执行官",
+      "description": "总统艾哈迈德·沙拉签发第190号法令，任命工程师马希尔·哈利勒·哈松（ماهر خليل الحسن，生于哈马）为公司首席执行官，接替卡巴拉维；同一时期法令亦涉及叙利亚主权基金负责人任命",
+      "impact": "贪腐争议后管理层换届，公司治理翻页；半岛电视台、叙利亚通讯社等多源报道",
+      "source": "https://sana.sy/presidency/2610225/"
+    }
+  ],
+  "related_entities": [
+    {
+      "org_id": "SY-GOV-016",
+      "org_name": "叙利亚能源部 (وزارة الطاقة)",
+      "org_type": "GOV",
+      "org_description": "上级主管部门：依2025年第189号法令对SPC实施监管，能源部长兼任公司董事会主席",
+      "relationship_type": "parent_org"
+    },
+    {
+      "org_id": null,
+      "org_name": "石油与矿产资源部 (وزارة النفط والثروة المعدنية)",
+      "org_type": "GOV",
+      "org_description": "1974-2025年间的主管部门，2025年3月机构改革中并入新设能源部",
+      "relationship_type": "predecessor"
+    },
+    {
+      "org_id": null,
+      "org_name": "石油总局 (المؤسسة العامة للنفط)",
+      "org_type": "SOE",
+      "org_description": "1974年依第9号法令设立的国家油气勘探生产实体，2025年第189号法令下由SPC整体承接取代",
+      "relationship_type": "predecessor"
+    },
+    {
+      "org_id": null,
+      "org_name": "精炼总局 (المؤسسة العامة للتكرير)",
+      "org_type": "SOE",
+      "org_description": "2009年设立的国家炼油实体，2025年第189号法令下由SPC整体承接取代",
+      "relationship_type": "predecessor"
+    },
+    {
+      "org_id": null,
+      "org_name": "阿尔富拉特石油公司 (شركة الفرات للبترول)",
+      "org_type": "SOE",
+      "org_description": "SPC持股50%的合资公司，叙利亚最大石油生产商；历史外方股东包括壳牌、ONGC、CNPC（战前）",
+      "relationship_type": "subsidiary"
+    },
+    {
+      "org_id": null,
+      "org_name": "康菲石油 (ConocoPhillips)",
+      "org_type": "CORP",
+      "org_description": "美国能源公司：2025年11月18日与SPC签气田MoU，2026年6月16日签正式气田开发协议；亦参与2026年5月海上勘探MoU（据energyconnects回顾）",
+      "relationship_type": "partner"
+    },
+    {
+      "org_id": null,
+      "org_name": "Novaterra Energy",
+      "org_type": "CORP",
+      "org_description": "美国能源公司，与康菲石油同为SPC天然气开发协议伙伴",
+      "relationship_type": "partner"
+    },
+    {
+      "org_id": null,
+      "org_name": "雪佛龙 (Chevron)",
+      "org_type": "CORP",
+      "org_description": "美国石油公司，2026年2月4日与SPC、卡塔尔UCC Holding签署叙利亚首个海上油气勘探MoU",
+      "relationship_type": "partner"
+    },
+    {
+      "org_id": null,
+      "org_name": "UCC Holding（Power International Holding旗下）",
+      "org_type": "CORP",
+      "org_description": "卡塔尔企业集团，雪佛龙-SPC海上勘探MoU的卡塔尔方伙伴；其牵头财团亦承建叙利亚电力重建项目",
+      "relationship_type": "partner"
+    },
+    {
+      "org_id": null,
+      "org_name": "Dana Gas (دانا للغاز)",
+      "org_type": "CORP",
+      "org_description": "阿联酋沙迦天然气公司，2025年11月14日与SPC签署气田再开发与扩建MoU",
+      "relationship_type": "partner"
+    }
+  ],
+  "core_business": "叙利亚石油公司（SPC）是叙利亚国家全资的油气勘探、开发与生产公共持股公司，总部设于大马士革。其前身为1974年依第9号法令设立的石油总局（及2009年设立的精炼总局）；2025年9月29日总统艾哈迈德·沙拉签发第189号法令将其重建为公共持股公司，整体承接两大总局及附属公司的全部权利义务，成为统管油气勘探、钻井、开发、生产、炼油及相关活动的国家中央平台。公司经营叙利亚东部和中部主要油田——哈塞克省鲁梅兰、沙达迪、哈乌拉、杰贝萨、苏韦达尼耶一带及代尔祖尔地区（2011年3月曾占叙利亚原油产量约55%；1974年产量4400万桶、2009年达6800万桶并产气55亿立方米）；2011年8月18日被美国列入制裁名单，内战期间产量暴跌。2024年12月政权更迭后进入恢复期：2026年上半年全国原油产量1480万桶（约合8.1万桶/日，仍低于2010年战前水平约79%），2026年10月公司产量约11万桶/日，管理层提出2027年底25万桶/日、2030年60-65万桶/日目标；同时推进巴尼亚斯炼厂（检修后13万桶/日）与霍姆斯炼厂（目标7万桶/日）扩能，并以沙特阿美、Trafigura、Vitol等长约进口柴油汽油弥补缺口。公司通过持股50%的阿尔富拉特石油公司（叙利亚最大生产商）等7家合资公司运营，正与康菲石油、Novaterra（气田开发协议）、雪佛龙与UCC Holding（海上勘探MoU）、Dana Gas（气田再开发）等美欧海湾伙伴合作，并招标新建40万桶/日重质原油管道。第189号法令明确以「良治、透明与问责」及国际最佳实践为目标，意在2011年以来制裁阴影下重塑治理、与旧政权时期体制切割；2026年9-10月的贪腐争议与CEO更替显示治理转型仍在进行。",
+  "industries": [
+    "energy_oil_gas"
+  ],
+  "apec_stance": "叙利亚不是APEC成员（APEC现有21个成员经济体均位于环太平洋区域，西亚/中东国家均未加入，叙利亚不参与APEC任何议程）。叙利亚的实际国际合作框架包括：联合国及其专门机构、阿拉伯国家联盟、伊斯兰合作组织成员资格；当前主要对外经贸关系集中于能源与重建领域——与美国康菲石油、雪佛龙、Novaterra及欧洲TotalEnergies、卡塔尔UCC Holding/QatarEnergy、阿联酋Dana Gas等签署油气协议，与沙特阿美建立柴油长期供应安排，与约旦签署天然气购销协议，并与欧洲复兴开发银行（EBRD）洽谈能源项目合作。",
+  "profile": {
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Syrian_Petroleum_Company_logo.svg/250px-Syrian_Petroleum_Company_logo.svg.png",
+    "local_path": "minio-store/default/popular-org-profile/sy/SY-SOE-001.png",
+    "minio_path": "default/popular-org-profile/sy/SY-SOE-001.png"
+  },
+  "collection_meta": {
+    "collection_date": "2026-12-05",
+    "phase": "phase3_enriched",
+    "data_sources": [
+      "wikidata",
+      "wikipedia",
+      "official_website",
+      "government_website",
+      "news_search",
+      "research_reports"
+    ],
+    "quotes": [
+      {
+        "title": "能源部官网：第189号法令全文（2025-09-29，设立叙利亚石油公司SPC）",
+        "url": "https://moenergy.gov.sy/ar/decisions/decree-189-of-2025-establishing-the-syrian-petroleum-company-1"
+      },
+      {
+        "title": "Wikidata Q2376438 (Syrian Petroleum Company)",
+        "url": "https://www.wikidata.org/wiki/Q2376438"
+      },
+      {
+        "title": "English Wikipedia: Syrian Petroleum Company",
+        "url": "https://en.wikipedia.org/wiki/Syrian_Petroleum_Company"
+      },
+      {
+        "title": "Arabic Wikipedia: الشركة السورية للبترول",
+        "url": "https://ar.wikipedia.org/wiki/الشركة_السورية_للبترول"
+      },
+      {
+        "title": "Reuters: Syria signs gas cooperation deal with ConocoPhillips and Novaterra (2025-11-18)",
+        "url": "https://www.reuters.com/business/energy/syria-signs-gas-cooperation-deal-with-conocophillips-novaterra-2025-11-18/"
+      },
+      {
+        "title": "Bloomberg via Rigzone: Syria Expects to Double Oil Output in a Year (2026-10-08，CEO专访)",
+        "url": "https://www.rigzone.com/news/wire/syria_expects_to_double_oil_output_in_a_year-08-oct-2026-184797-article/"
+      },
+      {
+        "title": "Alarabiya English: Syria signs landmark offshore oil field deal with Chevron and a Qatari investor (2026-02-04)",
+        "url": "https://english.alarabiya.net/News/middle-east/2026/02/04/syria-signs-landmark-offshore-oil-field-deal-with-chevron-and-a-qatari-investor"
+      },
+      {
+        "title": "SANA: 第190号法令任命马希尔·哈利勒·哈桑为首席执行官 (2026-10-18)",
+        "url": "https://sana.sy/presidency/2610225/"
+      },
+      {
+        "title": "Al Jazeera: شبهات فساد و«قطيع» واعتذار.. ما قصة الجدل حول «السورية للبترول»؟ (2026-09-29)",
+        "url": "https://www.aljazeera.net/news/2026/9/29/شبهات-فساد-وقطيع-واعتذار-ما-قصة-الجدل"
+      }
+    ],
+    "completeness_score": 87,
+    "notes": "本次P3丰富核实：(1) 阿语官方名核实为「الشركة السورية للبترول」（第189号法令原文+公司官网spc.sy自述）；任务提示的「شركة العماد للنفط」经两次搜索（阿语精确短语+组合词）均无相关结果，未录入任何字段以免编造；旧名「الشركة السورية للنفط」（英文维基所记阿语写法）已录aliases。(2) 官网更新：骨架原website http://www.spc-sy.com/ 实测仍在线但内容停留在2011-2012年（旧政权时期官网），现行官网为 https://spc.sy/（SPC Platform），旧站移入digital_assets。(3) 管理层：现任CEO马希尔·哈利勒·哈桑（2026-10-18第190号法令，SANA+半岛+aliqtisadiya三源）；前CEO尤素福·卡巴拉维（路透2025-11-18+彭博/Rigzone 2026-10-08+Eram采访）；能源部长巴希尔依法令兼任董事会主席（SY-PERSON-000045）。英文维基infobox所列「Nabih Khristin, Director-General」无第二独立来源佐证，未录入。(4) 产量口径：政权更迭初期具体数字未获可靠双源，采用2026-10彭博专访（约11万桶/日）、2026上半年1480万桶（Arab News）、战前38-40万桶/日（半岛/美驻叙使馆投资指南）等可溯源数据。"
+  }
+}

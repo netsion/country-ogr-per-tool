@@ -1,0 +1,263 @@
+{
+  "org_id": "SY-SOE-002",
+  "basic_info": {
+    "name_original": "الشركة السورية للاتصالات",
+    "name_zh": "叙利亚电信",
+    "name_en": "Syrian Telecom",
+    "aliases": [
+      "Syrian Telecommunications Establishment",
+      "مؤسسة الاتصالات السورية",
+      "الشركة السورية للاتصالات",
+      "STE"
+    ],
+    "org_type": "SOE",
+    "org_subtype": "state_owned_enterprise",
+    "country_iso3": "SYR",
+    "hq_country_iso3": "SYR",
+    "founded_date": "1975-07-10",
+    "website": "http://www.ste.gov.sy/",
+    "wikidata_qid": "Q7663248"
+  },
+  "social_accounts": [
+    {
+      "platform": "facebook",
+      "account_name": "syriantelecomcompany",
+      "url": "https://www.facebook.com/syriantelecomcompany",
+      "source": 6,
+      "source_note": "Wikidata P2013 与英文维基百科交叉确认"
+    },
+    {
+      "platform": "telegram",
+      "account_name": "syriantelecom25",
+      "url": "https://t.me/syriantelecom25",
+      "source": 19,
+      "source_note": "搜索发现的官方频道（频道名 SyrianTelecomS.A，与官网公布的服务邮箱 syriantelecom25@gmail.com 前缀一致）"
+    }
+  ],
+  "digital_assets": [
+    {
+      "name": "官方网站（已失效）",
+      "url": "http://www.ste.gov.sy/",
+      "description": "Wikidata 记录的主域名。截至2026-12-05验证：DNS无法解析（本地与代理均不可达），Wayback Machine 最后快照为2017-12-19。官网失效情况已如实标注。",
+      "source": "wikidata + wayback_machine"
+    },
+    {
+      "name": "官方网站（备选域名，已失效）",
+      "url": "http://www.syriantelecom.com.sy/",
+      "description": "英文维基百科与 Wikidata 记录的域名。截至2026-12-05验证不可访问；Wayback Machine 2022-04-01 快照显示当时官网提供固定电话、ADSL、租用线路、企业业务、Tarassul自助服务门户、电子账单与招标信息，客服热线199，总部地址为大马士革马泽区法耶兹·曼苏尔街（MAZZEH, FAYEZ MANSOUR ST., DAMASCUS）。",
+      "source": "wikipedia + wayback_machine (2022-04-01快照)"
+    },
+    {
+      "name": "国家级互联网自治系统 AS29256 与 AS29386",
+      "url": "",
+      "description": "叙利亚全国12家互联网服务商经由该公司拥有的这两个自治系统接入运行，即公司承担国家级ISP/NSP（互联网服务与骨干网络提供）角色；英文与阿拉伯文维基百科交叉确认。",
+      "source": "wikipedia_en + wikipedia_ar"
+    }
+  ],
+  "key_people": [
+    {
+      "person_id": "SY-PERSON-000172",
+      "name": "贾马勒丁·哈提卜 (جمال الدين الخطيب)",
+      "title": "董事长 (رئيس مجلس إدارة الشركة السورية للاتصالات)",
+      "title_description": "2025年10月25日签署Medusa海缆登陆协议时职务为公司业务管理委员会主任（رئيس لجنة تسيير الأعمال），2025年12月起以董事会主席身份公开活动｜三级演进：受命主持事务（至迟2025-03）→业务管委会主任（2025-09~11）→董事长（2025-12-28 起）；2026-09-13 塔尔图斯-塞浦路斯 Ebla 海缆协议（CYTA+美国 UNIFI）",
+      "description": "政权更迭后新任公司治理层负责人。代表公司与西班牙Medusa Submarine Cable System签署塔尔图斯海缆登陆协议；2026年9月公开表示公司承担连接公民与机构、支持国家经济的国民角色；2026年11月与总经理共同向财政部长穆罕默德·耶斯尔·巴尔尼耶汇报公司财务需求。人物职务经Medusa官方新闻稿、公司官方Facebook账号及SANA多方交叉确认。"
+    },
+    {
+      "person_id": "SY-PERSON-000173",
+      "name": "穆罕默德·卡迈勒·法哈尔 (محمد كمال الفحل)",
+      "title": "总经理兼首席执行官 (المدير العام المهندس)",
+      "title_description": "工程师，公司总经理（CEO）｜2026-05-14 股东大会就任总经理，接替 غسان عكاش（2025-02~2026-05）；董事长 SY-PERSON-000172",
+      "description": "英文维基百科信息框列其为CEO（转写Kamal Alfahel）；2026年6月公司官方Facebook贴文与2026年11月财政部会晤报道均确认其为总经理/首席执行官，与董事长贾马勒丁·哈提卜共同管理公司。三个独立来源交叉确认。"
+    }
+  ],
+  "departments": [
+    {
+      "name": "中央管理局 (الإدارة المركزية)",
+      "dept_id": null,
+      "head": null,
+      "description": "总部综合管理部门，见于2022年官网存档结构",
+      "parent_dept_id": null
+    },
+    {
+      "name": "商业管理局 (الإدارة التجارية)",
+      "dept_id": null,
+      "head": null,
+      "description": "负责商业运营与客户业务，见于2022年官网存档结构",
+      "parent_dept_id": null
+    },
+    {
+      "name": "技术管理局 (الإدارة الفنية)",
+      "dept_id": null,
+      "head": null,
+      "description": "负责网络与交换传输技术运维，见于2022年官网存档结构",
+      "parent_dept_id": null
+    },
+    {
+      "name": "信息管理局 (إدارة المعلوماتية)",
+      "dept_id": null,
+      "head": null,
+      "description": "负责信息系统与数据业务，见于2022年官网存档结构",
+      "parent_dept_id": null
+    },
+    {
+      "name": "财务管理局 (الإدارة المالية)",
+      "dept_id": null,
+      "head": null,
+      "description": "负责公司财务与资费结算，见于2022年官网存档结构",
+      "parent_dept_id": null
+    },
+    {
+      "name": "人力资源管理局 (إدارة الموارد البشرية)",
+      "dept_id": null,
+      "head": null,
+      "description": "见于2022年官网存档结构",
+      "parent_dept_id": null
+    },
+    {
+      "name": "公司事务司 (مديرية شؤون الشركة)",
+      "dept_id": null,
+      "head": null,
+      "description": "见于2022年官网存档结构",
+      "parent_dept_id": null
+    },
+    {
+      "name": "省级分公司网络 (الفروع الإقليمية)",
+      "dept_id": null,
+      "head": null,
+      "description": "15个省级电信分支：大马士革、大马士革乡村、阿勒颇、霍姆斯、哈马、拉塔基亚、塔尔图斯、代尔祖尔、拉卡、哈塞克、卡米什利、伊德利卜、德拉、库奈特拉、苏韦达（2022年官网存档列举；政权更迭后部分战区分支运营状况可能变化）",
+      "parent_dept_id": null
+    }
+  ],
+  "recent_events": [
+    {
+      "date": "2025-05-13",
+      "title": "通信部启动SilkLink国家光纤骨干项目，公司承担骨干运营基础",
+      "description": "叙利亚通信与信息技术部于2025年5月启动SilkLink（سيلك لينك）项目：建设约4500公里全国光纤骨干网，连接大马士革、阿勒颇等主要城市程控交换局，按ITU-T G.652/G.655标准建设、容量可扩展（项目官方页称可达10Tbps），并规划建设数据中心与国际海缆登陆站，目标将叙利亚打造为欧亚数据走廊与区域互联网枢纽。",
+      "impact": "该项目是国家互联网骨干的现代化主路径，叙利亚电信作为国家级骨干与国际出口运营方，是项目落地与后续运维的核心执行主体。",
+      "source": "https://developingtelecoms.com/telecom-technology/optical-fixed-networks/19731-stc-wins-bid-for-syrias-us-800m-silklink-fibre-project.html"
+    },
+    {
+      "date": "2025-10-25",
+      "title": "与西班牙Medusa签署塔尔图斯海缆登陆协议——叙利亚首条新国际海缆",
+      "description": "在通信与信息技术部长阿卜杜勒-萨拉姆·海卡尔（عبد السلام هيكل，SY-PERSON-000051）见证下，公司时任业务管理委员会主任贾马勒丁·哈提卜与Medusa CEO Norman Albi在塔尔图斯签署协议，Medusa海底光缆系统将登陆叙利亚，建立东西向（欧洲-中东-亚洲）新路由；多家媒体称之为叙利亚首条国际海缆连接协议。",
+      "impact": "打破长期依赖Aletar（1997年）与Ugarit两条老海缆的国际出口格局，是制裁解除后国际数字基础设施合作的标志性事件。",
+      "source": "https://medusascs.com/news/tartous-syria-medusa-signs-agreement-with-syria-telecom-to-establish-a-new-east-to-west-route/"
+    },
+    {
+      "date": "2026-02-09",
+      "title": "沙特STC集团中标SilkLink项目（约30亿沙特里亚尔/8亿美元）",
+      "description": "沙特电信集团（stc Group）宣布经竞争性招标中标并签署叙利亚政府SilkLink光纤项目协议，项目价值约30亿沙特里亚尔（约合8亿美元），内容含4500公里全国光纤网、数据中心与国际海缆登陆站；另有行业媒体报道STC将取得项目公司75%股权。此前叙利亚政府曾与Zain、Etisalat、stc、Ooredoo就光纤网络扩展进行谈判。",
+      "impact": "海湾资本深度进入叙利亚电信基础设施，骨干网升级与区域互联网枢纽建设获得资金与运营能力支撑；公司作为国家骨干运营方，其网络设施与STC运营的项目衔接方式值得持续关注。",
+      "source": "https://developingtelecoms.com/telecom-technology/optical-fixed-networks/19731-stc-wins-bid-for-syrias-us-800m-silklink-fibre-project.html"
+    },
+    {
+      "date": "2026-06-14",
+      "title": "Aletar国际海缆断裂，全国互联网大幅降速；公司称遭系统性破坏，6月17日修复",
+      "description": "连接塔尔图斯与埃及亚历山大的Aletar国际海缆（1997年4月投运，约787公里，2对光纤，由埃及电信、叙利亚电信与黎巴嫩电信部联合体拥有）于2026年6月14日18:50 UTC在距塔尔图斯登陆站约4.5公里处断裂，造成全国性连接质量恶化。公司经SANA宣布系针对基础设施的系统性破坏行为的一部分，并启动应急路由：将流量切换至Ugarit海缆（239公里，塔尔图斯-塞浦路斯Pentaskhinos）及经土耳其的跨境陆缆。技术队伍抢修后于6月17日宣布光纤接续完成、流量恢复正常。",
+      "impact": "凸显叙利亚国际出口高度依赖两条老旧海缆的单点脆弱性，也展示了公司既有的海缆抢修与多路由应急能力；官方破坏指控未附技术取证细节，国际分析（Kentik/Doug Madory）倾向于近岸段受损。",
+      "source": "https://www.submarinenetworks.com/en/systems/asia-europe-africa/aletar/syrian-telecom-claims-sabotage-on-aletar"
+    },
+    {
+      "date": "2026-08-06",
+      "title": "光纤到户（FTTH）服务「برق نت」向代尔祖尔等省持续推进",
+      "description": "公司代尔祖尔分支宣布启动「برق نت」（Barq Net，闪电网络）光纤网络敷设工程，覆盖代尔祖尔多个街区及城市新区，属于面向全国各省份推广光纤到户（FTTH）的总体计划；公司官方Facebook此前亦持续发布各省FTTH推广动态。",
+      "impact": "FTTH是政权更迭后公司最主要的用户侧升级工程，与SilkLink骨干、Medusa海缆共同构成国家数字重建的用户-骨干-国际三层结构。",
+      "source": "https://www.facebook.com/syriantelecomcompany/posts/-خطوة-جديدة-نحو-اتصالات-أسرع-وأكثر-استقراراً-باشرت-السورية_للاتصالات-بتنفيذ-الاع/1435140278646494/"
+    }
+  ],
+  "related_entities": [
+    {
+      "org_id": "SY-GOV-020",
+      "org_name": "叙利亚通信与信息技术部 (وزارة الاتصالات وتقانة المعلومات)",
+      "org_type": "government_ministry",
+      "org_description": "公司上级主管部门。现任部长阿卜杜勒-萨拉姆·海卡尔（عبد السلام هيكل，SY-PERSON-000051）。英文维基百科信息框明确公司Parent为该部；1975年成立时隶属邮电与技术部（现建制沿革后为通信与信息技术部）。SilkLink、国际海缆登陆等公司重大事项均由该部牵头见证。",
+      "relationship_type": "parent_org"
+    },
+    {
+      "org_id": "SY-CORP-001",
+      "org_name": "Syriatel (سيريتل)",
+      "org_type": "telecom_operator",
+      "org_description": "叙利亚最大移动通信运营商（国有化后由国家控股背景）。据英文维基百科，叙利亚全国12家服务商经由叙利亚电信拥有的AS29256与AS29386接入运行，Syriatel的移动回传、互联结算与国际出口依赖公司骨干网与网关设施；阿拉伯文维基百科将两者互列为相关条目。",
+      "relationship_type": "partner"
+    },
+    {
+      "org_id": "SY-CORP-002",
+      "org_name": "MTN Syria (إم تي إن سوريا)",
+      "org_type": "telecom_operator",
+      "org_description": "叙利亚第二大移动运营商（MTN集团原持有，后受制裁与股权转让影响）。与Syriatel同样经由公司拥有/运营的国家骨干网与自治系统实现网间互联并接入国际出口；阿拉伯文维基百科将两者互列为相关条目。",
+      "relationship_type": "partner"
+    },
+    {
+      "org_id": null,
+      "org_name": "埃及电信 (Telecom Egypt)",
+      "org_type": "telecom_operator",
+      "org_description": "Aletar海缆系统（塔尔图斯-亚历山大，1997年投运）联合体成员及共同拥有方；2026年6月海缆断裂事件中的对端修复协作方。",
+      "relationship_type": "partner"
+    },
+    {
+      "org_id": null,
+      "org_name": "黎巴嫩电信部 (وزارة الاتصالات اللبنانية)",
+      "org_type": "government_ministry",
+      "org_description": "Aletar海缆系统联合体成员（据Submarine Networks对该系统的介绍）。",
+      "relationship_type": "partner"
+    },
+    {
+      "org_id": null,
+      "org_name": "Medusa海底光缆系统 (Medusa Submarine Cable System)",
+      "org_type": "submarine_cable_system",
+      "org_description": "西班牙主导的地中海东西向海底光缆系统。2025年10月25日与公司签署协议登陆塔尔图斯，成为叙利亚新的国际出口路由。",
+      "relationship_type": "supplier"
+    }
+  ],
+  "core_business": "叙利亚电信（STE）是叙利亚国家电信运营商与国家级互联网骨干/国际出口运营方。前身为1975年7月10日依据第1935号法令设立的叙利亚电信机构（مؤسسة الاتصالات السورية），隶属通信主管部门，长期垄断固定电话、国际电话与电报业务；政权更迭前后已完成公司化改制（الشركة السورية للاتصالات），由通信与信息技术部主管。作为ISP/NSP，公司拥有并运营AS29256与AS29386两个自治系统，叙利亚全国12家互联网服务商（含Syriatel、MTN Syria等移动运营商）经由其骨干网接入与互联，公司掌握网间互联与国际结算关口。国际出口方面：运营Aletar海缆（塔尔图斯-亚历山大，1997年投运，787公里，与埃及电信、黎巴嫩电信部组成联合体）与Ugarit海缆（塔尔图斯-塞浦路斯，239公里），并保留经土耳其的跨境陆缆备份路由；2025年10月与西班牙Medusa系统签署塔尔图斯登陆协议，规划新增东西向国际海缆。业务线覆盖：固定电话（全国性垄断经营者）、ADSL宽带、光纤到户FTTH（「برق نت/Barq Net」工程，宣称速率可达1000Mbps）、租用线路、企业专网与电子服务（账单查询、Tarassul自助门户、招标采购），客服热线199，组织上设中央、商业、技术、信息、财务、人力六大管理局及公司事务司，下辖大马士革等15个省级分支。战时互联网管制沿革：2011年以来叙利亚政府多次利用对基础设施的中央化控制实施全国断网——2011年11月末、2012年11月29日（Renesys测得92%路由网络、84个IP段离线）、2013年5月初等多次大范围中断，战争亦致约三分之二国土长时间与国家电信网断开，基础设施损毁严重。制裁解除与重建阶段：与沙特STC主导的SilkLink骨干项目（4500公里、约8亿美元）衔接推进骨干现代化，设备层面历史上曾引入韩国ST-Samsung方案与INTRACOM无线系统（2006年起），当前设备升级供应商动态尚无可证实细节。",
+  "industries": [
+    "telecommunications"
+  ],
+  "apec_stance": "叙利亚不是APEC成员（APEC现有21个成员经济体，西亚/中东国家均未加入），叙利亚电信及其主管部门不存在任何参与APEC合作或会议的记录。该公司参与的实际国际合作框架为：联合国下属国际电信联盟（ITU，2026年11月叙利亚参加ITU选举活动）、阿拉伯国家联盟区域电信合作，以及阿加迪尔/大阿拉伯自由贸易区框架下的区域经贸往来。当前主要对外经贸关系：沙特STC集团对SilkLink国家光纤骨干项目的约8亿美元投资、西班牙Medusa海缆系统的塔尔图斯登陆合作、2024年12月政权更迭后美欧制裁解除进程中的电信基础设施重建与设备采购开放。",
+  "profile": null,
+  "collection_meta": {
+    "collection_date": "2026-11-28",
+    "phase": "phase3_enriched",
+    "data_sources": [
+      "wikidata",
+      "wikipedia_en",
+      "wikipedia_ar",
+      "official_website_archive",
+      "news_search",
+      "social_media",
+      "submarine_cable_industry_media"
+    ],
+    "completeness_score": 80,
+    "quotes": [
+      {
+        "title": "Syrian Telecom - Wikipedia (English)",
+        "url": "https://en.wikipedia.org/wiki/Syrian_Telecom"
+      },
+      {
+        "title": "شركة الاتصالات السورية - ويكيبيديا العربية",
+        "url": "https://ar.wikipedia.org/wiki/%D8%B4%D8%B1%D9%83%D8%A9_%D8%A7%D9%84%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA_%D8%A7%D9%84%D8%B3%D9%88%D8%B1%D9%8A%D8%A9"
+      },
+      {
+        "title": "Medusa官方新闻稿：Medusa Signs Agreement with Syria Telecom to Establish a New East-to-West Route (2025-10-25)",
+        "url": "https://medusascs.com/news/tartous-syria-medusa-signs-agreement-with-syria-telecom-to-establish-a-new-east-to-west-route/"
+      },
+      {
+        "title": "Developing Telecoms: Stc wins bid for Syria's US$800m Silklink fibre project (2026-02-09)",
+        "url": "https://developingtelecoms.com/telecom-technology/optical-fixed-networks/19731-stc-wins-bid-for-syrias-us-800m-silklink-fibre-project.html"
+      },
+      {
+        "title": "Submarine Networks: Syrian Telecom Claims \"Sabotage\" on Aletar Subsea Cable (2026-06-19)",
+        "url": "https://www.submarinenetworks.com/en/systems/asia-europe-africa/aletar/syrian-telecom-claims-sabotage-on-aletar"
+      },
+      {
+        "title": "Arab News: Syria restores internet traffic via Tartus-Alexandria cable after 'sabotage' (2026-06-17)",
+        "url": "https://www.arabnews.com/middle-east/syria-restores-internet-traffic-via-tartus-alexandria-cable-after-sabotage-2647574"
+      },
+      {
+        "title": "叙利亚电信官网2022年存档快照（Wayback Machine）",
+        "url": "http://web.archive.org/web/20220401184118/http://syriantelecom.com.sy/"
+      }
+    ],
+    "notes": "1) 官网验证：http://www.ste.gov.sy/ 与 http://www.syriantelecom.com.sy/ 截至2026-12-05均不可达（DNS无法解析/超时），已如实标注并采用Wayback快照（2017/2022）佐证历史官网结构；官网2022版权页自称为『الشركة السورية للاتصالات』，阿文维基条目名『شركة الاتصالات السورية』且注明前身为『مؤسسة الاتصالات السورية』（STE）。2) 人名音译：穆罕默德·卡迈勒·法哈尔（محمد كمال الفحل）与贾马勒丁·哈提卜（جمال الدين الخطيب）未见新华社通行译名，按规范音译；两名人物职务均经≥2独立来源交叉验证（Medusa官方新闻稿、公司官方Facebook、SANA、财政部会晤报道、英文维基）。3) 伊德利卜的『شركة اتصالات سوريا / TELECOMSY』（telecomsy.gov.sy）为独立地方运营商，与本公司关系未获证实，未混入本画像。4) departments结构来源为2022年官网存档，政权更迭后可能已调整。5) 关键事件（Medusa协议、STC中标、Aletar断缆）均≥2独立来源。"
+  }
+}
