@@ -1,0 +1,304 @@
+{
+  "org_id": "SN-SOE-002",
+  "basic_info": {
+    "name_original": "Société des Pétroles du Sénégal (PETROSEN)",
+    "name_zh": "塞内加尔国家石油公司",
+    "name_en": "Petrosen",
+    "aliases": [
+      "PETROSEN Holding SA",
+      "Société nationale des pétroles du Sénégal",
+      "Groupe Petrosen",
+      "佩特罗森"
+    ],
+    "org_type": "SOE",
+    "org_subtype": "state_owned_enterprise",
+    "country_iso3": "SEN",
+    "hq_country_iso3": "SEN",
+    "founded_date": "1981-05-01",
+    "website": "https://www.petrosen.sn",
+    "wikidata_qid": "Q113322019"
+  },
+  "social_accounts": [
+    {
+      "platform": "linkedin",
+      "account_name": "Groupe PETROSEN",
+      "url": "https://www.linkedin.com/company/petrosen/",
+      "source": null,
+      "source_note": "LinkedIn 官方公司主页（2026年12月抓取验证，页面标题为 Groupe PETROSEN | LinkedIn）"
+    },
+    {
+      "platform": "other",
+      "account_name": "Groupe Petrosen 官方网站",
+      "url": "https://www.petrosen.sn/",
+      "source": null,
+      "source_note": "官网页脚设有 Facebook/X/Instagram/YouTube 图标，但均为占位链接（href=#），未公布真实账号地址，故不列具体社交平台账号"
+    }
+  ],
+  "digital_assets": [
+    {
+      "name": "集团官网新闻中心 (Actualités)",
+      "url": "https://petrosen.sn/actualites/",
+      "description": "发布集团新闻、公报与项目动态的官方新闻页面",
+      "source": "official_website"
+    },
+    {
+      "name": "石油天然气区块许可地图 (Carte des permis et des blocs)",
+      "url": "https://petrosen.sn/carte-des-permis-et-des-blocs/",
+      "description": "展示塞内加尔沉积盆地油气勘探开发区块与许可证分布的官方地图页面",
+      "source": "official_website"
+    },
+    {
+      "name": "公开报告与法规文件库 (Rapports / Décrets et lois / Contrats)",
+      "url": "https://petrosen.sn/rapports/",
+      "description": "发布集团报告、油气法令法规与产品分成合同等透明度文件的官方页面",
+      "source": "official_website"
+    },
+    {
+      "name": "内部办公门户 (Intranet)",
+      "url": "https://petrosen.sn/intranet/",
+      "description": "面向集团员工的内部办公门户公开入口",
+      "source": "official_website"
+    }
+  ],
+  "key_people": [
+    {
+      "person_id": "SN-PERSON-000128",
+      "name": "蒂耶尔诺·塞杜·利 (Thierno Seydou Ly)",
+      "title": "总经理 (Directeur général)",
+      "title_description": "PETROSEN Holding SA 总经理，2026年7月1日部长会议任命",
+      "description": "石油工程师，毕业于巴黎综合理工学院（École Polytechnique），曾任能源与石油部碳氢化合物司司长，2022年5月起出任 Petrosen E&P 子公司总经理（2025年3月离任）。2026年7月1日经共和国总统法耶主持的部长会议任命，接替阿利乌内·盖耶出任 PETROSEN Holding 总经理，同年7月20日正式就职。"
+    },
+    {
+      "person_id": "SN-PERSON-000129",
+      "name": "蒂贾尼·尼亚斯 (Tidjani Niass)",
+      "title": "董事长 (Président du conseil d'administration)",
+      "title_description": "PETROSEN Holding SA 董事会主席，2026年3月4日部长会议任命",
+      "description": "石油工程师。2026年3月4日经部长会议任命为塞内加尔国家石油公司（PETROSEN HOLDING）董事会主席，接替约瑟夫·桑贝塞内·迪亚塔 (Joseph Sambesene Diatta)。"
+    },
+    {
+      "person_id": null,
+      "name": "阿利乌内·盖耶 (Alioune Gueye)",
+      "title": "前总经理 (Ancien Directeur général)",
+      "title_description": "2024年至2026年7月任 PETROSEN Holding 总经理",
+      "description": "在2024年8月28日集团官方活动通报中已以 PETROSEN Holding 总经理身份在任；2026年7月1日部长会议改组国家企业管理层时由蒂耶尔诺·塞杜·利接替卸任，并在集团 LinkedIn 官方页面完成交接。"
+    }
+  ],
+  "departments": [
+    {
+      "name": "勘探生产子公司 (Petrosen E&P – Exploration/Production)",
+      "dept_id": "SN-SOE-002-DEPT-001",
+      "head": null,
+      "description": "集团上游板块，负责油气推动（promotion）、勘探、评估、开发与生产；持有 Sangomar 油田18%权益、GTA 跨毛里塔尼亚 LNG 项目5%权益，并自2026年4月起独家持有 Yakaar-Teranga 气田许可。",
+      "parent_dept_id": null
+    },
+    {
+      "name": "贸易与服务子公司 (Petrosen T&S – Trading/Services)",
+      "dept_id": "SN-SOE-002-DEPT-002",
+      "head": null,
+      "description": "集团下游板块，负责油品贸易（进出口）、储运与分销，2021年10月在 Diamniadio 开设首座 Petrosen 加油站；并推进 Senegal Fertilizer Company（SEFCO）达喀尔尿素化肥厂项目（拟以本地产天然气为原料，力争2029年投用，扭转塞内加尔每年约10万吨尿素进口局面）。",
+      "parent_dept_id": null
+    },
+    {
+      "name": "塞内加尔天然气管网公司 (Réseau Gazier du Sénégal (RGS))",
+      "dept_id": "SN-SOE-002-DEPT-003",
+      "head": "约瑟夫·桑贝塞内·迪亚塔 (Joseph Sambesene Diatta)",
+      "description": "集团天然气中游板块，负责天然气运输管网建设运营。迪亚塔于2024年7月18日被任命为其董事会主席（卸任 Petrosen 董事长后仍任此职）。",
+      "parent_dept_id": null
+    },
+    {
+      "name": "非洲炼油公司 (Société Africaine de Raffinage (SAR))",
+      "dept_id": "SN-SOE-002-DEPT-004",
+      "head": null,
+      "description": "集团炼油板块，位于达喀尔，Petrosen 持股46%，负责原油炼制及相关下游活动。",
+      "parent_dept_id": null
+    },
+    {
+      "name": "特兰加海事服务公司 (Teranga Naval Services SA (TNS))",
+      "dept_id": "SN-SOE-002-DEPT-005",
+      "head": null,
+      "description": "集团海事保障板块，负责油气田及邻近设施的安全保卫，以及往返海上平台的物流海运服务。",
+      "parent_dept_id": null
+    }
+  ],
+  "recent_events": [
+    {
+      "date": "2024-05-13",
+      "title": "Petrosen T&S 发布 SEFCO 达喀尔尿素厂市场与碳捕集两项研究",
+      "description": "5月13日 Petrosen Trading & Services 举行成果通报会，公布其尿素化肥厂（Senegal Fertilizer Company, SEFCO）项目的市场研究与碳捕集潜力研究，拟利用本国海上的天然气就地生产氮肥，目标2029年前后投用，替代每年约10万吨尿素进口；研究获英国政府 Manufacturing Africa 计划支持。",
+      "impact": "标志集团向天然气下游非能源利用（化肥）多元化延伸，若落地将降低塞内加尔化肥进口依赖并提升天然气本地价值。",
+      "source": "https://petrosen.sn/projet-de-construction-dune-usine-duree/"
+    },
+    {
+      "date": "2024-06-10",
+      "title": "Sangomar 油田产出首桶油，塞内加尔正式成为产油国",
+      "description": "Petrosen 宣布其持股18%（澳大利亚 Woodside 持82%并任作业者）的 Sangomar 海上油田生产首桶原油，使塞内加尔正式跻身石油生产国行列。",
+      "impact": "为塞内加尔带来石油出口收入与财政分成，Petrosen 作为国家参股方获得相应收益与油气行业运营经验（据法文维基百科 Petrosen 条目）。",
+      "source": "https://fr.wikipedia.org/wiki/Petrosen"
+    },
+    {
+      "date": "2024-12-10",
+      "title": "媒体披露 BP 在 GTA 项目上超额计费，毛、塞两国股东面临追索抉择",
+      "description": "据披露的独立审计（RPS Energy）结论，BP 在 GTA 液化天然气项目成本中存在超额计费问题；项目股东为英国 BP（60%，作业者）、美国 Kosmos Energy（30%）以及塞内加尔 Petrosen 与毛里塔尼亚 SMH（各5%），两国国家公司须决定是否追索。",
+      "impact": "对 Petrosen 治理与成本控制能力构成压力，凸显国家公司在国际作业者主导项目中的利益保障问题。",
+      "source": "https://rimweb.net/2024/12/10/gaz-surfacturation-par-bp-des-couts-du-projet-gta-que-feront-la-mauritanie-et-le-senegal/"
+    },
+    {
+      "date": "2025-01-02",
+      "title": "GTA 跨毛里塔尼亚 LNG 项目投产，塞内加尔启动天然气商业化",
+      "description": "Petrosen 宣布与英国 BP 合作的 Grand Tortue Ahmeyim（GTA）气田开井产气，标志毛里塔尼亚—塞内加尔跨边界液化天然气项目开始商业化生产（Petrosen 持5%，BP 作业者持60%，Kosmos 持30%，毛方 SMH 持5%）。",
+      "impact": "塞内加尔首次实现 LNG 生产与出口能力，Petrosen 由此进入天然气液化出口产业链（据法文维基百科 Petrosen 条目； minesactu 随后报道首批天然气出口佐证）。",
+      "source": "https://fr.wikipedia.org/wiki/Petrosen"
+    },
+    {
+      "date": "2025-04-18",
+      "title": "GTA 项目首批天然气装载出口",
+      "description": "BP 宣布从 GTA 项目出口首批天然气产品，项目由 Petrosen（塞方）与毛里塔尼亚国家碳氢化合物公司（SMH）代表两国国家参与，BP 与 Kosmos Energy 为国际合作伙伴。",
+      "impact": "LNG 货物收入开始流入，为塞内加尔外汇收入与 Petrosen 分成提供新来源。",
+      "source": "https://minesactu.info/2025/04/18/senegal-mauritanie-bp-exporte-la-premiere-production-de-gaz-du-projet-gta/"
+    },
+    {
+      "date": "2026-03-04",
+      "title": "部长会议改组董事会：蒂贾尼·尼亚斯出任 Petrosen 董事长",
+      "description": "3月4日部长会议任命石油工程师蒂贾尼·尼亚斯（Tidjani Niass）为 PETROSEN HOLDING 董事会主席，接替约瑟夫·桑贝塞内·迪亚塔（后者留任天然气管网公司 RGS 董事长）。",
+      "impact": "费耶政府持续调整国家企业管理层，Petrosen 董事会治理进入新阶段。",
+      "source": "https://www.dakaractu.com/Les-nominations-en-Conseil-des-Ministres-du-Mercredi-04-Mars-2026_a269743.html"
+    },
+    {
+      "date": "2026-04-23",
+      "title": "Kosmos Energy 退出 Yakaar-Teranga 气田，Petrosen 独家获得100%许可",
+      "description": "总理奥斯曼·松科宣布：4月22日签署美国 Kosmos Energy 与 Petrosen 联合退出 Cayar 区块（Yakaar-Teranga 气田）许可的协议，且塞内加尔无需支付任何财务补偿；随后将以部长令确认并向 Petrosen 独家授予新许可，气田目标2028-2029年投产供应国内市场。",
+      "impact": "Petrosen 首次100%持有大型天然气藏许可，国家完全掌控该战略气田开发节奏，但亦需独立承担开发资金与技术风险。",
+      "source": "https://www.rfi.fr/fr/afrique/20260425-s%C3%A9n%C3%A9gal-la-compagnie-am%C3%A9ricaine-kosmos-energy-se-retire-du-bloc-gazier-yakaar-teranga"
+    },
+    {
+      "date": "2026-07-01",
+      "title": "蒂耶尔诺·塞杜·利出任 PETROSEN Holding 总经理",
+      "description": "7月1日部长会议任命前能源与石油部碳氢化合物司司长、前 Petrosen E&P 总经理蒂耶尔诺·塞杜·利（Thierno Seydou Ly）为 PETROSEN Holding 总经理，接替阿利乌内·盖耶；其于7月20日正式就职。",
+      "impact": "「技术官僚回归」执掌国家石油公司，预计将强化对 GTA、Sangomar 与 Yakaar-Teranga 三大项目的国家权益管理。",
+      "source": "https://www.sikafinance.com/marches/senegal-le-polytechnicien-thierno-seydou-ly-nomme-a-la-tete-de-petrosen-holding_62719"
+    },
+    {
+      "date": "2026-08-25",
+      "title": "Woodside 半年报：Sangomar 日产约9.9万桶、可靠性99.5%，二期评估推进",
+      "description": "Woodside 发布截至6月30日的半年报：Sangomar 油田上半年生产可靠性99.5%，日均产量约9.9万桶，Woodside 权益产量1500万桶油当量（同比增4%）；公司正推进二期（Phase 2）开发评估。",
+      "impact": "Sangomar 运行超出预期，若二期落地将进一步增厚 Petrosen 18%权益对应的收益与塞内加尔财政分成。",
+      "source": "https://www.ndarinfo.com/Sangomar-Woodside-affiche-une-fiabilite-de-production-de-995_a46395.html"
+    }
+  ],
+  "related_entities": [
+    {
+      "org_id": "SN-GOV-016",
+      "org_name": "塞内加尔能源与石油部 (Ministère de l'Énergie et du Pétrole)",
+      "org_type": "GOV",
+      "org_description": "塞内加尔主管能源与碳氢化合物政策的政府部门，对 Petrosen 行使监管（tutelle）职责。",
+      "relationship_type": "regulated_by"
+    },
+    {
+      "org_id": "SN-SOE-006",
+      "org_name": "非洲炼油公司 (Société africaine de raffinage (SAR))",
+      "org_type": "SOE",
+      "org_description": "位于达喀尔的炼油企业，Petrosen 持股46%，集团官网将其列为四大子公司板块之一。",
+      "relationship_type": "subsidiary"
+    },
+    {
+      "org_id": "SN-SOE-001",
+      "org_name": "塞内加尔国家电力公司 (Senelec (Société nationale d'Électricité du Sénégal))",
+      "org_type": "SOE",
+      "org_description": "塞内加尔国家电力公司，与 Petrosen 同属国家能源板块；Yakaar-Teranga 等国内天然气开发面向国内发电市场，两者构成天然气—电力产业链上下游关联。",
+      "relationship_type": "sibling"
+    },
+    {
+      "org_id": null,
+      "org_name": "伍德赛德能源公司 (Woodside Energy)",
+      "org_type": "CORP",
+      "org_description": "澳大利亚上市能源公司，Sangomar 油田作业者，持82%权益；Petrosen 持18%。",
+      "relationship_type": "partner"
+    },
+    {
+      "org_id": null,
+      "org_name": "英国石油公司 (BP)",
+      "org_type": "CORP",
+      "org_description": "英国跨国石油公司，跨毛里塔尼亚—塞内加尔 GTA 液化天然气项目作业者，持60%权益。",
+      "relationship_type": "partner"
+    },
+    {
+      "org_id": null,
+      "org_name": "科斯莫斯能源公司 (Kosmos Energy)",
+      "org_type": "CORP",
+      "org_description": "美国独立油气公司，GTA 项目持30%权益；原为 Yakaar-Teranga 气田合作方，2026年4月退出并将许可让渡予 Petrosen。",
+      "relationship_type": "partner"
+    },
+    {
+      "org_id": null,
+      "org_name": "塞内加尔国家追偿协会 (Société Nationale de Recouvrement (SNR))",
+      "org_type": "SOE",
+      "org_description": "塞内加尔国有企业，持有 Petrosen 1%股份（国家另持99%）。",
+      "relationship_type": "minority_shareholder"
+    },
+    {
+      "org_id": null,
+      "org_name": "毛里塔尼亚国家碳氢化合物公司 (Société Mauritanienne des Hydrocarbures (SMH))",
+      "org_type": "SOE",
+      "org_description": "毛里塔尼亚国家石油公司，依据2018年两国政府间跨边界油气田合作协定与 Petrosen 各持 GTA 项目5%权益。",
+      "relationship_type": "partner"
+    }
+  ],
+  "core_business": "Petrosen（塞内加尔国家石油公司，PETROSEN SA / PETROSEN Holding SA）是塞内加尔碳氢化合物领域国家政策的执行工具，为股份有限公司（société anonyme），由塞内加尔国家持股99%、国家追偿协会（SNR）持股1%，接受能源与石油部监管，总部位于达喀尔。集团采用财务控股架构，覆盖油气全产业链：上游由 Petrosen E&P 负责推动、勘探、评估与生产，持有 Sangomar 油田18%权益（澳大利亚 Woodside 持82%并任作业者，2024年6月产出首桶油，使塞内加尔成为产油国），持有跨毛里塔尼亚 GTA 液化天然气项目5%权益（英国 BP 持60%任作业者、美国 Kosmos Energy 持30%、毛方 SMH 持5%，2025年初投产并出口），并在2026年4月 Kosmos 退出后独家获得 Yakaar-Teranga 气田100%许可（目标2028-2029年投产供国内市场）。中游由塞内加尔天然气管网公司（RGS）负责天然气运输管网，特兰加海事服务公司（TNS）负责油气田安保与海上物流。下游由 Petrosen T&S 负责油品贸易（进出口）、储运与分销（2021年10月在 Diamniadio 开设首座 Petrosen 加油站），持有非洲炼油公司（SAR）46%股权参与炼油，并推进 SEFCO 达喀尔尿素化肥厂项目以本地天然气为原料实现化肥自给。据法文维基百科，公司2024年营业额约1267亿西非法郎。集团以「2030愿景」为纲领，立志成为一体化、多元化、业绩与治理俱佳的非洲标杆国家石油集团。",
+  "industries": [
+    "energy_oil_gas"
+  ],
+  "apec_stance": "塞内加尔不是亚太经合组织（APEC）成员，Petrosen 作为国家石油公司与 APEC 机制不存在成员关系或合作记录，apec_stance 不适用。该公司的国际合作围绕具体油气项目展开：上游与澳大利亚 Woodside Energy（Sangomar 油田作业者，82%权益）、英国 BP（跨毛里塔尼亚 GTA LNG 项目作业者，60%权益）、美国 Kosmos Energy（GTA 持30%权益；原 Yakaar-Teranga 气田合作方，2026年4月退出）合作，并与毛里塔尼亚国家碳氢化合物公司（SMH）依据2018年两国政府间协定共同开发跨边界 GTA 气田；下游与技术类合作包括英国政府 Manufacturing Africa 计划（SEFCO 尿素厂可行性研究）等。塞内加尔实际参与的区域合作框架为非洲联盟、西非国家经济共同体（CEDEAO）、西非经济货币联盟等非洲/西非机制，而非 APEC。",
+  "profile": {
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Petrosen.logo_noir.jpg",
+    "local_path": "minio-store/default/popular-org-profile/sy/SN-SOE-002.jpg",
+    "minio_path": "default/popular-org-profile/sy/SN-SOE-002.jpg"
+  },
+  "collection_meta": {
+    "collection_date": "2026-12-05",
+    "phase": "phase3_enriched",
+    "data_sources": [
+      "wikidata",
+      "official_website",
+      "wikipedia_fr",
+      "news_search",
+      "linkedin",
+      "government_portal"
+    ],
+    "completeness_score": 87,
+    "notes": "P3 enrichment 2026-12-05: leadership (DG Thierno Seydou Ly since 2026-07-01; PCA Tidjani Niass since 2026-03-04) cross-confirmed by vie-publique.sn, DakarActu, SikaFinance, Jeune Afrique, PressAfrik; ownership 99% State + 1% SNR per official website; group structure (E&P, T&S, RGS, SAR 46%, TNS) per official holding presentation; GTA stakes BP 60/Kosmos 30/Petrosen 5/SMH 5 per multiple press; official site footer social icons are placeholder links (no real URLs). | 2026-12-09 P5 cross-ref：key_people 中无人物档案者 person_id 置 null（Plan A，姓名保留，registry 映射可逆查）",
+    "quotes": [
+      {
+        "title": "Petrosen — Wikipédia (français)",
+        "url": "https://fr.wikipedia.org/wiki/Petrosen"
+      },
+      {
+        "title": "Groupe Petrosen – L'énergie pour le développement durable (site officiel)",
+        "url": "https://www.petrosen.sn/"
+      },
+      {
+        "title": "Présentation de Petrosen Holding – Groupe Petrosen (site officiel)",
+        "url": "https://petrosen.sn/presentation-de-petrosen-holding/"
+      },
+      {
+        "title": "Sénégal : la compagnie américaine Kosmos Energy se retire du bloc gazier Yakaar-Teranga (RFI, 2026-04-25)",
+        "url": "https://www.rfi.fr/fr/afrique/20260425-s%C3%A9n%C3%A9gal-la-compagnie-am%C3%A9ricaine-kosmos-energy-se-retire-du-bloc-gazier-yakaar-teranga"
+      },
+      {
+        "title": "Sénégal : Le Polytechnicien Thierno Seydou Ly nommé à la tête de Petrosen Holding (SikaFinance, 2026-07-01)",
+        "url": "https://www.sikafinance.com/marches/senegal-le-polytechnicien-thierno-seydou-ly-nomme-a-la-tete-de-petrosen-holding_62719"
+      },
+      {
+        "title": "Les nominations en Conseil des Ministres du Mercredi 04 Mars 2026 (DakarActu)",
+        "url": "https://www.dakaractu.com/Les-nominations-en-Conseil-des-Ministres-du-Mercredi-04-Mars-2026_a269743.html"
+      },
+      {
+        "title": "Sangomar : Woodside affiche une fiabilité de production de 99,5% (NdarInfo, 2026-08-25)",
+        "url": "https://www.ndarinfo.com/Sangomar-Woodside-affiche-une-fiabilite-de-production-de-995_a46395.html"
+      },
+      {
+        "title": "Groupe PETROSEN | LinkedIn (page officielle)",
+        "url": "https://www.linkedin.com/company/petrosen/"
+      }
+    ]
+  }
+}

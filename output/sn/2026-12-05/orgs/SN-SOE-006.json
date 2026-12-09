@@ -1,0 +1,317 @@
+{
+  "org_id": "SN-SOE-006",
+  "basic_info": {
+    "name_original": "Société africaine de raffinage",
+    "name_zh": "非洲炼油公司",
+    "name_en": "African Refining Company (SAR)",
+    "aliases": [
+      "SAR",
+      "African Refining Company (SAR)",
+      "Mbao炼油厂（La raffinerie de Mbao）"
+    ],
+    "org_type": "SOE",
+    "org_subtype": "state_owned_enterprise",
+    "country_iso3": "SEN",
+    "hq_country_iso3": "SEN",
+    "founded_date": "1961-01-01",
+    "website": "http://www.sar.sn",
+    "wikidata_qid": "Q3487617"
+  },
+  "social_accounts": [
+    {
+      "platform": "facebook",
+      "account_name": "Société Africaine de Raffinage - SAR",
+      "url": "https://www.facebook.com/profile.php?id=61560186509035",
+      "source": 6
+    }
+  ],
+  "digital_assets": [
+    {
+      "name": "官方网站（法语）",
+      "url": "http://www.sar.sn",
+      "description": "SAR 官方网站，设企业介绍、治理、活动（炼油/产品/实验室/安全）、关键数据、新闻与视频库等栏目；总部地址为达喀尔共和国大道15号，工厂位于 Rufisque 公路18公里处（Mbao）。",
+      "source": "official_website"
+    },
+    {
+      "name": "官网视频资料库（Vidéothèque）",
+      "url": "https://www.sar.sn/fr/medias/",
+      "description": "包含《SAR 2024 机构宣传片》《聚焦非洲炼油公司（SAR）》《SAR 如何炼制 Sangomar 原油》等视频资料。",
+      "source": "official_website"
+    }
+  ],
+  "key_people": [
+    {
+      "person_id": "SN-PERSON-000137",
+      "name": "马马杜·阿比布·迪奥普 (Mamadou Abib Diop)",
+      "title": "总经理 (Directeur général)",
+      "title_description": "公司最高经营管理者",
+      "description": "工艺工程师（ingénieur en génie des procédés），依据第2024-1020号法令于2024年5月被任命为 SAR 总经理（官方 Facebook 资料称自2024年5月2日起执掌），任内主导 Sangomar 原油炼化、公司转型及与土耳其 Yamata 集团的第二炼油厂合作。"
+    },
+    {
+      "person_id": "SN-PERSON-000138",
+      "name": "阿达马·法耶 (Adama Faye)",
+      "title": "董事会主席 (Président du Conseil d'administration)",
+      "title_description": "主持董事会，负责公司治理与战略",
+      "description": "企业管理（gestionnaire）出身，曾任能源、石油与矿业部管理干部；2025年9月17日经部长会议任命为 SAR 董事会主席（接替自2024年7月起任职的帕普·莫克塔尔·萨尔）。"
+    },
+    {
+      "person_id": null,
+      "name": "达乌达·凯贝 (Daouda Kebe)",
+      "title": "执行运营总监 (Directeur Executive Operations)",
+      "title_description": "负责炼油生产与运营",
+      "description": "官网组织架构列名，分管执行运营板块。"
+    },
+    {
+      "person_id": null,
+      "name": "乌米·法尔 (Oumy Fall)",
+      "title": "战略、前瞻与项目总监 (Directrice Stratégie, Prospective et Projets)",
+      "title_description": "负责战略规划与重大项目（含 SAR 2）",
+      "description": "官网组织架构列名，分管战略、前瞻与项目。"
+    },
+    {
+      "person_id": null,
+      "name": "穆伊穆娜·迪奥普·迪亚涅 (Maimouna Diop Diagne)",
+      "title": "商业与市场营销总监 (Directrice commerciale et marketing)",
+      "title_description": "负责成品油销售与市场",
+      "description": "官网组织架构列名，分管商业与营销。"
+    },
+    {
+      "person_id": null,
+      "name": "乌马尔·亚亚·索 (Oumar Yaya Sow)",
+      "title": "财务与会计总监 (Directeur financier et comptable)",
+      "title_description": "负责财务与会计",
+      "description": "官网组织架构列名，分管财务与会计。"
+    }
+  ],
+  "departments": [
+    {
+      "name": "执行运营板块 (Executive Operations)",
+      "dept_id": "SN-SOE-006-DEPT-001",
+      "head": "达乌达·凯贝 (Daouda Kebe)",
+      "description": "统管炼油生产与运营执行。",
+      "parent_dept_id": null
+    },
+    {
+      "name": "技术部 (Direction technique)",
+      "dept_id": "SN-SOE-006-DEPT-002",
+      "head": "乌斯曼·塞姆贝纳 (Ousmane Sembene)",
+      "description": "负责炼油装置技术管理与维护，覆盖常压蒸馏、重整及 Merox 等装置。",
+      "parent_dept_id": "SN-SOE-006-DEPT-001"
+    },
+    {
+      "name": "商业与市场营销部 (Direction commerciale et marketing)",
+      "dept_id": "SN-SOE-006-DEPT-003",
+      "head": "穆伊穆娜·迪奥普·迪亚涅 (Maimouna Diop Diagne)",
+      "description": "负责成品油（丁烷、汽油、煤油、柴油、重油等）销售与全国市场供应。",
+      "parent_dept_id": null
+    },
+    {
+      "name": "战略、前瞻与项目部 (Direction Stratégie, Prospective et Projets)",
+      "dept_id": "SN-SOE-006-DEPT-004",
+      "head": "乌米·法尔 (Oumy Fall)",
+      "description": "负责公司转型战略与重大项目（SAR 2 现代化改造与第二炼油厂、Sea-line 供应线、SAR Academy 人才培养等）。",
+      "parent_dept_id": null
+    },
+    {
+      "name": "财务与会计部 (Direction financière et comptable)",
+      "dept_id": "SN-SOE-006-DEPT-005",
+      "head": "乌马尔·亚亚·索 (Oumar Yaya Sow)",
+      "description": "负责财务、会计与资金管理。",
+      "parent_dept_id": null
+    },
+    {
+      "name": "人力资源部 (Direction des ressources humaines)",
+      "dept_id": "SN-SOE-006-DEPT-006",
+      "head": "乌马尔·迪乌夫 (Oumar Diouf)",
+      "description": "负责人力资源管理（公司直接雇员约309人）。",
+      "parent_dept_id": null
+    },
+    {
+      "name": "法律事务部 (Direction des Affaires juridiques)",
+      "dept_id": "SN-SOE-006-DEPT-007",
+      "head": "穆斯塔法·恩迪亚耶 (Moustapha Ndiaye)",
+      "description": "负责法律事务与合规。",
+      "parent_dept_id": null
+    },
+    {
+      "name": "质量、健康、安全与环境部 (QHSE)",
+      "dept_id": "SN-SOE-006-DEPT-008",
+      "head": "谢赫·西迪·叶海亚·利 (Cheikh Sidi Yahya Ly)",
+      "description": "负责质量、健康、安全与环境管理；公司持有 ISO 9001、ISO 14001、ISO 45001 认证，官网显示连续3269天无事故。",
+      "parent_dept_id": null
+    },
+    {
+      "name": "信息系统部 (Direction des systèmes d'information)",
+      "dept_id": "SN-SOE-006-DEPT-009",
+      "head": "伊德里萨·西塞 (Idrissa Cisse)",
+      "description": "负责信息系统与数字化。",
+      "parent_dept_id": null
+    },
+    {
+      "name": "行政支持板块 (Executive Support)",
+      "dept_id": "SN-SOE-006-DEPT-010",
+      "head": "苏莱曼·塞克 (Souleymane Seck)",
+      "description": "统管行政与支持职能。",
+      "parent_dept_id": null
+    },
+    {
+      "name": "分析实验室 (Laboratoire)",
+      "dept_id": "SN-SOE-006-DEPT-011",
+      "head": null,
+      "description": "获 ISO 17025 认可的油品分析实验室，官网列为四大业务板块之一（炼油、产品、实验室、安全预防）。",
+      "parent_dept_id": null
+    }
+  ],
+  "recent_events": [
+    {
+      "date": "2024-05-02",
+      "title": "马马杜·阿比布·迪奥普出任 SAR 总经理",
+      "description": "依据第2024-1020号法令，工艺工程师马马杜·阿比布·迪奥普（Mamadou Abib Diop）于2024年5月被任命为 SAR 总经理（官方资料称自2024年5月2日起执掌公司）。",
+      "impact": "分析（依据官网与官方 Facebook 资料）：新管理层上任后推动公司治理改革、Sangomar 原油炼化落地及 SAR 2 转型计划。",
+      "source": "https://www.sar.sn/fr/entreprise/"
+    },
+    {
+      "date": "2025-02-13",
+      "title": "SAR 首次成功炼制塞内加尔国产 Sangomar 原油",
+      "description": "SAR 管理层宣布于2月13日（周四）成功完成首次国产原油（Sangomar 轻质原油，由 Woodside 牵头的联合作业公司自2024年6月起开采）炼制作业，炼出的燃料油、柴油等产品已开始转入公司储罐。多家塞内加尔及非洲媒体（APS、RTS、Vivafrik 等）报道确认。",
+      "impact": "分析（依据多源报道）：标志塞内加尔从「进口原油炼制」转向「本土原油价值链」，是能源主权议程的关键一步；因 Sangomar 原油重质馏分较高，媒体报道现有装置炼制收率约50%，深度加工依赖 SAR 2 改造。",
+      "source": "https://www.pressafrik.com/Sangomar-la-SAR-a-effectue-avec-succes-sa-premiere-operation-de-raffinage-de-petrole-brut-senegalais_a284898.html"
+    },
+    {
+      "date": "2025-09-17",
+      "title": "部长会议任命阿达马·法耶为 SAR 董事会主席",
+      "description": "共和国总统府9月17日部长会议公报宣布：「企业管理者阿达马·法耶（Adama Faye）被任命为非洲炼油公司（SAR）董事会主席（空缺职位）」。法耶出身能源、石油与矿业部管理干部，接替自2024年7月起担任该职的帕普·莫克塔尔·萨尔（Pape Moctar Sarr）。",
+      "impact": "分析（依据总统府公报与 Senego 等报道）：费耶政府持续以能源部委背景人选执掌战略国企董事会，强化国家对炼油板块的治理掌控。",
+      "source": "https://www.presidence.sn/fr/actualites/communique-du-conseil-des-ministres-du-mercredi-17-septembre-2025/"
+    },
+    {
+      "date": "2026-01-09",
+      "title": "SAR 公布2025年度业绩：净利约350亿西非法郎",
+      "description": "塞内加尔公共生活观察（Vie Publique）发布：非洲炼油公司（SAR）2025年录得净利约350亿西非法郎。公司官网「关键数据」页当前显示2025年净利390亿西非法郎、2022-2024年累计财政贡献约2090亿西非法郎、年产量150万吨。",
+      "impact": "分析（依据上述两处来源）：在炼制 Sangomar 原油、成品油市场正常化背景下公司盈利处于历史高位；SAR 亦为塞内加尔按营业额排名第一的企业。",
+      "source": "https://www.facebook.com/ViePubliqueSenegal/posts/858145976830016/"
+    },
+    {
+      "date": "2026-09-23",
+      "title": "SAR 与土耳其 Yamata 集团在纽约签署第二炼油厂及 Mbao 改造谅解备忘录",
+      "description": "在第81届联合国大会期间，SAR 与土耳其 Yamata 集团于纽约签署谅解备忘录：新建一座年加工400万吨、以国产 Sangomar 原油为主的第二炼油厂（投资预估20亿-30亿美元，约合11,500亿-17,300亿西非法郎），并对 Mbao 现有炼油厂实施3亿-5亿美元现代化改造；Yamata 负责工程设计、采购、施工及融资，且无需国家主权担保。备忘录由 SAR 总经理马马杜·阿比布·迪奥普与 Yamata 总裁岑吉兹·杜亚尔（Cengiz Duyar）签署，巴西鲁·迪奥马耶·费耶总统在场见证；项目预计创造约1.5万个直接就业岗位。",
+      "impact": "分析（依据总统府、APS/Seneplus、APA 等多源报道）：项目建成后 SAR 总产能（官网口径）将达550万吨/年，全面覆盖国内约300万吨/年需求并向西非市场出口富余产能，塞内加尔拟成为西非多国成品油供应商。",
+      "source": "https://www.seneplus.com/article/senegal-une-deuxieme-raffinerie-de-4-millions-de-tonnes-par-en-projet"
+    },
+    {
+      "date": "2026-12-01",
+      "title": "SAR 新行政大楼奠基",
+      "description": "SAR 官方 Facebook 发布图片回顾：公司举行新行政大楼奠基仪式（pose de première pierre du nouveau bâtiment administratif），称这是「支撑 SAR 长远发展与转型的又一步骤」（发帖时间约2026年12月初，日期按发帖时间推定为2026年12月1日）。",
+      "impact": "分析（依据官方账号帖子）：配合 SAR 2 转型，公司同步扩建达喀尔总部行政设施。",
+      "source": "https://www.facebook.com/photo/?fbid=122169625310339550"
+    }
+  ],
+  "related_entities": [
+    {
+      "org_id": "SN-SOE-002",
+      "org_name": "塞内加尔国家石油公司 (Petrosen)",
+      "org_type": "SOE",
+      "org_description": "塞内加尔国家石油公司，通过 Petrosen Holding SA 持有 SAR 83.65%股份（官网口径：国家持股83.7%），为 SAR 母公司；2022年前后曾通过约7.2亿美元注资重组取得46%股权，后增持至控股地位。",
+      "relationship_type": "controlling_shareholder"
+    },
+    {
+      "org_id": "SN-GOV-016",
+      "org_name": "塞内加尔能源与石油部 (Ministère de l'Énergie et du Pétrole)",
+      "org_type": "government_ministry",
+      "org_description": "SAR 的行业监管与主管部委（tutelle）；现任 SAR 董事会主席阿达马·法耶即为该部（能源、石油与矿业部）出身的管理干部。",
+      "relationship_type": "regulator"
+    },
+    {
+      "org_id": "SN-SOE-001",
+      "org_name": "塞内加尔国家电力公司 (Senelec)",
+      "org_type": "SOE",
+      "org_description": "官网「合作伙伴」名单列名；为 SAR 重油等发电燃料的主要关联客户。",
+      "relationship_type": "customer"
+    },
+    {
+      "org_id": null,
+      "org_name": "Sahara Energy Resources Limited (Sahara Group)",
+      "org_type": "private_company",
+      "org_description": "总部位于阿联酋/尼日利亚的国际能源贸易集团，持有 SAR 约15.1%（维基百科口径15.15%）股份，并列入官网合作伙伴名单。",
+      "relationship_type": "minority_shareholder"
+    },
+    {
+      "org_id": null,
+      "org_name": "道达尔能源塞内加尔销售公司 (TotalEnergies Marketing Sénégal SA)",
+      "org_type": "private_company",
+      "org_description": "持有 SAR 约0.2%（维基百科口径0.18%）股份，为成品油分销领域的少数股东与合作伙伴。",
+      "relationship_type": "minority_shareholder"
+    },
+    {
+      "org_id": null,
+      "org_name": "洛卡弗里奎 (Locafrique SA)",
+      "org_type": "private_company",
+      "org_description": "2019年牵头国际银团收购 SAR 债务并接手沙特 Binladin 集团34%股份（当时负责人哈迪姆·巴），后经国家注资稀释，现持约0.9%（维基百科口径0.89%）。",
+      "relationship_type": "minority_shareholder"
+    },
+    {
+      "org_id": null,
+      "org_name": "国际石油贸易公司 (International Trading Oil and Commodities, ITOC-SA)",
+      "org_type": "private_company",
+      "org_description": "2021年维基百科记载持股5%、现持股约0.13%，列入官网合作伙伴名单。",
+      "relationship_type": "minority_shareholder"
+    },
+    {
+      "org_id": null,
+      "org_name": "土耳其 Yamata 集团 (Yamata / Yamata Yatırım)",
+      "org_type": "private_company",
+      "org_description": "土耳其工程建筑集团（总裁岑吉兹·杜亚尔 Cengiz Duyar）；2026年9月23日与 SAR 签署谅解备忘录，负责第二炼油厂（400万吨/年）EPC 及融资（20亿-30亿美元）和 Mbao 现有炼厂改造（3亿-5亿美元）。",
+      "relationship_type": "strategic_alliance"
+    },
+    {
+      "org_id": null,
+      "org_name": "伍德赛德能源 (Woodside Energy)",
+      "org_type": "foreign_company",
+      "org_description": "澳大利亚能源公司，Sangomar 油田作业者；2024年6月起产出原油，2025年2月起成为 SAR 本土原油来源，并列入官网合作伙伴名单。",
+      "relationship_type": "supplier"
+    }
+  ],
+  "core_business": "非洲炼油公司（Société africaine de raffinage，SAR）是塞内加尔唯一的炼油企业，也是西非历史最悠久的炼油厂（「西非炼油业元老」）。公司1961年由塞内加尔政府与非洲石油公司（SAP）联合创立，1963年10月31日投产（初始产能60万吨/年），1964年1月27日由首任总统桑戈尔主持正式落成；总部设于达喀尔共和国大道15号，炼油厂位于达喀尔近郊 Mbao 工业区（Rufisque 公路18公里处）。主营业务为原油采购、炼制与成品油供应：生产丁烷（液化石油气）、车用汽油、煤油、柴油、燃料油等，保障全国市场供应并辐射西非次区域；历史上原油主要依赖进口（以尼日利亚等为主），2024年6月 Woodside 牵头的 Sangomar 油田投产后，SAR 于2025年2月13日首次成功炼制国产 Sangomar 原油。现有装置包括常压蒸馏装置（2021年改造后产能约150万吨/年）、小型重整装置和 Merox 脱硫装置；全国油品消费约300万吨/年（2025年约259万吨），现有炼能约满足一半需求，其余依赖进口成品油。SAR 是塞内加尔按营业额排名第一的企业（2022年营业额约1.043万亿西非法郎），2025年净利约350亿-390亿西非法郎（官方 Facebook 与官网口径略有差异），2022-2024年累计财政贡献约2090亿西非法郎；直接雇员约309人，分析实验室获 ISO 17025 认可，公司另持 ISO 9001、ISO 14001、ISO 45001 认证。公司正推进「SAR 2」转型计划：对 Mbao 现厂现代化改造并新建年加工400万吨的第二炼油厂（与土耳其 Yamata 集团合作），目标总产能550万吨/年，同时布局 Sea-line 海上供应线、SAR Academy 人才培养与 SAR 基金会公益项目。",
+  "industries": [
+    "energy_oil_gas",
+    "petrochemicals"
+  ],
+  "apec_stance": "塞内加尔不是 APEC 成员（APEC 无非洲成员经济体），SAR 不存在 APEC 相关立场或参与。该公司的实际国际合作框架为：原油侧依托 Woodside（澳大利亚）牵头的 Sangomar 油田联合作业，历史上以进口尼日利亚等西非/国际原油为主；工程与融资侧与土耳其 Yamata 集团建立战略联盟（第二炼油厂与 Mbao 改造）；商业侧与 TotalEnergies、Puma Energy、Vivo Energy、Ola Energy、BP、Sahara Group 等国际油企保持伙伴关系；市场侧以国家市场供应为主，并按官网表述服务西非次区域伙伴国市场，SAR 2 建成后计划向西非（塞内加尔所属 UEMOA/西非经货联盟与 ECOWAS/西共体区域）出口富余成品油。同业交流方面，SAR 总经理曾赴科特迪瓦炼油公司（SIR）考察，非洲能源商会（AEC）代表团亦到访考察其现代化改造。SAR 不涉及亚太供应链立场问题，与 APEC 议程无直接关联。",
+  "profile": null,
+  "collection_meta": {
+    "collection_date": "2026-12-05",
+    "phase": "phase3_enriched",
+    "quotes": [
+      {
+        "title": "Société africaine de raffinage — Wikipédia (français)",
+        "url": "https://fr.wikipedia.org/wiki/Soci%C3%A9t%C3%A9_africaine_de_raffinage"
+      },
+      {
+        "title": "Qui sommes-nous — Société Africaine de Raffinage（官网企业介绍/治理/组织架构/SAR 2 页面）",
+        "url": "https://www.sar.sn/fr/entreprise/"
+      },
+      {
+        "title": "APS via Seneplus : Sénégal, une deuxième raffinerie de 4 millions de tonnes par an en projet (2026-09-23)",
+        "url": "https://www.seneplus.com/article/senegal-une-deuxieme-raffinerie-de-4-millions-de-tonnes-par-en-projet"
+      },
+      {
+        "title": "PressAfrik : Sangomar — la SAR a effectué avec succès sa première opération de raffinage de pétrole brut sénégalais (2025-02-13)",
+        "url": "https://www.pressafrik.com/Sangomar-la-SAR-a-effectue-avec-succes-sa-premiere-operation-de-raffinage-de-petrole-brut-senegalais_a284898.html"
+      },
+      {
+        "title": "Présidence du Sénégal : Communiqué du Conseil des ministres du mercredi 17 septembre 2025（Adama Faye 任 PCA）",
+        "url": "https://www.presidence.sn/fr/actualites/communique-du-conseil-des-ministres-du-mercredi-17-septembre-2025/"
+      }
+    ],
+    "data_sources": [
+      "wikidata",
+      "wikipedia_fr",
+      "official_website",
+      "news_search",
+      "presidency_communique",
+      "official_facebook"
+    ],
+    "completeness_score": 88,
+    "notes": "Phase3 enrichment (2026-12-05): full profile from French Wikipedia, official website (sar.sn incl. governance/organigramme/SAR 2 pages), presidency communiqué (PCA appointment 2025-09-17), APS/Seneplus/PressAfrik/RTS/Vivafrik news (Sangomar first refining 2025-02-13; SAR-Yamata MoU 2026-09-23; 2025 results Jan 2026), official Facebook. Shareholding cross-confirmed by Wikipedia infobox + official governance page; capacity 1.5 Mt/yr cross-confirmed by Wikipedia + official site + The Value Chain (upgrade 1.2→1.5 Mt). Discrepancy noted: 2025 net profit 35bn FCFA (Vie Publique, 2026-01-09) vs 39bn FCFA (official website chiffres clés); both attributed. No reliable person_id matches in _name_index.json for SAR executives (partial-name match 'Yaya Sow' SN-PERSON-000106 ambiguous, left null). Senegal is not an APEC member; apec_stance describes actual frameworks (Woodside crude, Yamata Turkey EPC/financing, West African/UEMOA-ECOWAS market supply, SIR peer visit, AEC delegation). | 2026-12-09 P5 cross-ref：key_people 中无人物档案者 person_id 置 null（Plan A，姓名保留，registry 映射可逆查）"
+  }
+}

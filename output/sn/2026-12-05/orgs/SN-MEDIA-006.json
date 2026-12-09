@@ -1,0 +1,283 @@
+{
+  "org_id": "SN-MEDIA-006",
+  "basic_info": {
+    "name_original": "Le Quotidien",
+    "name_zh": "日报",
+    "name_en": "Le Quotidien",
+    "aliases": [
+      "Lequotidien",
+      "Le Quotidien SN",
+      "QuotidienSN"
+    ],
+    "org_type": "MEDIA",
+    "org_subtype": "newspaper",
+    "country_iso3": "SEN",
+    "hq_country_iso3": "SEN",
+    "founded_date": "2003-02-24",
+    "website": "https://lequotidien.sn",
+    "wikidata_qid": "Q3226202"
+  },
+  "social_accounts": [
+    {
+      "platform": "facebook",
+      "account_name": "Le Quotidien",
+      "url": "https://www.facebook.com/LeQuotidienSN/",
+      "source": 6
+    },
+    {
+      "platform": "twitter",
+      "account_name": "Le Quotidien SN (@QuotidienSN)",
+      "url": "https://x.com/QuotidienSN",
+      "source": 3
+    },
+    {
+      "platform": "youtube",
+      "account_name": "LeQuotidienTv",
+      "url": "https://www.youtube.com/@lequotidiensn9068",
+      "source": 9
+    }
+  ],
+  "digital_assets": [
+    {
+      "name": "官方新闻门户网站",
+      "url": "https://lequotidien.sn",
+      "description": " WordPress 建站的综合新闻门户，设 Actualités、Politique、Sports、Economie、Societe、Culture、Opinions & debats、Videos 等栏目，2026 年 12 月仍每日更新；部分文章提供英文翻译版",
+      "source": "official_website"
+    },
+    {
+      "name": "全站 RSS 订阅源",
+      "url": "https://lequotidien.sn/feed/",
+      "description": "网站官方 RSS feed（Flux），提供全部新闻条目的机器可读订阅输出",
+      "source": "official_website"
+    },
+    {
+      "name": "LeQuotidien Tv 视频平台",
+      "url": "https://www.youtube.com/@lequotidiensn9068",
+      "description": "官方 YouTube 频道（约 1.45 万订阅、393 个视频），与官网 LeQuotidien Tv 视频栏目联动，发布视频报道与竞选纲领解读系列",
+      "source": "youtube_official_channel"
+    },
+    {
+      "name": "Senegalaiseries Yi 沃洛夫语视频节目",
+      "url": "https://lequotidien.sn/category/video/",
+      "description": "该报面向塞内加尔公众推出的每周沃洛夫语（wolof）新闻视频节目，通过官网视频栏目发布",
+      "source": "official_website"
+    }
+  ],
+  "key_people": [
+    {
+      "person_id": null,
+      "name": "马迪安巴尔·迪亚涅 (Madiambal Diagne)",
+      "title": "创始人兼母公司掌舵人 (Fondateur, patron du Groupe Avenir Communication)",
+      "title_description": "报纸创办人，母公司 Groupe Avenir Communication 的负责人",
+      "description": "法学家出身、曾任 Wal Fadjri 记者，2003 年 2 月 24 日创办并出版首期 Le Quotidien，现执掌出版方 Groupe Avenir Communication；本人开设知名专栏「Les lundis de Madiambal Diagne（马迪安巴尔的星期一）」。2024 年 5 月其社长被新闻调查部门（DIC）传唤时，曾缩短外访行程回达喀尔处理。多个独立来源（法语 Wikipedia、SenePlus、VOA Afrique、Ledakarois）交叉确认其创办人与集团掌舵人身份"
+    },
+    {
+      "person_id": "SN-PERSON-000368",
+      "name": "穆罕默德·盖耶 (Mohamed Guèye)",
+      "title": "社长 (Directeur de publication)",
+      "title_description": "负责出版物的法律与编辑责任（directeur de publication）",
+      "description": "至少自 2015 年 7 月起担任 Le Quotidien 社长（VOA Afrique 2015-07-17 报道），2023 年 9 月、2026 年仍以社长身份活动（Facebook 视频引述、法语 Wikipedia 信息框），任职跨越十年以上；2024 年 5 月曾因该报报道被新闻调查部门（DIC）传唤，后获同业声援"
+    },
+    {
+      "person_id": null,
+      "name": "博卡尔·萨科 (Bocar Sakho)",
+      "title": "总编辑 (Directeur de la rédaction)",
+      "title_description": "编辑部负责人，主管采编业务",
+      "description": "资深记者与专栏作者，法语 Wikipedia 信息框列其为总编辑；其署名调查报道与社论长期见报（Courrier International 曾转载其 2024 年 3 月关于巴西奥·迪奥马耶·法耶当选的分析），2025 年 12 月 31 日仍在该报 Facebook 官方账号发表年末社论「Chroniques d'une fin damnée」，确认其截至 2025 年末仍在任"
+    }
+  ],
+  "departments": [
+    {
+      "name": "新闻部 (Actualités)",
+      "dept_id": "SN-MEDIA-006-DEPT-001",
+      "head": null,
+      "description": "综合新闻版面组，负责时政要闻与社会热点日报道",
+      "parent_dept_id": null
+    },
+    {
+      "name": "政治部 (Politique)",
+      "dept_id": "SN-MEDIA-006-DEPT-002",
+      "head": null,
+      "description": "政治报道组，以对执政当局的批评性报道和调查性报道见长",
+      "parent_dept_id": null
+    },
+    {
+      "name": "经济部 (Economie)",
+      "dept_id": "SN-MEDIA-006-DEPT-003",
+      "head": null,
+      "description": "经济报道组，覆盖能源、油气、金融与工商新闻",
+      "parent_dept_id": null
+    },
+    {
+      "name": "社会部 (Societe)",
+      "dept_id": "SN-MEDIA-006-DEPT-004",
+      "head": null,
+      "description": "社会新闻组，报道治安、司法、教育、公共卫生等议题",
+      "parent_dept_id": null
+    },
+    {
+      "name": "文化部 (Culture)",
+      "dept_id": "SN-MEDIA-006-DEPT-005",
+      "head": null,
+      "description": "文化报道组，覆盖达喀尔双年展、音乐影视等文化事件",
+      "parent_dept_id": null
+    },
+    {
+      "name": "国际部 (International)",
+      "dept_id": "SN-MEDIA-006-DEPT-006",
+      "head": null,
+      "description": "国际新闻组，侧重法语非洲与欧洲大事",
+      "parent_dept_id": null
+    },
+    {
+      "name": "体育部 (Sports)",
+      "dept_id": "SN-MEDIA-006-DEPT-007",
+      "head": null,
+      "description": "体育报道组，重点覆盖足球（国家队、欧洲联赛、U17 世界杯等）与各类赛事",
+      "parent_dept_id": null
+    },
+    {
+      "name": "观点与辩论部 (Opinions & debats)",
+      "dept_id": "SN-MEDIA-006-DEPT-008",
+      "head": null,
+      "description": "社论与专栏组，运营「Opinions」版及「Les lundis de Madiambal Diagne」「La tasse au quotidien」「Les marches du Quotidien」「Entretien avec...」等知名专栏，是塞内加尔公共辩论的重要平台",
+      "parent_dept_id": null
+    },
+    {
+      "name": "视频部 (LeQuotidien Tv)",
+      "dept_id": "SN-MEDIA-006-DEPT-009",
+      "head": null,
+      "description": "视听产品组，运营官网视频栏目与 YouTube 频道，制作 Senegalaiseries Yi 沃洛夫语每周视频节目",
+      "parent_dept_id": null
+    },
+    {
+      "name": "广告与发行服务 (Service commercial & abonnements)",
+      "dept_id": "SN-MEDIA-006-DEPT-010",
+      "head": null,
+      "description": "商务组，通过 servicecom@lequotidien.sn（广告）与 abonnement@lequotidien.sn（订阅）两个官方邮箱承接广告投放与报纸订阅业务",
+      "parent_dept_id": null
+    }
+  ],
+  "recent_events": [
+    {
+      "date": "2026-12-04",
+      "title": "头版追踪巴尔吉（Bargny）移民船难，反对派 Fdr 要求政府采取具体行动",
+      "description": "巴尔吉近海再发偷渡船难后，该报 12 月 3-4 日连续刊发「Migration - Drame de Bargny：Le Fdr exige des actes concrets face a l'urgence sociale」等报道与评论（含「Bargny comme Le Joola ?」「Bargny, le silence du coeur」专栏），报道 Front pour la defense de la Democratie et de la Republique（Fdr）要求政府正视移民悲剧背后的社会紧急状况",
+      "impact": "延续该报对西非偷渡悲剧与政府问责议题的批评性报道传统（依据：官网 2026-12-04 首页多篇文章）",
+      "source": "https://lequotidien.sn/"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "详报政府与 Woodside 签署 Sangomar 油气田联合声明",
+      "description": "在达喀尔 Diamniadio 举行的第五届 Msgbc Oil, Gas & Power 论坛期间，塞内加尔政府与 Woodside Energy 于 12 月 2 日签署关于 Sangomar 油气田未来安排的联合声明，该报当日刊发详报并同步报道论坛新签战略协议",
+      "impact": "显示该报对塞内加尔油气产业与能源政策保持一线财经报道能力（依据：官网 2026-12-03 报道）",
+      "source": "https://lequotidien.sn/"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "报道军方就「军事文件疑似外泄」启动调查",
+      "description": "该报刊发塞军新闻信息局（DIRPA）12 月 2 日由 Ibrahima Sow 舰长签署的通报：军方已就军事文件疑似泄露展开调查；同期还报道了司法部长在罗马规约缔约国大会上的发言等时政要闻",
+      "impact": "军事保密与透明度议题属该报调查报道核心领域，此报道延续其对国防事务的监督角色（依据：官网 2026-12-03 报道）",
+      "source": "https://lequotidien.sn/"
+    },
+    {
+      "date": "2026-04-29",
+      "title": "刊文纪念已故资深记者 Mame Less Camara 去世三周年",
+      "description": "该报发布致敬文章「Hommage a Mame Less Camara (3 ans deja....)」。Mame Less Camara（2023 年 4 月 29 日去世）为塞内加尔资深记者、记者工会 SYNPPICS 前总书记、Wal Fadjri 与 Le Matin 前记者。注意：他是塞内加尔新闻界元老，但并非 Le Quotidien 创始人——创始人经多源确认为 Madiambal Diagne",
+      "impact": "体现该报在塞内加尔新闻行业纪念与同行网络中的活跃角色（依据：该报官网致敬文章、Dakaractu 讣告）",
+      "source": "https://lequotidien.sn/hommage-a-mame-less-camara-3-ans-deja/"
+    },
+    {
+      "date": "2025-12-31",
+      "title": "总编辑 Bocar Sakho 发表年末社论「Chroniques d'une fin damnee」",
+      "description": "该报 Facebook 官方账号（约 7.2 万粉丝）于 2025 年 12 月 31 日发布 Bocar Sakho 署名年末社论，回顾年内国政并展望新一年，显示其总编辑职务延续至 2025 年末",
+      "impact": "佐证核心编辑团队稳定性；该社论触及总统与法官工会关系等敏感议题，延续其批评性编辑路线（依据：官方 Facebook 帖文）",
+      "source": "https://www.facebook.com/LeQuotidienSN/"
+    }
+  ],
+  "related_entities": [
+    {
+      "org_id": "SN-MEDIA-001",
+      "org_name": "塞内加尔广播电视台 (Radiodiffusion Télévision Sénégalaise (RTS))",
+      "org_type": "MEDIA",
+      "org_description": "塞内加尔国家公共广播电视机构，全国性新闻主力",
+      "relationship_type": "sibling"
+    },
+    {
+      "org_id": "SN-MEDIA-005",
+      "org_name": "Sud Quotidien (Sud Quotidien)",
+      "org_type": "MEDIA",
+      "org_description": "塞内加尔另一家私营法语日报，与 Le Quotidien 在私营日报市场同为竞争者（属同一私营报业世代）",
+      "relationship_type": "sibling"
+    },
+    {
+      "org_id": "SN-GOV-021",
+      "org_name": "塞内加尔通讯与机构关系部 (Ministère de la Communication et des Relations avec les Institutions)",
+      "org_type": "GOV",
+      "org_description": "主管通讯传播政策与新闻机构关系的政府部门，Le Quotidien 等私营日报处于其行业监管框架之下",
+      "relationship_type": "regulator"
+    },
+    {
+      "org_id": "SN-MEDIA-004",
+      "org_name": "WalFadjri (Groupe Walfadjri (Wal Fadjri))",
+      "org_type": "MEDIA",
+      "org_description": "塞内加尔主要私营媒体集团；Le Quotidien 创办人 Madiambal Diagne 出身于该集团记者队伍，现为同业竞争者",
+      "relationship_type": "sibling"
+    }
+  ],
+  "core_business": "Le Quotidien（《日报》）是塞内加尔主要私营法语综合性日报，由法学家、前 Wal Fadjri 记者马迪安巴尔·迪亚涅（Madiambal Diagne）创办，2003 年 2 月 24 日出版首期，出版方为塞内加尔注册公司 Avenir Communication SA（Groupe Avenir Communication），并非传闻中的 MAWLIM 集团。核心业务为日报的采编、印刷与发行：内容覆盖政治、经济、社会、文化、体育与国际新闻，以调查性报道为最大特色，对公共权力长期持批评性监督立场，自称政治中立、不依附任何政党；其双关式标题（titraille）与知名专栏作家团队（「Les lundis de Madiambal Diagne」「La tasse au quotidien」「Opinions」版等）使其成为塞内加尔公共辩论的重要平台，在法语非洲地区享有声誉。2020 年日均发行量约 2.5 万份，单份售价 100 西非法郎，收入来源包括报刊销售、广告（servicecom@lequotidien.sn）与订阅（abonnement@lequotidien.sn）。数字化业务方面，运营新闻门户网站 lequotidien.sn（2026 年 12 月仍每日更新），提供 RSS 订阅与部分文章的英文翻译版，并通过 YouTube 频道 LeQuotidienTv（约 1.45 万订阅、393 个视频）和沃洛夫语每周视频节目「Senegalaiseries Yi」拓展视听新闻产品线。编辑部按新闻、政治、经济、社会、文化、国际、体育、观点与辩论、视频等版面组织；社址位于达喀尔（Wikipedia 载 Diamniadio 新城 Cite des Fonctionnaires，官网页脚另载 Yoff Route des Cimetieres 办公点），经由 Facebook（约 7.2 万粉丝）、X（@QuotidienSN）、YouTube 等平台进行多渠道分发",
+  "industries": [
+    "media_publishing",
+    "digital_media"
+  ],
+  "apec_stance": "塞内加尔不是 APEC 成员经济体，Le Quotidien 作为塞内加尔私营日报没有公开的 APEC 相关立场、议程或参与记录。该报的国际合作主要依托法语媒体生态：其报道长期被法国 Courrier International 等国际媒体转载（总编辑 Bocar Sakho 在 Courrier International 设有作者页），社长 Mohamed Guèye 曾以 Le Quotidien 主编身份为德国发展政策期刊 D+C Development and Cooperation 撰稿（至 2017 年秋），报道对象涵盖中塞关系（如专访中国驻塞大使）等国际合作议题；未见其参与 APEC 框架活动或就 APEC 议题表态的公开信息",
+  "profile": null,
+  "collection_meta": {
+    "collection_date": "2026-12-05",
+    "phase": "phase3_enriched",
+    "data_sources": [
+      "wikidata",
+      "wikipedia_fr",
+      "official_website",
+      "web_search",
+      "news_search",
+      "social_media"
+    ],
+    "completeness_score": 87,
+    "notes": "P3 enriched 2026-12-05: fr.wikipedia + official site lequotidien.sn (live, updated Dec 2026) + X/Facebook/YouTube official accounts + news cross-checks (VOA 2015, SenePlus 2024, Courrier International, Dakaractu). Ownership verified as Groupe Avenir Communication SA (founder Madiambal Diagne); the 'Groupe MAWLIM' affiliation was NOT confirmed by any source. Mame Less Camara was NOT the founder: he was a Senegalese journalist (SYNPPICS former SG, ex-Wal Fadjri/Le Matin, d. 2023-04-29) whom the paper honoured in Apr 2026. Director de publication Mohamed Guèye and redaction chief Bocar Sakho cross-confirmed by 2+ independent sources. Senegal is not an APEC member; no APEC-specific stance found. | 2026-12-09 P5 cross-ref：key_people 中无人物档案者 person_id 置 null（Plan A，姓名保留，registry 映射可逆查）",
+    "quotes": [
+      {
+        "title": "Le Quotidien (Sénégal) — Wikipédia (fr): fondateur Madiambal Diagne, propriétaire Avenir Communication Sa, dirpub Mohamed Guèye, rédaction Bocar Sakho, fondé le 24 février 2003",
+        "url": "https://fr.wikipedia.org/wiki/Le_Quotidien_(S%C3%A9n%C3%A9gal)"
+      },
+      {
+        "title": "Lequotidien - Journal d'information Générale — 官网首页（2026-12-04 更新：Bargny 船难、Sangomar 联合声明、DIRPA 调查等报道）",
+        "url": "https://lequotidien.sn/"
+      },
+      {
+        "title": "Le Quotidien SN (@QuotidienSN) / X — 官方账号简介：Journal sénégalais d'informations générales édité par le Groupe Avenir Communication（2026-12-03 仍在发帖）",
+        "url": "https://x.com/QuotidienSN"
+      },
+      {
+        "title": "Le Quotidien | Dakar — Facebook 官方主页（72K followers；2025-12-31 发布 Bocar Sakho 署名年末社论）",
+        "url": "https://www.facebook.com/LeQuotidienSN/"
+      },
+      {
+        "title": "Sénégal : liberté sous contrôle judiciaire pour les trois journalistes inculpés — VOA Afrique (2015-07-17)：Mohamed Guèye, directeur de publication du journal privé Le Quotidien, du Groupe Avenir Communication",
+        "url": "https://www.voaafrique.com/a/senegal-liberte-sous-controle-judiciaire-aux-trois-journalistes-inculpes-pour-violation-de-secret-defense/2866641.html"
+      },
+      {
+        "title": "LE DIRPUB DU QUOTIDIEN ÉGALEMENT CONVOQUÉ PAR LA DIC — SenePlus (2024-05-30)：Le journal appartient au Groupe Avenir Communication, dirigé par Madiambal Diagne",
+        "url": "https://www.seneplus.com/article/le-dirpub-du-quotidien-egalement-convoque-par-la-dic"
+      },
+      {
+        "title": "Hommage à Mame Less Camara (3 ans déjà….) — LeQuotidien.sn (2026-04-29)：该报刊文纪念已故记者 Mame Less Camara（非创始人）",
+        "url": "https://lequotidien.sn/hommage-a-mame-less-camara-3-ans-deja/"
+      },
+      {
+        "title": "Bocar Sakho — Courrier International 作者页（转载其 Le Quotidien 署名报道）",
+        "url": "https://www.courrierinternational.com/auteur/bocar-sakho"
+      }
+    ]
+  }
+}

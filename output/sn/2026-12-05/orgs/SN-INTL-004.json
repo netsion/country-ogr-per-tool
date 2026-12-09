@@ -1,0 +1,299 @@
+{
+  "org_id": "SN-INTL-004",
+  "basic_info": {
+    "name_original": "Agence pour la Sécurité de la Navigation Aérienne en Afrique et à Madagascar",
+    "name_zh": "非洲和马达加斯加航空安全局",
+    "name_en": "Agency for Aerial Navigation Safety in Africa and Madagascar",
+    "aliases": [
+      "ASECNA",
+      "ASECNA Online"
+    ],
+    "org_type": "INTL",
+    "org_subtype": "multilateral_org",
+    "country_iso3": "SEN",
+    "hq_country_iso3": "SEN",
+    "founded_date": "1959-12-12",
+    "website": "https://www.asecna.aero/index.php/fr/",
+    "wikidata_qid": "Q2826699"
+  },
+  "social_accounts": [
+    {
+      "platform": "youtube",
+      "account_name": "asecnaisone",
+      "url": "https://www.youtube.com/asecnaisone",
+      "source": 9
+    },
+    {
+      "platform": "linkedin",
+      "account_name": "ASECNA",
+      "url": "https://www.linkedin.com/company/asecna",
+      "source": 17
+    }
+  ],
+  "digital_assets": [
+    {
+      "name": "ASECNA航空信息管理平台(AIM)",
+      "url": "https://aim.asecna.aero/",
+      "description": "ASECNA航空信息管理(AIM)门户，发布覆盖非洲-印度洋区域6个飞行情报区的航空资料汇编(AIP)及其修订与通告。",
+      "source": "aim.asecna.aero AIP修订文件(2022-05)"
+    },
+    {
+      "name": "ANGA非洲增强导航计划网站",
+      "url": "http://www.anga-africa.org/",
+      "description": "ASECNA主导的ANGA(Augmented Navigation for Africa，非洲增强导航)计划官方网站，发布非洲-印度洋区域SBAS/GNSS卫星导航增强系统开发动态与资料。",
+      "source": "anga-africa.org 官网"
+    }
+  ],
+  "key_people": [
+    {
+      "person_id": "SN-PERSON-000240",
+      "name": "普罗斯珀·佐奥·明托奥 (Prosper Zo'o Minto'o)",
+      "title": "总干事 (Directeur général)",
+      "title_description": "2025年1月1日就任，任期4年（可连任一次）",
+      "description": "加蓬籍民航工程师，曾任国际民航组织(ICAO)西非与中非(WACAF)区域办公室主任。2024年9月底ASECNA第74届部长委员会特别会议当选，2024年12月30日在达喀尔总部完成交接，接替自2017年起任职的穆罕默德·穆萨 (Mohamed Moussa)。其当选与就任经官网、喀麦隆民航局(CCAA)、毛里塔尼亚通讯社(AMI)及多家航空媒体交叉确认。"
+    },
+    {
+      "person_id": null,
+      "name": "西纳利·西吕埃 (Sinaly Silué)",
+      "title": "董事会主席 (Président du Conseil d'administration)",
+      "title_description": "2026年1月30日第77届部长委员会当选，任期3年；2026年4月30日在达喀尔总部正式就职",
+      "description": "科特迪瓦籍，现任科特迪瓦国家民航局(ANAC Côte d'Ivoire)总干事；其就任标志科特迪瓦接替马达加斯加主持ASECNA董事会（上任主席为马达加斯加籍的罗兰·菲迪亚里塞赫诺·兰贾托埃利纳，2023年5月当选）。"
+    },
+    {
+      "person_id": null,
+      "name": "穆罕默德·穆萨 (Mohamed Moussa)",
+      "title": "前总干事 (Ancien Directeur général)",
+      "title_description": "2017年至2024年12月在任",
+      "description": "ASECNA上一任总干事，自2017年起领导机构；2024年9月卸任选举启动后于12月30日在达喀尔总部向继任者普罗斯珀·佐奥·明托奥完成正式交接。"
+    }
+  ],
+  "departments": [
+    {
+      "name": "部长委员会 (Comité des Ministres)",
+      "dept_id": "SN-INTL-004-DEPT-001",
+      "head": null,
+      "description": "最高决策机构，由19个成员国主管民航事务的部长组成，定期举行例会；2026年1月30日举行第77届会议，选举董事会主席并审议机构重大事项。",
+      "parent_dept_id": null
+    },
+    {
+      "name": "董事会 (Conseil d'administration)",
+      "dept_id": "SN-INTL-004-DEPT-002",
+      "head": "西纳利·西吕埃 (Sinaly Silué)",
+      "description": "治理机构，监督总干事执行层；主席由部长委员会选举产生，任期3年。",
+      "parent_dept_id": "SN-INTL-004-DEPT-001"
+    },
+    {
+      "name": "总干事局 (Direction générale)",
+      "dept_id": "SN-INTL-004-DEPT-003",
+      "head": "普罗斯珀·佐奥·明托奥 (Prosper Zo'o Minto'o)",
+      "description": "执行管理层，驻达喀尔总部（32 avenue Jean-Jaurès, BP 3144）；业务线涵盖ATM空中交通管理、航空气象、CNS通信导航监视、工程研究与校准、机场管理等，另设财务监察(Contrôle Financier)与会计代理(Agence comptable)。",
+      "parent_dept_id": "SN-INTL-004-DEPT-002"
+    },
+    {
+      "name": "区域控制中心网络 (Centres de contrôle régionaux)",
+      "dept_id": "SN-INTL-004-DEPT-004",
+      "head": null,
+      "description": "负责非洲-印度洋地区6个飞行情报区（达喀尔海洋、达喀尔陆地、尼亚美、布拉柴维尔、恩贾梅纳、安塔那那利佛，合计约1610万平方公里空域）的空中交通管制、航路引导、技术与交通电报传递、航行情报及气象信息服务；2004年统计辖10个区域控制中心与57座塔台。",
+      "parent_dept_id": "SN-INTL-004-DEPT-003"
+    },
+    {
+      "name": "非洲民航与气象学校 (École Africaine de la Météorologie et de l'Aviation Civile, EAMAC)",
+      "dept_id": "SN-INTL-004-DEPT-005",
+      "head": null,
+      "description": "ASECNA三大培训机构之一，为成员国培养民航与航空气象专业人才。",
+      "parent_dept_id": "SN-INTL-004-DEPT-003"
+    },
+    {
+      "name": "区域空中航行与管理学校 (École Régionale de la Navigation Aérienne et du Management, ERNAM)",
+      "dept_id": "SN-INTL-004-DEPT-006",
+      "head": null,
+      "description": "ASECNA区域培训学校，专注空中航行与空管管理培训。",
+      "parent_dept_id": "SN-INTL-004-DEPT-003"
+    },
+    {
+      "name": "区域消防安全学校 (École Régionale de Sécurité Incendie, ERSI)",
+      "dept_id": "SN-INTL-004-DEPT-007",
+      "head": null,
+      "description": "ASECNA区域培训学校，提供航空消防救援培训；官网另设ICAO航空保安(AVSEC)培训中心。",
+      "parent_dept_id": "SN-INTL-004-DEPT-003"
+    },
+    {
+      "name": "ANGA/SBAS卫星导航联合计划办公室 (SatNav Africa JPO)",
+      "dept_id": "SN-INTL-004-DEPT-008",
+      "head": null,
+      "description": "驻达喀尔；推进ANGA（非洲增强导航）计划与SBAS-ASECNA星基增强系统，与欧洲航天局(ESA)、泰雷兹阿莱尼亚宇航、尼日利亚NIGCOMSAT合作，2020年9月起经NigComSat-1R卫星播发非洲首个SBAS早期开放服务信号。",
+      "parent_dept_id": "SN-INTL-004-DEPT-003"
+    },
+    {
+      "name": "巴黎代表团 (Délégation de Paris)",
+      "dept_id": "SN-INTL-004-DEPT-009",
+      "head": null,
+      "description": "驻法国联络处，协调与欧洲伙伴（法国DGAC、ENAC、FRACS、ESA）的合作。",
+      "parent_dept_id": null
+    },
+    {
+      "name": "蒙特利尔代表团 (Délégation de Montréal)",
+      "dept_id": "SN-INTL-004-DEPT-010",
+      "head": null,
+      "description": "驻加拿大联络处，对接国际民航组织(ICAO)总部及CANSO等国际组织。",
+      "parent_dept_id": null
+    }
+  ],
+  "recent_events": [
+    {
+      "date": "2026-07-06",
+      "title": "ASECNA在赤道几内亚启动7月法定会议周",
+      "description": "7月6日至10日，ASECNA在赤道几内亚 Ciudad de la Paz 举行2026年法定会议（Réunions statutaires），围绕机构未来发展展开一周密集议程。",
+      "impact": "作为最高治理平台，会议将确定机构战略方向与预算安排（官网首页预告，具体成果待会后公报）。",
+      "source": "https://www.asecna.aero/index.php/fr/"
+    },
+    {
+      "date": "2026-05-08",
+      "title": "ASECNA与卢旺达标准局签署ISO 9001:2015认证合同",
+      "description": "总干事普罗斯珀·佐奥·明托奥在基加利与卢旺达标准局(RSB)签署合同，对涉及空管安全与效率的核心业务开展ISO 9001:2015质量管理体系认证。",
+      "impact": "表明ASECNA新管理层推进「卓越运营」与质量体系国际化，提升与全球空管服务提供商的互认度。",
+      "source": "https://www.asecna.aero/index.php/fr/"
+    },
+    {
+      "date": "2026-05-07",
+      "title": "ASECNA与卢旺达签署民航与航天两项重大合作协议",
+      "description": "在基加利与卢旺达共和国签署两项协议，旨在强化成员国民航运行能力，并发展非洲在卫星与航天技术领域的自主专长。",
+      "impact": "标志ASECNA从传统空管向卫星/航天服务延伸的战略布局，与其SBAS/ANGA卫星导航议程相衔接（官网首页新闻）。",
+      "source": "https://www.asecna.aero/index.php/fr/"
+    },
+    {
+      "date": "2026-04-27",
+      "title": "利伯维尔社会对话会议启动第六期企业合同谈判",
+      "description": "社区协商与谈判机构(OCCN)会议在加蓬利伯维尔隆重开幕，启动ASECNA与其员工2026-2028年第六期企业合同(Contrat d'Entreprise)的谈判。",
+      "impact": "涉及机构人力资源与薪酬福利制度安排，关系空管队伍稳定（官网首页新闻）。",
+      "source": "https://www.asecna.aero/index.php/fr/"
+    },
+    {
+      "date": "2026-01-30",
+      "title": "第77届部长委员会选举科特迪瓦人西纳利·西吕埃出任董事会主席",
+      "description": "ASECNA部长委员会第77届会议选举科特迪瓦国家民航局(ANAC)总干事西纳利·西吕埃为董事会主席，任期3年；其于4月30日在达喀尔总部正式就职。经官网、ASECNA领英账号、NewsAero、allAfrica、FratMat、koaci等多来源交叉确认。",
+      "impact": "董事会主导权由马达加斯加移交科特迪瓦，重塑成员国治理格局，并配合总干事推进管理层重组。",
+      "source": "https://newsaero.info/fr/article/institutions/asecna-livoirien-sinaly-silu-lu-prsident-du-conseil-dadministration"
+    },
+    {
+      "date": "2025-10-01",
+      "title": "ASECNA与法国FRACS签署合作协议",
+      "description": "继2025年巴黎航展与法国民航局(DGAC)、法国国立民航学院(ENAC)分别续签合作协议后，ASECNA于10月底与法国航空服务公司FRACS签署合作协议，并于12月底举办ASECNA全部部门参与的工作坊，合作领域覆盖空管基础设施战略规划、机场管理、设备校准、安全管理、规章符合性、人力能力建设、空管数据交换与技术革新等。",
+      "impact": "深化与欧洲技术伙伴的制度化合作，为空管现代化与安全监管能力提供外部支撑（FRACS官方回顾文章，签署仅确知于2025年10月底）。",
+      "source": "https://fracs.aero/2026/01/22/asecna-increased-cooperation-in-2026/"
+    },
+    {
+      "date": "2024-12-30",
+      "title": "新任总干事普罗斯珀·佐奥·明托奥在达喀尔完成交接就职",
+      "description": "加蓬籍的Prosper Zo'o Minto'o自2017年起任职的Mohamed Moussa手中正式接任总干事，2025年1月1日起履职，任期4年（可连任一次）；其此前担任ICAO西非与中非(WACAF)区域办公室主任，由2024年9月第74届部长委员会特别会议选举产生。",
+      "impact": "结束2017年以来的上一任期，开启管理层换届与机构改革周期（官网新闻「成功过渡的最后一幕」）。",
+      "source": "https://aviationconnectafrica.com/2025/02/01/mr-prosper-zoo-mintoo-installed-as-asecnas-new-director-general/"
+    },
+    {
+      "date": "2023-02-02",
+      "title": "ANGA计划联合NIGCOMSAT与泰雷兹阿莱尼亚宇航加速非洲SBAS开发",
+      "description": "ASECNA主导的ANGA（非洲增强导航，Augmented Navigation for Africa）计划与尼日利亚卫星通信公司NIGCOMSAT、尼日利亚空管局NAMA及泰雷兹阿莱尼亚宇航合作，推进非洲-印度洋(AFI)区域单一星基增强系统(SBAS)建设；此前ASECNA已于2020年9月经NigComSat-1R卫星播发非洲首个SBAS早期开放服务，2022年6月与欧洲航天局(ESA)签署SBAS实施合同。",
+      "impact": "SBAS将非洲空域卫星导航精度从约20米级提升至米级，支撑精密进近与空管现代化，是ASECNA的技术旗舰项目（SpaceNews与泰雷兹阿莱尼亚宇航联合新闻稿）。",
+      "source": "https://spacenews.com/the-anga-programme-nigcomsat-nama-and-thales-alenia-space-accelerate-sbas-development-in-aviation-in-africa/"
+    }
+  ],
+  "related_entities": [
+    {
+      "org_id": "SN-GOV-034",
+      "org_name": "塞内加尔国家民航与气象局 (Agence Nationale de l'Aviation Civile et de la Météorologie (ANACIM))",
+      "org_type": "GOV",
+      "org_description": "塞内加尔国家民航与气象监管机构；塞内加尔是ASECNA创始成员国与《达喀尔公约》保存国，ANACIM与ASECNA在空管服务、气象及人员培训上长期协作。",
+      "relationship_type": "partner"
+    },
+    {
+      "org_id": "SN-GOV-030",
+      "org_name": "塞内加尔陆路与航空交通部 (Ministère des Transports terrestres et aériens)",
+      "org_type": "GOV",
+      "org_description": "塞内加尔民航事务归口部门，其部长代表塞内加尔出席ASECNA部长委员会；ASECNA在塞内加尔境内的活动受成员国政府监管框架约束。",
+      "relationship_type": "regulator"
+    },
+    {
+      "org_id": "SN-GOV-002",
+      "org_name": "塞内加尔总理府 (Primature (Gouvernement du Sénégal))",
+      "org_type": "GOV",
+      "org_description": "ASECNA达喀尔总部的东道国政府中枢；2008年5月塞内加尔政府曾据此终止ASECNA「特别合同」，收回次级机场管理权，2025-2026年双方在新总干事任内保持东道国合作关系。",
+      "relationship_type": "affiliated"
+    },
+    {
+      "org_id": null,
+      "org_name": "国际民航组织 (Organisation de l'Aviation Civile Internationale (OACI))",
+      "org_type": "INTL",
+      "org_description": "联合国民航专门机构；ASECNA与其西非和中非(WACAF)区域办公室长期协作，现任总干事普罗斯珀·佐奥·明托奥即出自WACAF办公室主任职位。",
+      "relationship_type": "partner"
+    },
+    {
+      "org_id": null,
+      "org_name": "欧洲航天局 (Agence Spatiale Européenne (ESA))",
+      "org_type": "INTL",
+      "org_description": "2022年6月与ASECNA签署SBAS实施合同，为非洲-印度洋星基增强系统提供技术支持；双方并设ASECNA-欧盟GNSS联合委员会（2026年召开第5次会议）。",
+      "relationship_type": "partner"
+    },
+    {
+      "org_id": null,
+      "org_name": "泰雷兹阿莱尼亚宇航 (Thales Alenia Space)",
+      "org_type": "CORP",
+      "org_description": "ANGA/SBAS-ASECNA计划核心工业伙伴，与尼日利亚NIGCOMSAT联合开发非洲-印度洋星基增强服务并支撑早期开放服务信号播发。",
+      "relationship_type": "supplier"
+    }
+  ],
+  "core_business": "非洲和马达加斯加航空安全局(ASECNA)是依据1959年12月12日圣路易(塞内加尔)公约创立、经1974年10月15日达喀尔公约重订的跨政府国际公共机构，具有法人资格与财务自治，是非洲-马达加斯加历史最悠久的合作一体化组织。现由19个成员国组成：贝宁、布基纳法索、喀麦隆、中非共和国、科摩罗、科特迪瓦、法国、加蓬、几内亚比绍、赤道几内亚、马达加斯加、马里、毛里塔尼亚、尼日尔、刚果共和国、卢旺达、塞内加尔、乍得、多哥，总部设于塞内加尔达喀尔让-饶勒斯大道32号。核心业务：以「社区服务」模式统一管理成员国上空约1610万平方公里空域，划分为达喀尔海洋、达喀尔陆地、尼亚美、布拉柴维尔、恩贾梅纳、安塔那那利佛6个飞行情报区，提供空中交通管制、航路引导、通信导航监视(CNS)、技术与交通电报传递、航行情报及航空气象预报服务；经成员国签署委托管理合同，亦可代管社区机场的商业运营和次级机场技术管理。机构监督27个国际机场与76个国内及地区机场（2004年统计曾辖10个区域控制中心、57座塔台），并经EAMAC、ERNAM、ERSI三所区域学校培养非洲民航与气象人才。技术旗舰为ANGA/SBAS-ASECNA星基增强系统：与欧洲航天局、泰雷兹阿莱尼亚宇航、尼日利亚NIGCOMSAT合作，2020年9月起经NigComSat-1R卫星播发非洲首个SBAS早期开放服务，将卫星导航精度提升至米级，服务非洲-印度洋空域精密飞行。2014年机构预算为1810亿西非法郎（约2.75亿欧元），机构格言为「Les routes du ciel, notre métier」（天空之路，我们的职业）。",
+  "industries": [
+    "aviation",
+    "regulatory",
+    "space",
+    "transportation",
+    "education"
+  ],
+  "apec_stance": "塞内加尔不是APEC成员，ASECNA作为非洲区域性航空安全组织与APEC机制及其议程无关联，不存在APEC相关立场。该组织实际参与的国际合作框架包括：国际民航组织(ICAO)体系——与西非和中非(WACAF)区域办公室长期协作，现任总干事普罗斯珀·佐奥·明托奥即出自WACAF办公室主任职位，另派驻代表团对接ICAO蒙特利尔总部并加入CANSO等行业网络；欧盟与欧洲航天局框架——2022年6月签署SBAS实施合同，对标欧洲EGNOS建设非洲-印度洋星基增强系统，并设ASECNA-欧盟GNSS联合委员会（2026年举行第5次会议）；与法国的双边合作——2025年巴黎航展期间与法国民航局(DGAC)、法国国立民航学院(ENAC)续签协议，同年10月底与FRACS签署新合作协议；泛非层面——主导ANGA（非洲增强导航）计划，联合尼日利亚NIGCOMSAT、尼日利亚NAMA与泰雷兹阿莱尼亚宇航推进非洲单一SBAS，并于2026年5月与卢旺达签署卫星与航天技术合作协议。",
+  "profile": {
+    "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/ASECNA_sign_at_Bissau_airport_2.jpg/330px-ASECNA_sign_at_Bissau_airport_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "local_path": "minio-store/default/popular-org-profile/sy/SN-INTL-004.jpg",
+    "minio_path": "default/popular-org-profile/sy/SN-INTL-004.jpg"
+  },
+  "collection_meta": {
+    "collection_date": "2026-12-05",
+    "phase": "phase3_enriched",
+    "data_sources": [
+      "wikidata",
+      "wikipedia_fr",
+      "official_website",
+      "news_search",
+      "linkedin",
+      "press_release",
+      "icao_document"
+    ],
+    "completeness_score": 85,
+    "quotes": [
+      {
+        "title": "Agence pour la sécurité de la navigation aérienne en Afrique et à Madagascar — Wikipédia (français)",
+        "url": "https://fr.wikipedia.org/wiki/Agence_pour_la_s%C3%A9curit%C3%A9_de_la_navigation_a%C3%A9rienne_en_Afrique_et_%C3%A0_Madagascar"
+      },
+      {
+        "title": "ASECNA Online - Accueil（ASECNA官网首页：治理结构、成员代表处、2026年新闻）",
+        "url": "https://www.asecna.aero/index.php/fr/"
+      },
+      {
+        "title": "ASECNA: Increased cooperation in 2026 — France Aviation Civile Services (FRACS)",
+        "url": "https://fracs.aero/2026/01/22/asecna-increased-cooperation-in-2026/"
+      },
+      {
+        "title": "ASECNA : L'Ivoirien Sinaly Silué élu Président du Conseil d'Administration — NewsAero",
+        "url": "https://newsaero.info/fr/article/institutions/asecna-livoirien-sinaly-silu-lu-prsident-du-conseil-dadministration"
+      },
+      {
+        "title": "The ANGA programme, NIGCOMSAT, NAMA and Thales Alenia Space accelerate SBAS development in aviation in Africa — SpaceNews",
+        "url": "https://spacenews.com/the-anga-programme-nigcomsat-nama-and-thales-alenia-space-accelerate-sbas-development-in-aviation-in-africa/"
+      },
+      {
+        "title": "Prosper Zo'o Minto'o Installed As ASECNA's New Director General — Aviation Connect Africa",
+        "url": "https://aviationconnectafrica.com/2025/02/01/mr-prosper-zoo-mintoo-installed-as-asecnas-new-director-general/"
+      }
+    ],
+    "notes": "Phase3 enrichment 2026-12-05: cross-verified DG (Prosper Zo'o Minto'o, Gabon, from 2025-01-01) and PCA (Sinaly Silué, Côte d'Ivoire, elected 2026-01-30) via official site + multiple independent news sources; 19 member states confirmed via fr.wikipedia (member list incl. France) and official site representations; official website reachable at HTTPS https://www.asecna.aero/index.php/fr/ (HTTP www.asecna.aero returned 502). | 2026-12-09 P5 cross-ref：key_people 中无人物档案者 person_id 置 null（Plan A，姓名保留，registry 映射可逆查）"
+  }
+}
