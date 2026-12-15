@@ -28,9 +28,10 @@
 ### 3. 头像
 - 全量 226 张从零下载
 - 首轮快速扫触发 Wikimedia 429（浏览器 UA 无节奏），全挂
-- 冷却 10 分钟后慢速配方（dataset UA + 7s 间隔）**救回 180 张**
-- 剩余 46 张中 37 张 Wikimedia 二次 429——已挂二轮（40 分钟冷却 + 16 秒慢速），完成后补终数
-- 首轮终态清单：`output/_id_audit/cr_avatar_missing.json`；二轮后：`cr_avatar_final_missing.json`
+- 冷却 10 分钟后慢速配方（dataset UA + 7s 间隔）救回 180 张
+- 二轮（40 分钟冷却 + 16 秒慢速）再救 11 张，**最终 191/226（85%）**
+- 剩余 35 张：Wikimedia 27（当日累计下载量触发深度 429，冷却后重跑 `scripts_tmp/cr_avatar_retry.py` 即可自动续传）+ 哥国机构站死链 8
+- 清单：`output/_id_audit/cr_avatar_final_missing.json`
 
 ### 4. 收尾验证
 - **strict 0 errors**（264 文件）
