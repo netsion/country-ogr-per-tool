@@ -1,0 +1,312 @@
+{
+  "org_id": "CR-FIN-003",
+  "basic_info": {
+    "name_original": "Banco de Costa Rica",
+    "name_zh": "哥斯达黎加银行",
+    "name_en": "Bank of Costa Rica",
+    "aliases": [
+      "Banco de Costa Rica",
+      "BCR",
+      "Banco de La Unión（1877-1890 旧称）"
+    ],
+    "org_type": "FIN",
+    "org_subtype": "commercial_bank",
+    "country_iso3": "CRI",
+    "hq_country_iso3": "CRI",
+    "founded_date": "1877-04-20",
+    "website": "https://www.bancobcr.com",
+    "wikidata_qid": "Q6951632"
+  },
+  "social_accounts": [
+    {
+      "platform": "facebook",
+      "account_name": "BancoBCR",
+      "url": "https://www.facebook.com/BancoBCR",
+      "source": 6,
+      "source_note": "wikidata + 官方帖文交叉验证（官网门户被Radware拦截，未直接读取页脚）"
+    },
+    {
+      "platform": "instagram",
+      "account_name": "@BancoBCR",
+      "url": "https://instagram.com/BancoBCR",
+      "source": 8,
+      "source_note": "BCR官方Facebook于2015-08-09公告的官方Instagram账号，并有2026年2月最新帖文佐证"
+    },
+    {
+      "platform": "linkedin",
+      "account_name": "Banco de Costa Rica",
+      "url": "https://www.linkedin.com/company/banco-de-costa-rica",
+      "source": 17,
+      "source_note": "LinkedIn公司主页（约13.7万关注者），由站内官方帖文URL确认slug"
+    }
+  ],
+  "digital_assets": [
+    {
+      "name": "BCR Móvil（手机银行应用）",
+      "url": "https://play.google.com/store/apps/details?id=bcr.movil",
+      "description": "官方移动银行应用，由Banco de Costa Rica发布，2015年6月起上架Google Play（约2.6万条评分），提供转账、公共服务缴费、账户与卡管理等功能；配套应用BCR Clave Virtual提供虚拟密码快捷登录。2026年2月年报新闻确认该应用持续现代化改造。",
+      "source": "Google Play官方页面（开发者=Banco de Costa Rica）+ CRHoy 2026-02-16报道"
+    },
+    {
+      "name": "BCR官方数字渠道门户（网上银行/虚拟办公室）",
+      "url": "https://www.bancobcr.com",
+      "description": "官网提供网上银行（Oficina Virtual）、应用下载教程与数字化自助服务入口；注意：官网门户页设有Radware反爬拦截，自动采集仅能获取加载页，人工访问正常。",
+      "source": "官网URL（Google索引佐证）；直接抓取被拦截（source_blocked_radware）"
+    }
+  ],
+  "key_people": [
+    {
+      "person_id": "CR-PERSON-000140",
+      "name": "玛丽亚·克莱门西娅·帕洛莫·莱通 (María Clemencia Palomo Leitón)",
+      "title": "董事会主席 (Presidenta de la Junta Directiva)",
+      "title_description": "2026年7月1日由政府委员会（Consejo de Gobierno）任命为董事（任期8年，至2034年），2026年7月6日全票当选董事会主席",
+      "description": "工商管理专业Licenciada；此前任国有银行Banco Popular董事，2024年7月曾被Sugef认定不满足Acuerdo Conassif 15-22对董事的经验要求并建议免职（政府未执行），2026年6月29日从Banco Popular辞职，一周后当选BCR董事会主席；CRHoy 2026-07-14报道称其担任系统性银行主席的经验门槛（近10年内8年高管经验）仍存争议，BCR称正在评估合规性。（来源：La Nación 2026-07-07、CRHoy 2026-07-14，双源交叉验证）"
+    },
+    {
+      "person_id": "CR-PERSON-000141",
+      "name": "胡利奥·塞萨尔·特雷霍斯·德尔加多 (Julio César Trejos Delgado)",
+      "title": "总经理 (Gerente General)",
+      "title_description": "2025年9月9日起正式任职，任期6年（董事会任命）",
+      "description": "近40年银行业从业经验，银行与金融硕士、经济学与工商管理Licenciado；2024年1月加入BCR金融集团任企业与商业银行副管理处负责人，2025年2月11日起代理总经理（接替卸任的Douglas Soto Leitón），经Doris Peters & Asociados主持的公开遴选程序后于2025年9月8日获董事会正式任命。（来源：Delfino.cr 2025-09-08、CRHoy 2025-09-08、BCR官方董事会会议记录PDF，多源交叉验证）"
+    },
+    {
+      "person_id": null,
+      "name": "格蕾特尔·伊万尼娅·维加·阿尔塞 (Grettel Ivannia Vega Arce)",
+      "title": "董事 (Directora)",
+      "title_description": "2026年7月1日任命，任期至2030年",
+      "description": "经济学Licenciada，发展经济学硕士（竞争力与企业管理方向）；曾任住房与人类定居部（Mivah）规划副部长（2025年5月），2025年8月升任该部部长（Chaves政府时期）。（来源：La Nación 2026-07-07）"
+    },
+    {
+      "person_id": null,
+      "name": "克里斯蒂安·恩里克·坎波斯·蒙赫 (Christian Enrique Campos Monge)",
+      "title": "董事 (Director)",
+      "title_description": "2026年7月1日任命，任期8年（至2034年）",
+      "description": "律师；曾任Racsa法律咨询负责人、促进竞争委员会（Coprocom）正式成员，现任竞争与公共采购职业化研究所所长；2019年曾因Conavi采购案被审计署处以两年禁止担任公职的处分，其司法申诉于2025年部分胜诉，本人称处分早已执行完毕。（来源：La Nación 2026-07-07）"
+    },
+    {
+      "person_id": null,
+      "name": "让·卡洛·卡尔德龙·卡布雷拉 (Jean Carlo Calderón Cabrera)",
+      "title": "董事 (Director)",
+      "title_description": "2025年8月首次入董事会（替补辞职的Luis Emilio Cuenca），2026年7月1日获重新任命，任期8年（至2034年）",
+      "description": "经济学Licenciado、财务管理硕士，拥有10年以上金融分析与税务行业经验（转移定价、财务可行性、战略规划研究）；第1644号法律第24条允许国有银行董事连任。（来源：La Nación 2026-07-07）"
+    },
+    {
+      "person_id": null,
+      "name": "索尼娅·莫拉·希门尼斯 (Sonia Mora Jiménez)",
+      "title": "董事 (Directora)",
+      "title_description": "留任董事（2026年7月董事会改组后保留席位）",
+      "description": "2026年5月31日部分董事任期届满（Mahity Flores、Néstor Solís等）或辞职（María del Pilar Muñoz）后，与Eduardo Rodríguez del Paso、Fernando Víquez Salazar一同保持任命有效，并于2026年7月6日与新董事共同恢复董事会完整运作。（来源：La Nación 2026-07-07）"
+    },
+    {
+      "person_id": null,
+      "name": "爱德华多·罗德里格斯·德尔·帕索 (Eduardo Rodríguez del Paso)",
+      "title": "董事 (Director)",
+      "title_description": "留任董事（2026年7月董事会改组后保留席位）",
+      "description": "同上：2026年7月董事会换届中未被替换的三位原董事之一。（来源：La Nación 2026-07-07）"
+    },
+    {
+      "person_id": null,
+      "name": "费尔南多·维克斯·萨拉萨尔 (Fernando Víquez Salazar)",
+      "title": "董事 (Director)",
+      "title_description": "留任董事（2026年7月董事会改组后保留席位）",
+      "description": "同上：2026年7月董事会换届中未被替换的三位原董事之一；2025年7月官方会议记录确认其在任。（来源：La Nación 2026-07-07；BCR官方会议记录PDF 35-25）"
+    }
+  ],
+  "departments": [
+    {
+      "name": "董事会 (Junta Directiva General)",
+      "dept_id": "CR-FIN-003-DEPT-001",
+      "head": "玛丽亚·克莱门西娅·帕洛莫·莱通 (María Clemencia Palomo Leitón)",
+      "description": "最高治理机构，7名董事由政府委员会（即内阁，Consejo de Gobierno）任命，任期8年（替补任命可更短）；依据《国家银行体系组织法》（Ley 1644）治理；2026年5月底因三名董事任期届满、一名辞职而一度面临法定开会人数不足，2026年7月6日起恢复完整构成。",
+      "parent_dept_id": null
+    },
+    {
+      "name": "总管理处 (Gerencia General)",
+      "dept_id": "CR-FIN-003-DEPT-002",
+      "head": "胡利奥·塞萨尔·特雷霍斯·德尔加多 (Julio César Trejos Delgado)",
+      "description": "银行最高行政管理机构；总经理由董事会经公开遴选后以法定多数任命，任期6年（第1644号法律第34条）；下设商业、商务、行政等副管理处及企业风险、公司审计等职能条线。",
+      "parent_dept_id": "CR-FIN-003-DEPT-001"
+    },
+    {
+      "name": "商业副管理处 (Subgerencia Comercial)",
+      "dept_id": "CR-FIN-003-DEPT-003",
+      "head": "法维奥·蒙特罗·蒙特罗 (Fabio Montero Montero)",
+      "description": "负责商业银行业务条线；据BCR官方2025年7月16日董事会第35-25次会议记录，其自2025年2月11日起任职（初期为代理任命，后经公开遴选程序确认），人员此后可能有调整。",
+      "parent_dept_id": "CR-FIN-003-DEPT-002"
+    },
+    {
+      "name": "商务副管理处 (Subgerencia de Negocios)",
+      "dept_id": "CR-FIN-003-DEPT-004",
+      "head": "罗西·杜兰·蒙赫 (Rossy Durán Monge)",
+      "description": "负责企业与商务银行业务条线；据2025年7月官方会议记录自2025年2月11日起任职（初期代理），人员此后可能有调整。",
+      "parent_dept_id": "CR-FIN-003-DEPT-002"
+    },
+    {
+      "name": "行政副管理处 (Subgerencia Administrativa)",
+      "dept_id": "CR-FIN-003-DEPT-005",
+      "head": "约翰尼·查瓦里亚·塞尔达斯 (Johnny Chavarría Cerdas)",
+      "description": "负责行政运营条线；据2025年7月官方会议记录自2025年2月11日起任职（初期代理），人员此后可能有调整。",
+      "parent_dept_id": "CR-FIN-003-DEPT-002"
+    }
+  ],
+  "recent_events": [
+    {
+      "date": "2025-09-08",
+      "title": "胡利奥·塞萨尔·特雷霍斯·德尔加多获正式任命为总经理（六年任期）",
+      "description": "董事会（时任主席Mahity Flores Flores）经Doris Peters & Asociados主持的公开遴选程序，任命自2025年2月11日起代理总经理的Julio César Trejos Delgado为正式总经理，9月9日生效、任期6年；其前任Douglas Soto Leitón于2025年2月10日卸任。Delfino.cr与CRHoy同日报道，BCR官方董事会会议记录PDF佐证代理任命时间线。",
+      "impact": "完成2025年最高管理层换届；Trejos上任后主导2025年度业绩发布并回应该行出售争论，任期至2031年，超越2026年5月政府换届周期，保证经营层连续性。",
+      "source": "https://delfino.cr/2025/09/bcr-nombra-a-julio-cesar-trejos-delgado-como-gerente-general-por-seis-anos"
+    },
+    {
+      "date": "2025-12-05",
+      "title": "检察机关就BCR SAFI房地产基金案突查16处地点，14人被调查",
+      "description": "BCR子公司BCR SAFI管理的非多元化房地产投资基金（FIIND）2020年以7,080万美元购入Caldera的Parque Empresarial del Pacífico（后评估仅2,740万美元），引发投资者举报与内部调查；检察院自2021年起立案，2025年12月对包括BCR办公室在内的16处地点执行搜查，14人被列为嫌疑人，涉嫌对公共财产的违法加价与施加影响等罪行，涉案缺口超过9,000万美元。",
+      "impact": "该案是BCR近年最大的治理与声誉危机，直接促成监管机构Sugeval强制整改（见2026年10月事件）；2024年8月BCR SAFI董事会已就同一采购向检察院提出刑事控告。",
+      "source": "https://delfino.cr/2025/12/16-allanamientos-14-imputados-y-un-agujero-de-mas-de-90-millones-bcr-safi-finalmente-revento"
+    },
+    {
+      "date": "2026-02-02",
+      "title": "总统当选人Laura Fernández宣布拟出售BCR以充实养老基金",
+      "description": "总统当选人Laura Fernández Delgado（社民进步党PPSO）在当选后首次记者会上宣布将推动出售国有银行BCR（及BICSA），预计获得约18-20亿美元用于加强社保局（CCSS）的伤残、老龄与死亡（IVM）养老年金，理由是防止该行「破产」；PLN表明将反对，法案需立法大会至少38票（执政联盟仅31席）。此前2026年1月13日她已以候选人身份提出同样主张；Chaves政府时期亦曾推动出售但未在立法大会成案。BCR于2026年2月7日公开反驳其「破产」论据。",
+      "impact": "若成案将是哥斯达黎加数十年来最大规模的银行私有化，改变国有银行三强（BN、BCR、Banco Popular）格局；截至2026年12月尚未见法案获通过的报道，需持续跟踪立法大会进程。",
+      "source": "https://www.larepublica.net/noticia/pln-se-opondria-a-la-venta-del-bcr-que-propone-laura-fernandez-para-rescatar-el-ivm-de-la-ccss"
+    },
+    {
+      "date": "2026-02-16",
+      "title": "公布2025年度业绩：净利润384.94亿科朗，资本充足率14.40%",
+      "description": "CRHoy报道的BCR 2025年度业绩：净利润₡38,494百万（384.94亿科朗）；Sugef口径资本充足率14.40%（远高于10%监管底线）；信贷组合不良率2.72%；贷款组合₡3,961,080百万、存款₡4,016,443百万、服务收入₡144,196百万；全行135个营业网点、约3,000个Tucán非银行代理点、约4,600名员工；总经理Trejos签发的客户通报佐证业绩数据。",
+      "impact": "为回应总统当选人出售论而披露的完整经营数据，显示该行为资产规模全国第二（仅次于国有Banco Nacional）的系统性重要银行；与ES Wikipedia信息框（2025年收入₡235,013百万、总资产₡7.3万亿科朗口径）互为补充。",
+      "source": "https://crhoy.com/economia/podria-caer-el-bcr-en-crisis-resultados-al-cierre-de-2025-reflejan-lo-contrario/"
+    },
+    {
+      "date": "2026-07-06",
+      "title": "新一届董事会就位：玛丽亚·克莱门西娅·帕洛莫当选董事会主席",
+      "description": "新政府（2026年5月8日就职的Laura Fernández政府）的政府委员会于7月1日任命4名新董事（María Clemencia Palomo Leitón、Christian Enrique Campos Monge、Jean Carlo Calderón Cabrera任8年，Grettel Ivannia Vega Arce任至2030年），7月6日新董事到任并与3名留任董事恢复7人完整构成；Palomo（6月29日已从Banco Popular董事辞职）获全票当选董事会主席。同批公开遴选程序于5月28日启动、6月4日截止申请，并同步覆盖Banco Nacional。",
+      "impact": "完成国有银行治理层随政府换届的更替；新主席的任职资格争议（Sugef 2024年曾建议免职）或引发监管审查，是观察新政府对国有银行管控力度的标志性人事安排。",
+      "source": "https://crhoy.com/economia/presidenta-del-bcr-nombrada-por-gobierno-incumple-requisito-de-experiencia/"
+    },
+    {
+      "date": "2026-10-27",
+      "title": "BCR SAFI按监管命令支付8,705万美元，Parque Empresarial del Pacífico退出基金资产",
+      "description": "BCR子公司BCR SAFI完成将Parque Empresarial del Pacífico（PEP）从BCR非多元化房地产投资基金（FIIND）资产中剥离：向基金支付87,054,983.78美元（含资产退出、财务成本等），另付2,309,023.42美元法律费用，合计约8,936万美元；该操作执行证券总监察局（Sugeval）2024年10月SGV-R-179-2024决议的整改计划（恢复基金购买PEP前的财务与功能状态）。BCR此前的保全申请已于2025年11月被行政争议法院驳回。",
+      "impact": "BCR SAFI案进入整改执行与司法追责并行阶段，基金投资者损失由BCR体系承担约9,000万美元量级；Sugeval表示将持续监督计划执行，刑事调查仍在进行。",
+      "source": "https://delfino.cr/2026/10/bcr-safi-paga-us87-millones-al-fondo-inmobiliario-para-sacar-parque-empresarial-del-pacifico-de-su-patrimonio"
+    }
+  ],
+  "related_entities": [
+    {
+      "org_id": "CR-FIN-001",
+      "org_name": "哥斯达黎加中央银行 (Banco Central de Costa Rica)",
+      "org_type": "FIN",
+      "org_description": "国家货币当局与金融体系监管框架的上层机构（日常审慎监管由其体系内的Sugef执行）。",
+      "relationship_type": "regulator"
+    },
+    {
+      "org_id": "CR-GOV-003",
+      "org_name": "财政部 (Ministerio de Hacienda)",
+      "org_type": "GOV",
+      "org_description": "BCR为国家控股的自治公共企业；国家股东权能由行政当局行使，政府委员会（内阁）依第1644号法律任命董事会（2026年7月最新一届）；财政部在公共资金与国库业务上与国有银行体系关系密切。",
+      "relationship_type": "controlling_shareholder"
+    },
+    {
+      "org_id": "CR-FIN-002",
+      "org_name": "哥斯达黎加国家银行 (Banco Nacional de Costa Rica)",
+      "org_type": "FIN",
+      "org_description": "全国资产规模最大的国有商业银行（BCR为第二大）；两者董事会均由政府委员会任命，2026年5-6月同步启动换届遴选。",
+      "relationship_type": "sibling"
+    },
+    {
+      "org_id": "CR-FIN-004",
+      "org_name": "国民银行 (Banco Popular y de Desarrollo Comunal)",
+      "org_type": "FIN",
+      "org_description": "另一家系统性重要国有银行；BCR现任董事会主席Palomo在加入BCR前为其董事（2026年6月29日辞职），2024年Sugef对其任职资格的异议即发生在该行任内。",
+      "relationship_type": "sibling"
+    },
+    {
+      "org_id": "CR-GOV-019",
+      "org_name": "哥斯达黎加社会保险局 (Caja Costarricense de Seguro Social)",
+      "org_type": "GOV",
+      "org_description": "Fernández政府拟将出售BCR所得用于充实其IVM养老年金（2026年2月宣布，尚待立法）；BCR与CCSS另设联合信托（Fideicomiso CCSS/BCR）承建公共卫生基础设施（如2026年11月Acosta卫生中心项目，惠及约2.36万人）。",
+      "relationship_type": "partner"
+    },
+    {
+      "org_id": "CR-FIN-002",
+      "org_name": "国际哥斯达黎加银行 (Banco Internacional de Costa Rica, BICSA)",
+      "org_type": "FIN",
+      "org_description": "BCR持股51%的境外子公司银行，在巴拿马和迈阿密开展业务；2026年2月Fernández提议与BCR一并出售（两项合计估值约18-20亿美元）。",
+      "relationship_type": "subsidiary"
+    },
+    {
+      "org_id": null,
+      "org_name": "BCR投资基金管理公司 (BCR Sociedad Administradora de Fondos de Inversión, BCR SAFI)",
+      "org_type": "FIN",
+      "org_description": "BCR全资子公司（1999年设立），管理投资基金；其管理的房地产基金（FIIND）2020年高价购入Parque Empresarial del Pacífico引发刑事调查与监管整改，2026年10月以约8,936万美元完成资产剥离。",
+      "relationship_type": "subsidiary"
+    },
+    {
+      "org_id": null,
+      "org_name": "金融机构总监察局 (Superintendencia General de Entidades Financieras, Sugef)",
+      "org_type": "FIN",
+      "org_description": "银行审慎监管机构，将BCR列为系统性重要银行（全国四家：BN、Banco Popular、BCR、BAC）；监测BCR资本充足率（2025年12月为14.40%）与资产规模（2026年5月底总资产约6.4万亿科朗）；2024年曾建议免除Palomo在Banco Popular的董事职务。",
+      "relationship_type": "regulator"
+    }
+  ],
+  "core_business": "国有商业银行为主业：BCR是哥斯达黎加国家控股的自治公共企业，按资产计为全国第二大银行（仅次于国有Banco Nacional），并被Sugef列为系统性重要银行。业务覆盖个人与企业银行全链条：活期/储蓄账户、抵押/质押/信托贷款、定期存款、借记卡与信用卡、ATM网络、网上银行与手机应用（BCR Móvil）；并通过约3,000个Tucán品牌非银行代理点（便利店、五金店等）延伸普惠金融服务。截至2026年2月拥有135个营业网点、约4,600名员工，总部位于圣何塞市中心Avenida Central（4街与6街之间）。经营以金融集团（Conglomerado Financiero BCR）模式运作，含7家以上实体：BCR Valores-Puesto de Bolsa（证券经纪）、BCR SAFI（投资基金管理）、BCR Pensiones（补充养老金，1999年）、BCR Corredora de Seguros（保险经纪，2008年保险业开放后设立）、BCR Leasing（融资租赁，2023年设立）、Banprocesa、BCR Logística，并持股51%控股境外子公司BICSA（巴拿马与迈阿密）。另以Esfera品牌经营公共与私人工程信托业务，长期承担国家公共项目融资执行职能。财务面：2025年净利润₡38,494百万，资本充足率14.40%（2025年12月），不良率2.72%，贷款组合₡3.96万亿科朗、存款₡4.02万亿科朗，总资产约6.4万亿科朗（2026年5月底，Sugef口径）。监管框架：受Sugef审慎监管（Conassif规则），处于哥斯达黎加中央银行的货币与支付体系框架内。",
+  "industries": [
+    "financial_services"
+  ],
+  "apec_stance": "哥斯达黎加不是APEC成员（APEC现有21个成员经济体，中美洲的哥斯达黎加、萨尔瓦多、危地马拉、洪都拉斯、尼加拉瓜、巴拿马均未加入），BCR因此不存在任何APEC框架下的参与或表态。该行所在国家实际参与的国际经济框架（本次搜索已验证）：其一，哥斯达黎加于2021年5月25日正式加入经济合作与发展组织（OECD），成为该组织第38个成员和首个加入的中美洲国家（OECD官方新闻稿佐证），国有银行治理须符合OECD公司治理与监管标准；其二，哥斯达黎加是《哥斯达黎加-中美洲与美国自由贸易协定》（CAFTA-DR）成员，世界银行曾发布该协定生效五年对哥经济影响的评估报告，美国金融服务业进入与跨境银行合作以此框架为基础；其三，据Americas Quarterly 2011年报道，哥斯达黎加自2005年前后曾公开表达加入APEC的意向，但迄今从未成为成员，亦无申办APEC会议的记录。作为国有银行，BCR的国际化主要通过持股51%的BICSA（在巴拿马与迈阿密经营）实现，与APEC无制度性关联。",
+  "profile": {
+    "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Banco_de_Costa_Rica_Building_2.jpg/330px-Banco_de_Costa_Rica_Building_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "local_path": "minio-store/default/popular-org-profile/sy/CR-FIN-003.jpg",
+    "minio_path": "default/popular-org-profile/sy/CR-FIN-003.jpg"
+  },
+  "collection_meta": {
+    "collection_date": "2026-12-09",
+    "phase": "phase3_enriched",
+    "data_sources": [
+      "wikidata",
+      "wikipedia",
+      "official_website",
+      "official_documents_pdf",
+      "news_search",
+      "social_media_verification"
+    ],
+    "quotes": [
+      {
+        "title": "El Banco de Costa Rica fue fundado el 20 de abril de 1877 con el nombre de Banco de la Unión, el cual mantuvo hasta 1890, cuando lo varió por el actual（官网历史页，成立日期双源之一）",
+        "url": "https://www.bancobcr.com/wps/portal/bcr/bancobcr/acerca-del-bcr/informacion_corporativa/historia/"
+      },
+      {
+        "title": "El Banco de Costa Rica fue creado como Banco de la Unión el 20 de abril de 1877… Luego del Decreto de Nacionalización Bancaria en 1948, el Banco de Costa Rica pasó a ser un ente financiero estatal（西语维基百科，成立日期双源之二与1948年国有化沿革）",
+        "url": "https://es.wikipedia.org/wiki/Banco_de_Costa_Rica"
+      },
+      {
+        "title": "La Junta Directiva General del Banco de Costa Rica informó el nombramiento de Julio César Trejos Delgado como gerente general（总经理任命，Delfino 2025-09-08，与CRHoy同日报道双源）",
+        "url": "https://delfino.cr/2025/09/bcr-nombra-a-julio-cesar-trejos-delgado-como-gerente-general-por-seis-anos"
+      },
+      {
+        "title": "El Consejo de Gobierno nombró el pasado 1.° de julio a cuatro integrantes de la Junta Directiva del Banco de Costa Rica (BCR), con lo que el órgano recuperó su integración completa（La Nación 2026-07-07，新董事会名单）",
+        "url": "https://www.nacion.com/economia/consejo-de-gobierno-nombra-a-cuatro-directivos-del/ITDTQ6IWPZHJZEE5CMN54GOOHA/story/"
+      },
+      {
+        "title": "María Clemencia Palomo, presidenta de la junta directiva del BCR… fue electa presidenta de la junta directiva de la entidad（CRHoy 2026-07-14，董事会主席当选）",
+        "url": "https://crhoy.com/economia/presidenta-del-bcr-nombrada-por-gobierno-incumple-requisito-de-experiencia/"
+      },
+      {
+        "title": "Al cierre de 2025, el Banco de Costa Rica registró una utilidad de ₡38.494 millones… positioned as the second bank by assets behind Banco Nacional（CRHoy 2026-02-16，2025年度业绩）",
+        "url": "https://crhoy.com/economia/podria-caer-el-bcr-en-crisis-resultados-al-cierre-de-2025-reflejan-lo-contrario/"
+      },
+      {
+        "title": "\"Estoy de acuerdo en vender el Banco de Costa Rica y Bicsa… nos podrían generar unos $1.800 o $2.000 millones\"（Laura Fernández出售提议，La República 2026-02-04）",
+        "url": "https://www.larepublica.net/noticia/pln-se-opondria-a-la-venta-del-bcr-que-propone-laura-fernandez-para-rescatar-el-ivm-de-la-ccss"
+      },
+      {
+        "title": "BCR SAFI reconoció a favor del fondo $87.054.983,78… La operación responde al plan de normalización ordenado por la Sugeval（Delfino 2026-10-27，子公司整改落地）",
+        "url": "https://delfino.cr/2026/10/bcr-safi-paga-us87-millones-al-fondo-inmobiliario-para-sacar-parque-empresarial-del-pacifico-de-su-patrimonio"
+      }
+    ],
+    "completeness_score": 96,
+    "notes": "Phase3 enrichment 2026-12-09：修正name_original为西语原文并补齐 founded_date=1877-04-20（官网历史页+西语维基百科双源；1890年由Banco de la Unión更名，1948年银行国有化法令后成为国有银行——任务提示的「1966年国有化」未在任何来源得到验证，故采用可验证的1948年沿革）；治理层按2026年7月换届后名单（董事会主席Palomo+总经理Trejos+6名董事，均2025-2026年新闻双源交叉验证）。官网门户页被Radware反爬拦截（仅加载页，标记source_blocked_radware），官网历史页信息经Google索引快照验证，官网wcm/connect路径PDF（董事会会议记录35-25）直接下载成功作为一手来源。英文维基百科无同名条目（404页面验证）。"
+  }
+}
