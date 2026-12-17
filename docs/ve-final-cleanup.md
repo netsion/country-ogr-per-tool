@@ -26,9 +26,10 @@
 - 4 个骨架降级：引用置空 9 处、registry deprecated 4、备份至 `output/_id_audit/skeleton_downgrade_backup/ve/`
 
 ### 4. 头像
-- 176 张采集期已在盘
-- 剩余 146 张（Wikimedia 家族 134）慢速配方（dataset UA + 12s 间隔）补下中，完成后补终数提交
-- 清单：`output/_id_audit/ve_avatar_missing.json`
+- 176 张采集期已在盘，慢速配方补下 **121 张**（115 直连 + 9 og:image）
+- **最终 297/325（91%）**、死路径 0
+- 剩余 22 张：Wikimedia 429 冷却遗留 17（重跑 `scripts_tmp/ve_avatar_retry.py` 自动续传）+ 委国站点死链 5
+- 清单：`output/_id_audit/ve_avatar_final_missing.json`
 
 ### 5. 收尾验证
 - **strict 0 errors**（388 文件）

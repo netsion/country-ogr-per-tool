@@ -24,8 +24,10 @@
 - **32 个骨架降级**：引用置空 83 处（key_people 36、person_relationships 44、family_members 3）、registry deprecated 32、备份至 `output/_id_audit/skeleton_downgrade_backup/ec/`
 
 ### 5. 头像
-- 剩余 124 张（Wikimedia 家族 107）慢速配方（dataset UA + 12s 间隔）补下中，完成后补终数提交
-- 清单：`output/_id_audit/ec_avatar_missing.json`
+- 慢速配方补下 **90 张**（80 直连 + 10 og:image）
+- **最终 183/218（84%）**、死路径 0
+- 剩余 34 张：Wikimedia 429 冷却遗留 27（重跑 `scripts_tmp/ec_avatar_retry.py` 自动续传）+ 厄瓜多尔站点死链 7
+- 清单：`output/_id_audit/ec_avatar_final_missing.json`
 
 ### 6. 收尾验证
 - **strict 0 errors**（271 文件）
