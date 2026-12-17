@@ -1,0 +1,353 @@
+{
+  "org_id": "EC-MIL-005",
+  "wikidata_qid": "Q6974984",
+  "basic_info": {
+    "name_original": "Policía Nacional del Ecuador",
+    "name_zh": "厄瓜多尔国家警察",
+    "name_en": "National Police of Ecuador",
+    "aliases": [
+      "Policía Nacional",
+      "PNE",
+      "Policía Ecuador"
+    ],
+    "org_type": "MIL",
+    "org_subtype": "security_agency",
+    "country_iso3": "ECU",
+    "hq_country_iso3": "ECU",
+    "founded_date": "1884-07-14",
+    "website": "https://www.policia.gob.ec/",
+    "wikidata_qid": "Q6974984"
+  },
+  "social_accounts": [
+    {
+      "platform": "twitter",
+      "account_name": "PoliciaEcuador",
+      "url": "https://x.com/PoliciaEcuador",
+      "source": 3,
+      "source_note": "wikidata skeleton；官方账号自述与官网渠道列表交叉确认"
+    },
+    {
+      "platform": "facebook",
+      "account_name": "policia.ecuador",
+      "url": "https://www.facebook.com/policia.ecuador",
+      "source": 6,
+      "source_note": "新闻检索中出现该官方主页发布的机构视频与公告"
+    },
+    {
+      "platform": "instagram",
+      "account_name": "policiaecuadoroficial",
+      "url": "https://www.instagram.com/policiaecuadoroficial/",
+      "source": 8,
+      "source_note": "账号简介自述为厄瓜多尔国家警察官方Instagram（约38万粉丝）"
+    },
+    {
+      "platform": "youtube",
+      "account_name": "Policía Nacional del Ecuador",
+      "url": "https://www.youtube.com/c/PoliciaNacionalDelEcuador",
+      "source": 9,
+      "source_note": "频道自述发布官方机构视频"
+    },
+    {
+      "platform": "tiktok",
+      "account_name": "policiaecuadoroficial",
+      "url": "https://www.tiktok.com/@policiaecuadoroficial",
+      "source": 29,
+      "source_note": "新闻检索中出现该官方TikTok账号发布的机构视频"
+    }
+  ],
+  "digital_assets": [
+    {
+      "name": "警察机构官方网站（门户网站）",
+      "url": "https://www.policia.gob.ec/",
+      "description": "发布机构新闻、现任指挥名单、招募与服务入口及各分区司令部信息；采集时站点间歇性返回502服务器错误（非Cloudflare拦截），域名经维基百科与多来源交叉确认。",
+      "source": "official_website"
+    }
+  ],
+  "key_people": [
+    {
+      "person_id": null,
+      "name": "帕布洛·比尼西奥·达维拉·马尔多纳多 (Pablo Vinicio Dávila Maldonado)",
+      "name_en": "Pablo Vinicio Dávila Maldonado",
+      "title": "总司令 (Comandante General)",
+      "title_description": "国家警察最高指挥官",
+      "description": "警衔为警察上将（General Superior）。2025年5月2日由总统丹尼尔·诺沃亚签署法令任命为国家警察总司令，接替维克托·萨拉特（Víctor Zárate），同年7月9日经总统府公报正式完成就职；官方网站现任指挥名单及2026年11-12月与内政部长联合安全通报均以其为现任总司令。"
+    },
+    {
+      "person_id": null,
+      "name": "福斯托·帕特里西奥·伊尼格斯·索托马约尔 (Fausto Patricio Íñiguez Sotomayor)",
+      "name_en": "Fausto Patricio Íñiguez Sotomayor",
+      "title": "副总司令 (Subcomandante General)",
+      "title_description": "国家警察第二号指挥",
+      "description": "官方网站「机构指挥」（Mando Institucional）页列名为副总司令（2026年12月搜索索引快照）。"
+    }
+  ],
+  "departments": [
+    {
+      "name": "总司令部 (Comando General)",
+      "dept_id": "EC-MIL-005-DEPT-001",
+      "head": "帕布洛·比尼西奥·达维拉·马尔多纳多 (Pablo Vinicio Dávila Maldonado)",
+      "description": "全警最高指挥机构，总司令为最高长官，统管各总局、各分区司令部与特种单位。",
+      "parent_dept_id": null
+    },
+    {
+      "name": "副总司令部 (Subcomando General de la Policía Nacional)",
+      "dept_id": "EC-MIL-005-DEPT-002",
+      "head": "福斯托·帕特里西奥·伊尼格斯·索托马约尔 (Fausto Patricio Íñiguez Sotomayor)",
+      "description": "协助总司令统筹刑事调查、公民安全与警察情报三大系统。",
+      "parent_dept_id": "EC-MIL-005-DEPT-001"
+    },
+    {
+      "name": "警察总监察署 (Inspectoría General de Policía)",
+      "dept_id": "EC-MIL-005-DEPT-003",
+      "head": null,
+      "description": "内部监督与纪律机构，下辖内务、战略传播、信息分析、后勤、教育、福利与职业健康等全国性局。",
+      "parent_dept_id": "EC-MIL-005-DEPT-001"
+    },
+    {
+      "name": "刑事调查总局 (Dirección General de Investigación)",
+      "dept_id": "EC-MIL-005-DEPT-004",
+      "head": null,
+      "description": "统筹刑事侦查，下辖司法警察调查局、反毒调查局、凶案与绑架勒索调查局、性别暴力与家事案件调查局、反腐败调查局及刑事科学技术局。",
+      "parent_dept_id": "EC-MIL-005-DEPT-002"
+    },
+    {
+      "name": "公民安全与公共秩序总局 (Dirección General de Seguridad Ciudadana y Orden Público)",
+      "dept_id": "EC-MIL-005-DEPT-005",
+      "head": null,
+      "description": "负责预防性与社区警务、特种行动与服务、边境管控、交通与道路安全及跨机构协调。",
+      "parent_dept_id": "EC-MIL-005-DEPT-002"
+    },
+    {
+      "name": "警察情报总局 (Dirección General de Inteligencia Policial)",
+      "dept_id": "EC-MIL-005-DEPT-006",
+      "head": null,
+      "description": "负责警察情报、反情报与要员安全保卫。",
+      "parent_dept_id": "EC-MIL-005-DEPT-002"
+    },
+    {
+      "name": "分区司令部 (Comandos Zonales)",
+      "dept_id": "EC-MIL-005-DEPT-007",
+      "head": null,
+      "description": "全国分区部署的野战指挥层级，下辖分区司令部（Comandos Subzonales）、地区警务部（Jefaturas Distritales）与巡区（Circuitos）；其中第八区司令部驻瓜亚基尔（辖区含杜兰等城市）、第九区司令部驻基多，均设官方社交账号。分区总数未能在官网（采集时502）证实，此处不作断言。",
+      "parent_dept_id": "EC-MIL-005-DEPT-001"
+    },
+    {
+      "name": "特种作战组 (Grupo de Operaciones Especiales, GOE)",
+      "dept_id": "EC-MIL-005-DEPT-008",
+      "head": null,
+      "description": "精英战术单位，承担反恐、高风险突击、人质救援与高价值要犯抓捕任务，运作已逾三十年，2026年8月加入美洲警察共同体（AMERIPOL）红鹰（Red Águilas）网络。",
+      "parent_dept_id": "EC-MIL-005-DEPT-005"
+    },
+    {
+      "name": "反毒机动特勤组 (Grupo Especial Móvil Antinarcóticos, GEMA)",
+      "dept_id": "EC-MIL-005-DEPT-009",
+      "head": null,
+      "description": "执行缉毒突击与机动打击任务的特种单位。",
+      "parent_dept_id": "EC-MIL-005-DEPT-005"
+    },
+    {
+      "name": "干预与救援组 (Grupo de Intervención y Rescate, GIR)",
+      "dept_id": "EC-MIL-005-DEPT-010",
+      "head": null,
+      "description": "承担战术干预与人质救援任务特种单位。",
+      "parent_dept_id": "EC-MIL-005-DEPT-005"
+    },
+    {
+      "name": "维持秩序部队 (Unidad de Mantenimiento del Orden, UMO)",
+      "dept_id": "EC-MIL-005-DEPT-011",
+      "head": null,
+      "description": "防暴部队，配备防暴装具，负责示威与骚乱等公共秩序维持。",
+      "parent_dept_id": "EC-MIL-005-DEPT-005"
+    },
+    {
+      "name": "警察航空服务队 (Servicio Aeropolicial)",
+      "dept_id": "EC-MIL-005-DEPT-012",
+      "head": null,
+      "description": "运营固定翼飞机与直升机机队，承担空中巡逻、搜救、缉毒空中支援、要员运输与911行动支援。",
+      "parent_dept_id": "EC-MIL-005-DEPT-001"
+    },
+    {
+      "name": "司法警察调查局 (Dirección Nacional de Investigación de Policía Judicial)",
+      "dept_id": "EC-MIL-005-DEPT-013",
+      "head": null,
+      "description": "即司法警察（Policía Judicial，PJ）职能机构，依法作为司法行政辅助机关，在总检察院指导下负责犯罪侦查，1896年其前身「调查与侦缉」局由埃洛伊·阿尔法罗创立。",
+      "parent_dept_id": "EC-MIL-005-DEPT-004"
+    }
+  ],
+  "recent_events": [
+    {
+      "date": "2025-05-02",
+      "title": "总统诺沃亚任命达维拉为新任国家警察总司令",
+      "description": "总统丹尼尔·诺沃亚签署系列法令，任命警察上将帕布洛·比尼西奥·达维拉·马尔多纳多为国家警察总司令，接替维克托·萨拉特（Víctor Zárate）；Primeicias、《商报》与新华社西语频道当日均作报道。",
+      "impact": "警察最高指挥层在治安形势严峻背景下更迭，对贩毒团伙的高压打击路线得以延续；依据：总统法令及多家媒体当日报道。",
+      "source": "https://www.elcomercio.com/actualidad/seguridad/daniel-noboa-designa-pablo-davila-comandante-general-policia/"
+    },
+    {
+      "date": "2025-07-09",
+      "title": "达维拉正式就任国家警察总司令",
+      "description": "厄瓜多尔总统府发布第46号公报，总统诺沃亚正式完成警察指挥权交接，达维拉在基多正式就任国家警察总司令；官方网站「机构指挥」页此后持续以其为现任总司令。",
+      "impact": "完成2025年警队指挥权交接，巩固新指挥层对缉毒与反恐行动的统一指挥；依据：总统府公报及官网名单。",
+      "source": "https://www.comunicacion.gob.ec/el-presidente-oficializo-el-relevo-del-mando-policial-pablo-davila-es-el-nuevo-comandante-general/"
+    },
+    {
+      "date": "2025-07-24",
+      "title": "第60号行政令：ECU 911与SNAI划归内政部",
+      "description": "总统诺沃亚签署第60号行政令，将国家综合安全服务系统ECU 911与国家被剥夺自由人员综合照管署（SNAI）并入内政部，警队应急接警调度与监狱管理资源自此统一整合至警队上级主管部门内政部辖下，Ecuavisa与《商报》跟进报道。",
+      "impact": "警队上级部门内政部由此统管紧急调度、情报与监狱系统，警监（警狱）协同链条缩短；依据：第60号行政令原文及多家媒体报道。",
+      "source": "https://www.primicias.ec/uploads/files/2025/07/24/DecretoMinisterios24julio2025.pdf"
+    },
+    {
+      "date": "2026-10-08",
+      "title": "瓜亚基尔港查获1.6吨拟运往墨西哥的可卡因",
+      "description": "国家警察反毒单位在瓜亚基尔港一个出口集装箱内查获1.6吨可卡因（目的地墨西哥），逮捕2人；《宇宙报》当晚报道，《商报》次日跟进，指出毒品藏匿于机械设备之中。",
+      "impact": "反映瓜亚基尔港仍是可卡因对外走私枢纽，警队港口缉毒与集装箱查验压力持续；依据：《宇宙报》《商报》报道。",
+      "source": "https://www.eluniverso.com/politica/seguridad/policia-nacional-incauta-16-toneladas-de-cocaina-en-el-puerto-de-guayaquil-nota/"
+    },
+    {
+      "date": "2026-10-27",
+      "title": "总检察院通报瓜亚基尔港889.8公斤可卡因案5人被起诉",
+      "description": "国家总检察院通报，在瓜亚基尔南部一处港口码头查获889.8公斤可卡因后，5名嫌疑人被正式起诉；查获行动由国家警察反毒单位执行。",
+      "impact": "显示警检联合侦办港口藏毒案进入司法程序，缉毒链条从查获延伸至追诉；依据：总检察院官网通报。",
+      "source": "https://www.fiscalia.gob.ec/accesibilidad/5-procesados-tras-el-hallazgo-de-8898-kilos-de-cocaina-en-guayaquil/"
+    },
+    {
+      "date": "2026-11-28",
+      "title": "内政部与警方联合发布安全三年总结：缴毒逾700吨、9次引渡、58名高价值目标落网",
+      "description": "内政部长约翰·赖姆贝格（John Reimberg）与警察总司令达维拉联合通报诺沃亚政府三年安全成绩单：2025-2026年缴获毒品逾700吨、完成9次引渡（含菲托（Alias Fito）等团伙头目）、抓获58名高价值目标；TC电视台与Vistazo均作报道。",
+      "impact": "量化2025-2026年警队缉毒与要犯抓捕成效，凸显警队在国内打击有组织犯罪中的主力地位；依据：TC电视台、Vistazo官方账号通报。",
+      "source": "https://www.facebook.com/elnoticierotc/videos/1715070623519050/"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "国际联合缉毒行动逮捕16人、缴获可卡因7.5吨",
+      "description": "新华社西语频道报道，厄瓜多尔警方在国际协作行动中逮捕16人，累计缴获可卡因约7.5吨，其中3.8吨在厄瓜多尔境内查获、3.7吨在国外查获。",
+      "impact": "跨国缉毒协作持续深化，厄瓜多尔仍是全球可卡因转运要道，警队情报与跨境执法合作不可或缺；依据：新华社西语频道报道。",
+      "source": "http://spanish.xinhuanet.com/20261208/0486cd5e87aa4951b806725c0bbc6898/c.html"
+    }
+  ],
+  "related_entities": [
+    {
+      "org_id": "EC-GOV-013",
+      "org_name": "内政部 (Ministerio del Interior)",
+      "org_type": "GOV",
+      "org_description": "国家警察的上级主管部门，统管警察事务、公民安全政策；2025年7月起并统管ECU 911与SNAI。",
+      "relationship_type": "parent_org"
+    },
+    {
+      "org_id": "EC-GOV-007",
+      "org_name": "厄瓜多尔国家总检察院 (Fiscalía General del Estado)",
+      "org_type": "GOV",
+      "org_description": "国家警察的司法警察（PJ）职能依法作为司法行政辅助机关，在检察官指导下开展犯罪侦查，双方常态化联合缉毒。",
+      "relationship_type": "partner"
+    },
+    {
+      "org_id": "EC-MIL-001",
+      "org_name": "厄瓜多尔武装部队 (Fuerzas Armadas del Ecuador)",
+      "org_type": "MIL",
+      "org_description": "2024年1月政府宣布进入「内部武装冲突」状态后，警察与武装部队联合打击贩毒武装团伙；缴获武器亦移交警方与军方。",
+      "relationship_type": "partner"
+    },
+    {
+      "org_id": "EC-GOV-040",
+      "org_name": "国家被剥夺自由人员综合照管署 (SNAI)",
+      "org_type": "GOV",
+      "org_description": "监狱管理机构，2025年7月第60号行政令后与ECU 911一并划归内政部，在监狱危机处置中与警方协作，同属内政部辖下的姊妹机构。",
+      "relationship_type": "sibling"
+    },
+    {
+      "org_id": null,
+      "org_name": "厄瓜多尔911综合安全系统 (ECU 911)",
+      "org_type": "GOV",
+      "org_description": "全国统一紧急报警与视频监控调度系统，为警方接处警提供技术支撑；2025年7月24日第60号行政令划归内政部。",
+      "relationship_type": "partner"
+    },
+    {
+      "org_id": null,
+      "org_name": "国家警察社会保障局 (Instituto de Seguridad Social de la Policía Nacional, ISSPOL)",
+      "org_type": "GOV",
+      "org_description": "警察专属社会保障机构（1995年设立），管理警员与退休人员保险及社会服务；2014-2020年投资腐败案曾致逾5亿美元损失，多名前高管被诉。",
+      "relationship_type": "affiliated"
+    },
+    {
+      "org_id": null,
+      "org_name": "国际刑事警察组织 (INTERPOL)",
+      "org_type": "INTL",
+      "org_description": "厄瓜多尔国家警察于1965年加入国际刑警组织，通过国家中央局参与红色通报等国际警务协作。",
+      "relationship_type": "member_of"
+    },
+    {
+      "org_id": null,
+      "org_name": "美洲警察共同体 (AMERIPOL)",
+      "org_type": "INTL",
+      "org_description": "美洲地区警务合作机制；2026年8月厄瓜多尔国家警察特种作战组（GOE）加入其红鹰（Red Águilas）合作网络（警方官方账号发布）。",
+      "relationship_type": "member_of"
+    }
+  ],
+  "core_business": "厄瓜多尔国家警察是隶属内政部的国家民事警察力量，依据宪法第163条承担公民安全与公共秩序维护、保护公民权利与安全的职责，具有民事、武装、技术、等级化、纪律化与专业化属性。其业务涵盖：预防性与社区警务巡逻；刑事调查（司法警察作为司法行政辅助机关，在总检察院指导下侦查犯罪，另设反毒调查局、凶案与绑架勒索调查局、性别暴力与家事案件调查局、反腐败调查局及刑事科学技术局）；警察情报与反情报；边境管控；交通与道路安全；公共秩序维持（防暴部队UMO）。特种单位包括承担高风险反恐、人质救援与要犯抓捕的特种作战组（GOE）、干预与救援组（GIR）、反毒机动特勤组（GEMA）以及执行缉毒空中支援、搜救与要员运输的警察航空服务队。全国通过分区司令部—地区警务部—巡区体系部署警力，第八区司令部驻瓜亚基尔、第九区司令部驻基多，并依托ECU 911综合安全系统接警调度（该系统2025年7月起与其上级内政部整合）。2024年1月厄瓜多尔政府宣布进入「内部武装冲突」状态后，警队成为打击基多鸡诺斯（Los Choneros）等贩毒团伙及其恐袭活动的主力，2025年起配合总检察院推进大规模缉毒、港口查验与高价值目标抓捕。警员规模各来源口径不一：英语维基百科载2021年为46,727人，西语维基百科信息框载约77,000人。",
+  "industries": [
+    "defence_military",
+    "internal_security"
+  ],
+  "apec_stance": "厄瓜多尔不是APEC成员，厄瓜多尔国家警察与APEC不存在任何直接关联。该警队实际参与的国际合作框架包括：与美国禁毒署（DEA）等机构的缉毒情报与联合行动合作（2026年9月双方联合开展大型缉毒行动）；1965年加入国际刑事警察组织（INTERPOL）并设国家中央局；参与美洲警察共同体（AMERIPOL）合作网络，2026年8月其特种作战组（GOE）加入该机制红鹰（Red Águilas）网络；并与哥伦比亚、秘鲁等邻国开展边境安全与禁毒协作。",
+  "profile": {
+    "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Escudo_Policia_Nacional_Ecuador.jpg/330px-Escudo_Policia_Nacional_Ecuador.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "local_path": null
+  },
+  "collection_meta": {
+    "collection_date": "2026-12-10",
+    "phase": "phase3_enriched",
+    "data_sources": [
+      "wikidata",
+      "wikipedia",
+      "official_website",
+      "presidency_bulletin",
+      "decreto_ejecutivo",
+      "news_search",
+      "attorney_general_office"
+    ],
+    "quotes": [
+      {
+        "title": "Policía Nacional del Ecuador - Wikipedia (español)",
+        "url": "https://es.wikipedia.org/wiki/Polic%C3%ADa_Nacional_del_Ecuador"
+      },
+      {
+        "title": "Policía Nacional del Ecuador - Sitio web oficial",
+        "url": "https://www.policia.gob.ec/"
+      },
+      {
+        "title": "Mando Institucional - Policía Nacional del Ecuador (官网现任指挥名单)",
+        "url": "https://www.policia.gob.ec/mando-institucional/"
+      },
+      {
+        "title": "Daniel Noboa designa a Pablo Dávila como nuevo comandante general de la Policía - El Comercio",
+        "url": "https://www.elcomercio.com/actualidad/seguridad/daniel-noboa-designa-pablo-davila-comandante-general-policia/"
+      },
+      {
+        "title": "El presidente oficializó el relevo del mando policial: Pablo Dávila es el nuevo Comandante General (总统府公报第46号)",
+        "url": "https://www.comunicacion.gob.ec/el-presidente-oficializo-el-relevo-del-mando-policial-pablo-davila-es-el-nuevo-comandante-general/"
+      },
+      {
+        "title": "Policía Nacional incauta 1,6 toneladas de cocaína en el puerto de Guayaquil - El Universo",
+        "url": "https://www.eluniverso.com/politica/seguridad/policia-nacional-incauta-16-toneladas-de-cocaina-en-el-puerto-de-guayaquil-nota/"
+      },
+      {
+        "title": "SNAI y ECU 911, adscritos ahora al Ministerio del Interior - Ecuavisa",
+        "url": "https://www.ecuavisa.com/la-noticia-a-fondo/snai-y-ecu-911-adscritos-ahora-al-ministerio-del-interior-gastaron-usd-137-millones-en-2024-20250731-0046.html"
+      },
+      {
+        "title": "Decreto Ejecutivo 60 (24 de julio de 2025) - Primicias (法令原文PDF)",
+        "url": "https://www.primicias.ec/uploads/files/2025/07/24/DecretoMinisterios24julio2025.pdf"
+      },
+      {
+        "title": "5 procesados tras el hallazgo de 889,8 kilos de cocaína en Guayaquil - Fiscalía General del Estado",
+        "url": "https://www.fiscalia.gob.ec/accesibilidad/5-procesados-tras-el-hallazgo-de-8898-kilos-de-cocaina-en-guayaquil/"
+      },
+      {
+        "title": "Ecuador detiene a 16 personas e incauta 7,5 toneladas de cocaína - Xinhua (西班牙语)",
+        "url": "http://spanish.xinhuanet.com/20261208/0486cd5e87aa4951b806725c0bbc6898/c.html"
+      }
+    ],
+    "completeness_score": 85,
+    "notes": "官网www.policia.gob.ec采集时多次返回502服务器错误（非Cloudflare拦截，域名与内容经Google索引快照、维基百科及新闻多来源交叉确认）。prompt所称「Juárez综合安全司令部」未在厄瓜多尔警队找到任何证据（Juárez为墨西哥地名），按禁止编造铁律未写入；prompt所称「12个分区司令部」未能经官网证实，仅写入有官方账号佐证的第8区（瓜亚基尔）与第9区（基多）。英语维基百科信息框所载「总司令Tannya Varela Coronel」为过期数据，现任总司令以官网名单及2025年总统法令/公报为准（帕布洛·达维拉）。人员编号索引中无相关人物，key_people的person_id按规则写null。"
+  }
+}

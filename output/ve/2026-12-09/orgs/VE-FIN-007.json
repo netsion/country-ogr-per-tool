@@ -1,0 +1,340 @@
+{
+  "org_id": "VE-FIN-007",
+  "basic_info": {
+    "name_original": "Banco Nacional de Crédito, C.A. Banco Universal",
+    "name_zh": "国家信贷银行",
+    "name_en": "Banco Nacional de Crédito (BNC)",
+    "aliases": [
+      "BNC",
+      "Banco Nacional de Credito",
+      "Banco Nacional de Crédito, C.A. Banco Universal"
+    ],
+    "org_type": "FIN",
+    "org_subtype": "commercial_bank",
+    "country_iso3": "VEN",
+    "hq_country_iso3": "VEN",
+    "founded_date": "2003-01-01",
+    "website": "https://www.bncenlinea.com/",
+    "wikidata_qid": "Q4854103"
+  },
+  "social_accounts": [
+    {
+      "platform": "instagram",
+      "account_name": "bncbanco",
+      "url": "https://www.instagram.com/bncbanco",
+      "source": 8,
+      "source_note": "官网首页JS变量 UrlInstagram（页脚/导航Instagram图标）；X/Facebook帖子亦以@bncbanco署名"
+    },
+    {
+      "platform": "twitter",
+      "account_name": "bncbanco_",
+      "url": "https://twitter.com/bncbanco_",
+      "source": 3,
+      "source_note": "官网首页JS变量 UrlTwitter（页脚X/Twitter图标，LogoTwitterX.png）"
+    },
+    {
+      "platform": "facebook",
+      "account_name": "BNCbanco",
+      "url": "https://www.facebook.com/BNCbanco",
+      "source": 6,
+      "source_note": "官网首页JS变量 UrlFacebook（页脚Facebook图标）+ Wikidata外链（facebook-domain-verification元数据亦指向Facebook）"
+    },
+    {
+      "platform": "youtube",
+      "account_name": "UCKpJEu1G5x9WaoNtGdBqw_Q",
+      "url": "https://www.youtube.com/channel/UCKpJEu1G5x9WaoNtGdBqw_Q",
+      "source": 9,
+      "source_note": "官网首页JS变量 UrlYouTube + Wikidata外链（频道ID一致）"
+    },
+    {
+      "platform": "linkedin",
+      "account_name": "banco-nacional-de-crédito-c.a.-banco-universal",
+      "url": "https://ve.linkedin.com/company/banco-nacional-de-cr%C3%A9dito-c.a.-banco-universal",
+      "source": 17,
+      "source_note": "官网首页JS变量 UrlLinkedin（页脚LinkedIn图标）"
+    },
+    {
+      "platform": "twitter",
+      "account_name": "bnc_corporativo",
+      "url": "https://twitter.com/bnc_corporativo",
+      "source": 3,
+      "source_note": "Wikidata外链列示的企业账户（corporate）；官网当前页脚列示的零售主账号为@bncbanco_"
+    }
+  ],
+  "digital_assets": [
+    {
+      "name": "BNCNET Personas 2.0（个人网上银行）",
+      "url": "https://personas.bncenlinea.com",
+      "description": "官方个人网银平台（导航名称BNCNET Personas 2.0），提供个人账户查询、转账、支付等在线银行业务；旧版BNCNET Móvil应用于2022年10月被新版BNC APP取代",
+      "source": "官网首页导航菜单（bncenlinea.com首页JS变量UrlNPNew）；AppBrain收录历史（com.synergygb.bnc于2022年10月下架）"
+    },
+    {
+      "name": "BNCNET Empresas 2.0（企业网上银行）",
+      "url": "https://empresas.bncenlinea.com",
+      "description": "官方企业网银平台（导航名称BNCNET Empresas 2.0），面向公司客户提供企业在线银行业务",
+      "source": "官网首页导航菜单（bncenlinea.com首页JS变量UrlJPNew）"
+    },
+    {
+      "name": "BNC APP（移动银行应用）",
+      "url": "https://www.bncenlinea.com/productos-y-servicios/descarga-bnc-app",
+      "description": "官方统一移动银行应用（Android包名bnc.bncnet.mobile2，iOS App ID 1635259975），官方称集成逾100项功能；Google Play开发者「Banco Nacional de Crédito C.A., Banco Universal」，2026年8月仍在更新",
+      "source": "官网下载页bncenlinea.com/productos-y-servicios/descarga-bnc-app；Google Play应用页（bnc.bncnet.mobile2）；App Store（id1635259975）"
+    },
+    {
+      "name": "Quiero una Cuenta（在线开户平台）",
+      "url": "https://quierounacuenta.bncenlinea.com",
+      "description": "官方在线开户/预约开户平台，支持个人与企业客户申请开立本币及外币账户",
+      "source": "官网首页导航「Quiero una Cuenta」入口（quierounacuenta.bncenlinea.com）"
+    },
+    {
+      "name": "Crece Emprendedor BNC（创业扶持计划门户）",
+      "url": "https://crececonbnc.com/",
+      "description": "BNC创业贷款（Crece Emprendedor BNC）产品的推广微网站；官网跳转时按SUDEBAN第641.10号决议第17条声明该外部站点安全责任独立于银行",
+      "source": "官网首页弹窗与信贷栏目（creditos#CEB）跳转链接crececonbnc.com"
+    }
+  ],
+  "key_people": [
+    {
+      "person_id": "VE-PERSON-000338",
+      "name": "豪尔赫·路易斯·诺盖罗莱斯·加西亚 (Jorge Luis Nogueroles García)",
+      "title": "董事长兼执行总裁 (Presidente de la Junta Directiva / Presidente Ejecutivo)",
+      "title_description": "董事会主席兼执行总裁（创始人之一），2025-2026年在任",
+      "description": "BNC创始董事长，西班牙语媒体普遍称其为银行「presidente fundador」（创始主席）；此前曾任委内瑞拉银行Banco Provincial副总裁。2025年2月公开阐述该行当年保持扩张与技术开发两大重点；2026年1月以董事长身份发布2025年银行业信贷增长数据，同年9月出席该行新首府支行（Margarita）重新开幕活动。经官网Somos BNC董事会名单、finanzasdigital.com金融名录（2026-11快照）及2025-2026年多篇报道交叉核实现任。"
+    },
+    {
+      "person_id": "VE-PERSON-000339",
+      "name": "阿努阿尔·哈拉比·哈尔布 (Anuar Halabi Harb)",
+      "title": "主要董事 (Director Principal)",
+      "title_description": "董事会主要董事",
+      "description": "BNC董事会主要董事之一（官网Somos BNC「Junta Directiva」名单；finanzasdigital.com名录同名列为Directores Principales）。"
+    },
+    {
+      "person_id": "VE-PERSON-000340",
+      "name": "路易斯·阿尔贝托·伊内斯特罗萨·波卡特拉 (Luis Alberto Hinestrosa Pocaterra)",
+      "title": "主要董事 (Director Principal)",
+      "title_description": "董事会主要董事",
+      "description": "BNC董事会主要董事之一（官网Somos BNC「Junta Directiva」名单；finanzasdigital.com名录同名列为Directores Principales）。"
+    },
+    {
+      "person_id": "VE-PERSON-000341",
+      "name": "路易莎·特雷莎·莱佩尔万切·阿塞多 (Luisa Teresa Lepervanche Acedo)",
+      "title": "主要董事 (Director Principal)",
+      "title_description": "董事会主要董事",
+      "description": "BNC董事会主要董事之一（官网Somos BNC「Junta Directiva」名单）。"
+    },
+    {
+      "person_id": "VE-PERSON-000342",
+      "name": "玛丽察·里潘蒂·弗洛雷斯 (Maritza Ripanti Flores)",
+      "title": "主要董事 (Director Principal)",
+      "title_description": "董事会主要董事",
+      "description": "BNC董事会主要董事之一（官网Somos BNC「Junta Directiva」名单）。"
+    },
+    {
+      "person_id": "VE-PERSON-000343",
+      "name": "路易莎·M·福尔默·德·罗伊特 (Luisa M. Vollmer de Reuter)",
+      "title": "主要董事 (Director Principal)",
+      "title_description": "董事会主要董事",
+      "description": "BNC董事会主要董事之一（官网Somos BNC「Junta Directiva」名单）。"
+    },
+    {
+      "person_id": "VE-PERSON-000344",
+      "name": "安德烈斯·爱德华多·亚涅斯·蒙特维尔德 (Andrés Eduardo Yánez Monteverde)",
+      "title": "主要董事 (Director Principal)",
+      "title_description": "董事会主要董事",
+      "description": "BNC董事会主要董事之一（官网Somos BNC「Junta Directiva」名单）。"
+    }
+  ],
+  "departments": [
+    {
+      "name": "客户服务部 (Unidad de Atención al Cliente)",
+      "dept_id": null,
+      "head": null,
+      "description": "官网页脚列示的客户服务职能单位，负责客户咨询、投诉与诉求处理渠道（客服热线0500-BNC-5000）",
+      "parent_dept_id": null
+    },
+    {
+      "name": "银行客户与用户权益保护人办公室 (Defensor del Cliente y Usuario Bancario BNC)",
+      "dept_id": null,
+      "head": null,
+      "description": "官网页脚列示的客户权益保护职能单位，依SUDEBAN监管要求设立，受理银行客户与用户申诉",
+      "parent_dept_id": null
+    }
+  ],
+  "recent_events": [
+    {
+      "date": "2026-11-19",
+      "title": "委内瑞拉前十大银行中资产增速第一",
+      "description": "据Banca y Negocios报道，BNC总资产2026年10月末达1.2万亿玻利瓦尔（约13.621亿美元），12个月内按本币计增长16.1%，为全国前十大银行中资产增幅最高者；其中活期存款本币口径同比增长757.1%，为主要拉动项",
+      "impact": "在2026年银行业整体扩张（系统总资产同比增32%）背景下，BNC保持最大私营银行的规模领先地位，但美元口径体量仍较小（约13.6亿美元）",
+      "source": "https://www.bancaynegocios.com/bnc-fue-el-banco-del-top-10-con-mayor-aumento-de-su-activo-en-el-ultimo-ano/"
+    },
+    {
+      "date": "2026-10-23",
+      "title": "支持第六届Startup Venezuela Summit创业峰会",
+      "description": "BNC作为支持方参与2026年10月21-23日在加拉加斯举行的第六届Startup Venezuela Summit（全球创业与投资峰会，国际嘉宾包括Richard Branson），并承办开幕「Día BNC」活动；Banca y Negocios以「BNC impulsa el futuro del ecosistema emprendedor」报道其对新创生态的投入",
+      "impact": "延续该行面向创业者与科技生态的零售/普惠金融战略（配套产品Crece Emprendedor BNC及门户crececonbnc.com）",
+      "source": "https://www.bancaynegocios.com/bnc-impulsa-el-futuro-del-ecosistema-emprendedor-en-el-startup-venezuela-summit-2026/"
+    },
+    {
+      "date": "2026-10-05",
+      "title": "启动全国分支机构形象焕新",
+      "description": "据Banca y Negocios报道，BNC以更现代的视觉方案在全国范围内分阶段推进网点（agencias）翻新改造",
+      "impact": "线下渠道升级，配合其数字化战略改善客户体验",
+      "source": "https://www.bancaynegocios.com/bnc-inicia-el-refrescamiento-de-sus-agencias-con-una-propuesta-visual-mas-moderna/"
+    },
+    {
+      "date": "2026-10-17",
+      "title": "持续推进「委内瑞拉重生」计划住房社会信贷发放",
+      "description": "BNC官方账号披露其继续参与政府「Plan Venezuela Renace」住房信贷计划：拉瓜伊拉州Mare Abajo社区住户获BNC购房社会信贷预批准；此前9月22日官方与媒体披露该计划约400人已正式提交社会信贷申请，其中BNC经手的住房信贷交付为120天内第四次",
+      "impact": "私营银行参与2026年6月24日双重地震后政府重建融资计划；BNC为获准办理「住房恢复社会信贷」（房价不超7万美元）的银行之一",
+      "source": "https://www.instagram.com/reel/DekzUDFzv6Q/"
+    },
+    {
+      "date": "2026-08-26",
+      "title": "经济部牵头与私营银行跟进「委内瑞拉重生」信贷计划",
+      "description": "委内瑞拉经济和财政部负责数字经济、银行、保险与证券事务的副部长兼国库银行行长Jimmy Berríos主持工作会议，与BNC、Banesco、Mercantil、Provincial等私营银行跟进「Plan Venezuela Renace」信贷计划执行；媒体同期报道997名拉瓜伊拉创业者通过BNC获得逾100万美元融资",
+      "impact": "体现私营银行（含BNC）与政府在经济重建融资上的公私协作机制",
+      "source": "https://www.bancaynegocios.com/seguimiento-con-la-banca-privada-al-plan-crediticio-venezuela-renace/"
+    },
+    {
+      "date": "2026-01-16",
+      "title": "董事长Nogueroles披露2025年银行业信贷组合增长630%",
+      "description": "BNC董事长Jorge Luis Nogueroles表示，截至2025年底委内瑞拉银行业贷款组合同比增长630%（玻利瓦尔口径），并将增长归因于银行资本的持续增强；多家媒体（El Universal、Primicia、La Iguana）同日报道",
+      "impact": "BNC管理层对外阐述行业高通胀本币口径的增长图景，反映其作为最大私营银行在行业话语中的代表性地位",
+      "source": "http://www.eluniversal.com/economia/224354/sector-bancario-reporta-crecimiento-del-630-en-su-cartera-de-credito-al-cierre-de-2025"
+    },
+    {
+      "date": "2025-11-18",
+      "title": "2025年10月盈利能力居系统前十",
+      "description": "据Banca y Negocios报道，BNC跻身2025年10月委内瑞拉系统内最盈利的10家银行之列；同期其贷款组合达492.158亿玻利瓦尔（约2.2亿美元）",
+      "impact": "在恶性通胀与美元化并存环境中保持盈利能力，为其网点焕新与技术投入提供支撑",
+      "source": "https://www.bancaynegocios.com/bnc-culmino-octubre-dentro-de-los-bancos-mas-rentables-del-sistema/"
+    }
+  ],
+  "related_entities": [
+    {
+      "org_id": "VE-GOV-029",
+      "org_name": "委内瑞拉银行业监督管理局 (Superintendencia de las Instituciones del Sector Bancario, SUDEBAN)",
+      "org_type": "GOV",
+      "org_description": "委内瑞拉银行业监管部门，按规模层级将BNC列为「大型」（Estrato Grande）银行，并先后批准BNC对Citibank委内瑞拉资产与负债的承接（2021年）及对西部银行（BOD）资产负债的转移（2022年6月27日生效）。",
+      "relationship_type": "regulator"
+    },
+    {
+      "org_id": "VE-FIN-001",
+      "org_name": "委内瑞拉中央银行 (Banco Central de Venezuela, BCV)",
+      "org_type": "FIN",
+      "org_description": "委内瑞拉中央银行，国家货币当局，负责外汇牌价与货币政策；BNC官网每日公布的美元零售与大宗交易汇率均以BCV体系为基础。",
+      "relationship_type": "regulator"
+    },
+    {
+      "org_id": "VE-FIN-014",
+      "org_name": "西部银行 (Banco Occidental de Descuento, BOD)",
+      "org_type": "FIN",
+      "org_description": "委内瑞拉私营银行。2022年3月BNC宣布收购其部分资产并承接负债，SUDEBAN于2022年6月17日授权自2022年6月27日起向BNC转移资产与负债；该交易使BNC自2022年7月1日起成为委内瑞拉最大私营银行。",
+      "relationship_type": "predecessor"
+    },
+    {
+      "org_id": null,
+      "org_name": "花旗银行委内瑞拉 (Citibank Venezuela)",
+      "org_type": "FIN",
+      "org_description": "花旗集团委内瑞拉子公司。因花旗集团在恶性通胀下收缩业务，2021年4月20日签署权利义务转让合同，经SUDEBAN批准后于2021年8月31日完成将全部资产与负债转移至BNC。",
+      "relationship_type": "predecessor"
+    },
+    {
+      "org_id": null,
+      "org_name": "斯坦福银行委内瑞拉 (Stanford Bank (Venezuela))",
+      "org_type": "FIN",
+      "org_description": "因美国母公司斯坦福金融集团危机而被委内瑞拉政府接管的银行；BNC于2009年5月8日以1.11亿美元收购其全部股权（当时拥有15家分行）。",
+      "relationship_type": "predecessor"
+    },
+    {
+      "org_id": "VE-FIN-002",
+      "org_name": "委内瑞拉银行 (Banco de Venezuela, BDV)",
+      "org_type": "FIN",
+      "org_description": "委内瑞拉最大的银行（公共资本）；据es.wikipedia引述2024年排名，BNC为全国第二大银行，仅次于该行。",
+      "relationship_type": "partner"
+    },
+    {
+      "org_id": "VE-FIN-003",
+      "org_name": "Banesco全能银行 (Banesco Banco Universal)",
+      "org_type": "FIN",
+      "org_description": "委内瑞拉主要私营银行之一；2022年7月起BNC承接BOD资产负债后超过Banesco成为全国最大私营银行。",
+      "relationship_type": "partner"
+    },
+    {
+      "org_id": "VE-FIN-023",
+      "org_name": "加拉加斯证券交易所 (Bolsa de Valores de Caracas, BVC)",
+      "org_type": "FIN",
+      "org_description": "委内瑞拉主要证券交易所；英语维基百科信息栏显示BNC在该交易所挂牌交易（代码BNC）。",
+      "relationship_type": "member_of"
+    },
+    {
+      "org_id": "VE-GOV-005",
+      "org_name": "委内瑞拉经济和财政部 (Ministerio del Poder Popular de Economía y Finanzas)",
+      "org_type": "GOV",
+      "org_description": "委内瑞拉经济与银行业政策主管部门。2026年8月26日其副部长（兼国库银行行长）Jimmy Berríos主持与BNC、Banesco、Mercantil、Provincial等私营银行的「Plan Venezuela Renace」信贷计划跟进会议",
+      "relationship_type": "regulator"
+    },
+    {
+      "org_id": "VE-FIN-017",
+      "org_name": "委内瑞拉国库银行 (Banco del Tesoro)",
+      "org_type": "FIN",
+      "org_description": "委内瑞拉国有银行；其行长兼经济部副部长Jimmy Berríos牵头「委内瑞拉重生」计划信贷协调，BNC作为参与行与其在公私协作框架下配合（2026年）",
+      "relationship_type": "partner"
+    }
+  ],
+  "core_business": "国家信贷银行（Banco Nacional de Crédito, C.A. Banco Universal，简称BNC）是委内瑞拉私营资本的全能银行，总部位于加拉加斯（米拉达州Chacao市Campo Alegre区，Torre BNC大楼，Francisco de Miranda大道与Los Cortijos大道交汇处）。其前身为1977年7月在塔奇拉州圣安东尼奥开业的哥伦比亚Tequendama银行分行；2002年由60余名委内瑞拉投资人士组成财团启动收购，2003年2月完成收购并于同年4月更名为Banco Nacional de Crédito。据SUDEBAN分类属「大型」银行，2024年被列为全国第二大银行、2022年7月承接西部银行（BOD）资产负债后成为全国最大私营银行。业务涵盖个人与企业全能银行服务：存贷、信用卡、外汇兑换（零售及大宗交易台）、支付与电子渠道（BNC Net等网上银行及移动应用）、国际贸易融资与出口支持服务，并在库拉索设有分行。据es.wikipedia：2003年仅有13家网点，2007年年中增至79家，2012年前后达156家、约68.7万客户，其后增至171家网点、约460台自动柜员机、客户约141.8万；雇员约1653人（2022年1月），2023年资产约247.82亿玻利瓦尔。2026年起该行作为获准银行参与政府「委内瑞拉重生」（Plan Venezuela Renace）住房恢复社会信贷计划（面向房价不超过7万美元的家庭），并持续运营面向创业者的「Crece Emprendedor BNC」信贷产品。",
+  "industries": [
+    "financial_services"
+  ],
+  "apec_stance": "委内瑞拉不是APEC成员（APEC现有21个成员经济体，委内瑞拉未加入），BNC不存在任何APEC相关立场、活动或合作记录；其国际合作仅体现为跨境业务布局（在库拉索设分行Sucursal Curaçao、办理外币业务与国际贸易融资），据实记录。",
+  "profile": {
+    "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Fachada_de_la_Torre_BNC_El_Rosal.png/330px-Fachada_de_la_Torre_BNC_El_Rosal.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "local_path": null
+  },
+  "collection_meta": {
+    "collection_date": "2026-12-10",
+    "phase": "phase3_enriched",
+    "data_sources": [
+      "wikidata",
+      "wikipedia_es",
+      "wikipedia_en",
+      "official_website",
+      "financial_directory",
+      "news_media",
+      "search_index"
+    ],
+    "completeness_score": 99,
+    "notes": "Step1: es.wikipedia.org/wiki/Banco_Nacional_de_Crédito 与en.wikipedia对应页提供沿革（1977年Banco Tequendama塔奇拉分行起家、2003年2月委内瑞拉财团收购、4月更名、2009年收购Stanford Bank、2021年承接Citibank委内瑞拉资产负债、2022年承接BOD资产负债并成为最大私营银行）。管理层经官网bncenlinea.com「Somos BNC」 Junta Directiva名单与finanzasdigital.com金融名录（2026-11快照，Presidente: Jorge Luis Nogueroles García）及2025-2026年新闻/官方社媒帖交叉核实。⚠️任务提示「2003年由Edgardo Gutiérrez Luis创立(Banco Aseso收购起家)」经多轮检索（西语/英语）未见任何独立来源佐证，西语维基与官网均记载收购财团由60余名委内瑞拉投资家组成、创始主席为Jorge Nogueroles，故据实不予采信该说法。name_zh=「国家信贷银行」：中文媒体多直接保留原名BNC（Wise、Yahoo Finance等均不译），此译名据任务规范「通行保留BNC原名或译国家信贷银行」采用；注意与另一家委内瑞拉银行Banco Venezolano de Crédito（VE-FIN-008，委内瑞拉信贷银行）非同一实体。 | Step2: 官网bncenlinea.com首页HTML（Sitefinity CMS）确认页脚/导航社媒图标实际指向（Instagram@bncbanco、X@bncbanco_、Facebook BNCbanco、YouTube频道UCKpJEu1G5x9WaoNtGdBqw_Q、LinkedIn公司页）及数字渠道（BNCNET Personas/Empresas 2.0、BNC APP、Quiero una Cuenta、crececonbnc.com）；官网页脚同时确认总部地址（Av. Francisco de Miranda entre Av. Los Cortijos, Torre BNC, Urb. Campo Alegre, Municipio Chacao, Caracas）与税务登记号RIF J-30984132-7。 | Step3-4: recent_events共7条（2025-11至2026-11，Banca y Negocios 4条、El Universal/官方社媒/官网页各1条以上，日期均为YYYY-MM-DD且有source URL）。政治关联：BNC为私营银行，未发现政府持股或高管官方任职记录；其与政府的公开关联为参与2026年6月地震后「Plan Venezuela Renace」重建信贷计划（经济部副部长Jimmy Berríos牵头、BNC与Banesco/Mercantil/Provincial同席）。⚠️再次核查：任务提示的创始人「Edgardo Gutiérrez Luis(Banco Aseso)」仍无任何独立来源，不予采信；es.wikipedia与官网记载2003年收购方为60余名委内瑞拉投资人财团、创始主席Jorge Nogueroles（曾任Banco Provincial副总裁）。apec_stance按规范注明委内瑞拉非APEC成员。name_zh=国家信贷银行（中文媒体多保留BNC原名）。",
+    "quotes": [
+      {
+        "title": "BNC fue el banco del top 10 con mayor aumento de su activo en el último año (Banca y Negocios, 2026-11-19)",
+        "url": "https://www.bancaynegocios.com/bnc-fue-el-banco-del-top-10-con-mayor-aumento-de-su-activo-en-el-ultimo-ano/"
+      },
+      {
+        "title": "Somos BNC — Junta Directiva（官网董事会名单）",
+        "url": "https://www.bncenlinea.com/somos-bnc"
+      },
+      {
+        "title": "Sector bancario reporta crecimiento del 630% en su cartera de crédito al cierre de 2025 (El Universal, 2026-01-16)",
+        "url": "http://www.eluniversal.com/economia/224354/sector-bancario-reporta-crecimiento-del-630-en-su-cartera-de-credito-al-cierre-de-2025"
+      },
+      {
+        "title": "BNC impulsa el futuro del ecosistema emprendedor en el Startup Venezuela Summit 2026 (Banca y Negocios, 2026-10-23)",
+        "url": "https://www.bancaynegocios.com/bnc-impulsa-el-futuro-del-ecosistema-emprendedor-en-el-startup-venezuela-summit-2026/"
+      },
+      {
+        "title": "Seguimiento con la banca privada al Plan Crediticio Venezuela Renace (Banca y Negocios, 2026-08-26)",
+        "url": "https://www.bancaynegocios.com/seguimiento-con-la-banca-privada-al-plan-crediticio-venezuela-renace/"
+      },
+      {
+        "title": "Banco Nacional de Crédito (es.wikipedia)",
+        "url": "https://es.wikipedia.org/wiki/Banco_Nacional_de_Cr%C3%A9dito"
+      },
+      {
+        "title": "Venezuela Renace — BNC（住房恢复社会信贷官方页）",
+        "url": "https://www.bncenlinea.com/venezuela-renace"
+      }
+    ]
+  }
+}

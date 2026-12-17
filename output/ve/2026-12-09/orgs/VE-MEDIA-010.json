@@ -1,0 +1,383 @@
+{
+  "org_id": "VE-MEDIA-010",
+  "basic_info": {
+    "name_original": "La Patilla",
+    "name_zh": "La Patilla",
+    "name_en": "La Patilla",
+    "aliases": [
+      "lapatilla.com",
+      "LaPatilla.com",
+      "西瓜网"
+    ],
+    "org_type": "MEDIA",
+    "org_subtype": "digital_media",
+    "country_iso3": "VEN",
+    "hq_country_iso3": "VEN",
+    "founded_date": "2010-06-11",
+    "website": "https://www.lapatilla.com/",
+    "wikidata_qid": "Q17063841"
+  },
+  "social_accounts": [
+    {
+      "platform": "twitter",
+      "account_name": "la_patilla",
+      "url": "https://x.com/la_patilla/",
+      "source": 3,
+      "source_note": "官网页头社交图标与官网JSON-LD sameAs字段"
+    },
+    {
+      "platform": "facebook",
+      "account_name": "lapatilla",
+      "url": "https://www.facebook.com/lapatilla/",
+      "source": 6,
+      "source_note": "官网JSON-LD sameAs字段；粉丝数约248万（Facebook主页，2026-12）"
+    },
+    {
+      "platform": "instagram",
+      "account_name": "la_patilla",
+      "url": "https://www.instagram.com/la_patilla/",
+      "source": 8,
+      "source_note": "官网页头社交图标与官网JSON-LD sameAs字段；粉丝数约600万（Instagram主页，2026-12）"
+    },
+    {
+      "platform": "youtube",
+      "account_name": "LaPatillaVideo",
+      "url": "https://www.youtube.com/@LaPatillaVideo",
+      "source": 9,
+      "source_note": "官网页头社交图标；频道ID UCvoW9mWAv-lfwu2f_OjQEVA"
+    },
+    {
+      "platform": "telegram",
+      "account_name": "la_patilla",
+      "url": "https://t.me/la_patilla",
+      "source": 19,
+      "source_note": "西语维基百科La Patilla条目外部链接收录"
+    }
+  ],
+  "digital_assets": [
+    {
+      "name": "RSS全文订阅源",
+      "url": "https://lapatilla.com/feed/",
+      "description": "官网提供的RSS feed（LaPatilla.com Feed），另支持评论feed与站点rss2输出",
+      "source": "https://www.lapatilla.com/"
+    },
+    {
+      "name": "YouTube官方视频频道",
+      "url": "https://www.youtube.com/@LaPatillaVideo",
+      "description": "La Patilla官方YouTube频道（用户名patillavideo/@LaPatillaVideo），发布新闻视频与「Resumen informativo」信息摘要节目",
+      "source": "https://www.lapatilla.com/"
+    },
+    {
+      "name": "Telegram官方频道",
+      "url": "https://t.me/la_patilla",
+      "description": "官方Telegram新闻频道，作为网站被封后的替代分发渠道之一",
+      "source": "https://es.wikipedia.org/wiki/La_Patilla"
+    },
+    {
+      "name": "English Version英语版块",
+      "url": "https://lapatilla.com/secciones/usa/english-version/",
+      "description": "USA栏目下设的英语新闻版块，站头美国国旗图标为入口，面向委内瑞拉侨民与美国读者",
+      "source": "https://www.lapatilla.com/"
+    },
+    {
+      "name": "Linktree链接聚合页",
+      "url": "https://linktr.ee/la_patilla",
+      "description": "官方X账号简介中列出的多平台链接聚合页",
+      "source": "https://x.com/la_patilla"
+    }
+  ],
+  "key_people": [
+    {
+      "person_id": "VE-PERSON-000238",
+      "name": "阿尔贝托·费德里科·拉韦尔 (Alberto Federico Ravell)",
+      "name_en": "Alberto Federico Ravell",
+      "title": "创始人兼所有者",
+      "title_description": "网站创始人、所有者兼首席执行官（CEO）",
+      "description": "记者，Globovisión联合创始人及前总经理，曾任Venezolana de Televisión管理层；2010年6月11日在离开Globovisión董事会后创办La Patilla，采用新闻聚合加原创内容的数字原生模式。其在《华尔街日报》2014年报道中称「不需要纸张、不需要广播执照」。多份2025-2026年及历史独立来源（西语/英语维基百科、CPJ、WSJ）一致记载其为唯一可核实的创始人。"
+    },
+    {
+      "person_id": "VE-PERSON-000239",
+      "name": "罗里·布兰克 (Rory Branker)",
+      "name_en": "Rory Branker",
+      "title": "主编",
+      "title_description": "La Patilla编辑（editor）",
+      "description": "委内瑞拉记者，2025-2026年多个独立来源（PEN America、RSF、IACHR、Rio Times）记载其为La Patilla编辑。2025年2月20日在加拉加斯家中被玻利瓦尔国家情报局（SEBIN）无逮捕令拘押；2026年2月4日获释；2026年10月2日法院宣判无罪，叛国与恐怖主义指控终结。"
+    }
+  ],
+  "departments": [
+    {
+      "name": "国内新闻 (Nacionales)",
+      "dept_id": null,
+      "head": null,
+      "description": "委内瑞拉国内时政、经济与社会新闻报道栏目",
+      "parent_dept_id": null
+    },
+    {
+      "name": "地区新闻 (Regiones)",
+      "dept_id": null,
+      "head": null,
+      "description": "委内瑞拉各州及地方新闻栏目（页面亦以Regionales标识）",
+      "parent_dept_id": null
+    },
+    {
+      "name": "国际新闻 (Internacionales)",
+      "dept_id": null,
+      "head": null,
+      "description": "国际事务与全球新闻报道栏目",
+      "parent_dept_id": null
+    },
+    {
+      "name": "政治 (Política)",
+      "dept_id": null,
+      "head": null,
+      "description": "政治新闻专门栏目，涵盖政府、反对派与选举议题",
+      "parent_dept_id": null
+    },
+    {
+      "name": "经济 (Economía)",
+      "dept_id": null,
+      "head": null,
+      "description": "宏观经济、石油产业与财政新闻栏目",
+      "parent_dept_id": null
+    },
+    {
+      "name": "观点 (Opinión)",
+      "dept_id": null,
+      "head": null,
+      "description": "专栏作家与评论文章栏目",
+      "parent_dept_id": null
+    },
+    {
+      "name": "体育 (Deportes)",
+      "dept_id": null,
+      "head": null,
+      "description": "体育新闻栏目，以委内瑞拉职业棒球联赛报道为主",
+      "parent_dept_id": null
+    },
+    {
+      "name": "娱乐 (Entretenimiento)",
+      "dept_id": null,
+      "head": null,
+      "description": "娱乐与文化资讯栏目，含「Viral y Candente」等专栏",
+      "parent_dept_id": null
+    },
+    {
+      "name": "健康 (Salud)",
+      "dept_id": null,
+      "head": null,
+      "description": "公共卫生与医学科普栏目",
+      "parent_dept_id": null
+    },
+    {
+      "name": "社会事件 (Sucesos)",
+      "dept_id": null,
+      "head": null,
+      "description": "治安案件与突发社会事件报道栏目",
+      "parent_dept_id": null
+    },
+    {
+      "name": "美国 (USA)",
+      "dept_id": null,
+      "head": null,
+      "description": "面向委内瑞拉侨民的美国新闻栏目，下设English Version英语版块",
+      "parent_dept_id": null
+    },
+    {
+      "name": "侨民 (Diáspora)",
+      "dept_id": null,
+      "head": null,
+      "description": "委内瑞拉海外移民与侨民社群新闻栏目",
+      "parent_dept_id": null
+    },
+    {
+      "name": "专题：抗议 (Protestas)",
+      "dept_id": null,
+      "head": null,
+      "description": "社会抗议活动追踪专题栏目",
+      "parent_dept_id": null
+    },
+    {
+      "name": "专题：政治犯 (Presos Políticos)",
+      "dept_id": null,
+      "head": null,
+      "description": "政治犯案件追踪专题栏目，与Foro Penal等组织通报互为信源",
+      "parent_dept_id": null
+    },
+    {
+      "name": "专题：谈判桌 (Mesa de Negociación)",
+      "dept_id": null,
+      "head": null,
+      "description": "委内瑞拉政府与反对派对话谈判进程专题栏目",
+      "parent_dept_id": null
+    }
+  ],
+  "recent_events": [
+    {
+      "date": "2025-02-20",
+      "title": "主编罗里·布兰克在加拉加斯家中被SEBIN逮捕",
+      "description": "La Patilla编辑罗里·布兰克（Rory Branker，时年43岁）于2025年2月20日在加拉加斯家中被玻利瓦尔国家情报局（SEBIN）人员无逮捕令带走，其笔记本电脑等设备被没收，随后遭羁押。RSF、PEN International等国际新闻自由组织当日前后发文谴责此次逮捕，称其为对批评性媒体的报复。",
+      "impact": "该案成为委内瑞拉2025年镇压独立媒体的风向标事件；La Patilla在此期间继续在境内被封锁，编辑部运作受影响。",
+      "source": "https://www.ecoi.net/en/document/2123106.html"
+    },
+    {
+      "date": "2025-09-03",
+      "title": "美洲国家间人权委员会对布兰克发布预防性保护措施",
+      "description": "美洲国家间人权委员会（IACHR）发布公告，认定被羁押的La Patilla记者兼编辑罗里·布兰克面临风险，决定对其授予预防性保护措施（precautionary measures），并要求委内瑞拉保障其生命与人身安全。",
+      "impact": "国际人权机构正式介入该案，加大对委内瑞拉政府的国际压力；布兰克仍被继续羁押近5个月后于2026年2月获释。",
+      "source": "https://www.oas.org/en/IACHR/jsForm/?File=/en/iachr/media_center/PReleases/2025/178.asp"
+    },
+    {
+      "date": "2026-02-04",
+      "title": "布兰克在羁押近一年后获释，但次日即被控五项罪名",
+      "description": "在被SEBIN羁押近一年后，La Patilla编辑罗里·布兰克于2026年2月4日获释；LatAm Journalism Review、PEN International于2月5-6日报道此事。但据RSF与IFEX，获释次日布兰克即被以五项罪名起诉，人身自由仍受司法限制，案件进入审理阶段。",
+      "impact": "国际新闻自由组织欢迎其获释但指出司法程序未结；该案与同期委内瑞拉释放被拘记者的大规模行动并行（工会SNTP统计1月14日有19名被拘新闻工作者获释）。",
+      "source": "https://latamjournalismreview.org/news/venezuelan-journalist-rory-branker-released-after-nearly-a-year-as-a-political-prisoner/"
+    },
+    {
+      "date": "2026-09-17",
+      "title": "Conatel下令选择性解封新闻网站，La Patilla仍被封锁",
+      "description": "委内瑞拉国家电信委员会（Conatel）于2026年9月17日（政府-反对派对话第二轮启动前夕）命令互联网服务商恢复对多个新闻网站的访问，第一批含Efecto Cocuyo、El Pitazo、Runrunes、Crónica Uno等约10-17个网站；9月25日又解封TalCual、Espacio Público等34个网站。但Espacio Público与监测组织VE sin Filtro确认La Patilla、El Nacional、Armando.Info、Infobae等仍被所有主要服务商封锁。",
+      "impact": "选择性解封表明审查的结构性机制仍在运作；截至2026年10月8日VE sin Filtro统计全国仍有143个域名被封锁（其中24个为新闻网站），La Patilla读者在境内仍需VPN等工具访问。",
+      "source": "https://latamjournalismreview.org/news/venezuelan-ngo-warns-that-censorship-continues-after-partial-unblocking-of-news-websites/"
+    },
+    {
+      "date": "2026-10-02",
+      "title": "法院宣判布兰克无罪，叛国与恐怖主义指控案终结",
+      "description": "据El Diario报道（Rio Times 2026年10月3日刊发），委内瑞拉法院于2026年10月2日裁定La Patilla编辑罗里·布兰克无罪，持续约20个月的叛国与恐怖主义指控案宣告终结，其恢复完全自由。同期委内瑞拉记者工会（SNTP）指出仍有记者面临司法程序。",
+      "impact": "布兰克案以无罪告终，被CPJ等国际组织视为委内瑞拉媒体人司法迫害的标志性案例；La Patilla编辑部人事恢复稳定，但网站在境内仍处于封锁状态。",
+      "source": "https://www.riotimesonline.com/venezuela-rory-branker-la-patilla-full-freedom-2026/"
+    }
+  ],
+  "related_entities": [
+    {
+      "org_id": "VE-GOV-020",
+      "org_name": "委内瑞拉国家电信委员会 (CONATEL)",
+      "org_type": "GOV",
+      "org_description": "委内瑞拉电信监管机构；其针对ISP的指令是2018年6月起La Patilla遭域名封锁及2026年9月选择性解封的直接执行机制",
+      "relationship_type": "regulated_by"
+    },
+    {
+      "org_id": "VE-MEDIA-004",
+      "org_name": "格洛博维西翁电视台 (Globovisión)",
+      "org_type": "MEDIA",
+      "org_description": "委内瑞拉私营新闻电视台；La Patilla创始人拉韦尔为该台联合创始人及前总经理，2010年离开后创办La Patilla",
+      "relationship_type": "affiliated"
+    },
+    {
+      "org_id": "VE-MEDIA-006",
+      "org_name": "国家报 (El Nacional)",
+      "org_type": "MEDIA",
+      "org_description": "委内瑞拉百年日报（2018年12月起停印刷版转数字出版）；与La Patilla同为持批评政府立场的媒体，均被迪奥斯达多·卡韦略起诉巨额赔偿，且在2026年9月选择性解封后仍被封锁",
+      "relationship_type": "affiliated"
+    },
+    {
+      "org_id": "VE-MEDIA-011",
+      "org_name": "螢火蟲效應 (Efecto Cocuyo)",
+      "org_type": "MEDIA",
+      "org_description": "委内瑞拉主要独立数字媒体之一；2026年9月17日第一批解封名单中其网站被恢复访问，而La Patilla仍被封，两者常被国际组织并列为委内瑞拉独立数字新闻代表",
+      "relationship_type": "affiliated"
+    },
+    {
+      "org_id": "VE-MEDIA-012",
+      "org_name": "El Pitazo",
+      "org_type": "MEDIA",
+      "org_description": "委内瑞拉主要独立数字媒体之一，2026年9月17日被Conatel解封",
+      "relationship_type": "affiliated"
+    },
+    {
+      "org_id": "VE-NGO-005",
+      "org_name": "公共空间组织 (Espacio Público)",
+      "org_type": "NGO",
+      "org_description": "委内瑞拉新闻自由与公民权利NGO，按月发布包括La Patilla被封锁在内的言论自由侵害统计；其自身网站于2026年9月25日解封",
+      "relationship_type": "affiliated"
+    }
+  ],
+  "core_business": "La Patilla是委内瑞拉独立数字原生（digital-native）新闻网站，2010年6月11日由Globovisión联合创始人及前总经理阿尔贝托·费德里科·拉韦尔（Alberto Federico Ravell）创办，总部位于加拉加斯（Av. Francisco de Miranda，Torre Mene Grande，3-3办公室）。其业务模式以新闻聚合（aggregation）为主、辅以原创报道、视频内容与娱乐资讯：《华尔街日报》2014年报道其「聚合新闻+原创内容+视频+名人资讯」的组合当时每月触达约130万独立访客；2015年为委内瑞拉访问量最高的新闻门户之一（月独立访客逾450万，Alexa全球前800名）；2019年Alexa排名委内瑞拉第16位。栏目覆盖国内、地区、国际、政治、经济、观点、体育、娱乐、健康、社会事件、美国（含英语版块）、侨民等，并运营「抗议」「政治犯」「谈判桌」等专题及YouTube、Telegram等分发渠道，收入依赖在线广告。Freedom House与BBC Monitoring将其描述为持反对派/批评政府立场的媒体；因其无需印刷与广播牌照，成为政府施压下委内瑞拉公众获取新闻的主要替代渠道之一。2012年起多次被国家电信运营商CANTV封锁，2018年6月起域名持续被封锁至今（2026年9月选择性解封后仍未恢复境内直接访问），2019年曾被最高法院判向迪奥斯达多·卡韦略支付约500万美元「精神损害赔偿」。",
+  "industries": [
+    "digital_media",
+    "media_publishing"
+  ],
+  "apec_stance": "委内瑞拉不是APEC成员（APEC现有21个成员经济体，委内瑞拉未加入），La Patilla作为委内瑞拉媒体不存在关于APEC的官方立场；其国际报道聚焦委美关系、拉美地区事务与全球新闻，检索未见其对APEC议程的专门表态。该媒体的主要国际关联为与美国政府、国际新闻自由组织（CPJ、RSF、PEN America）及美洲国家间人权委员会就记者逮捕与网站封锁议题的互动。",
+  "profile": null,
+  "collection_meta": {
+    "collection_date": "2026-12-10",
+    "phase": "phase3_enriched",
+    "data_sources": [
+      "wikipedia_es",
+      "wikipedia_en",
+      "official_website",
+      "cpj",
+      "rsf",
+      "pen_america",
+      "pen_international",
+      "oas_iachr",
+      "latam_journalism_review_knight_center",
+      "efecto_cocuyo",
+      "dw",
+      "rio_times",
+      "ecoi_net",
+      "wsj_2014_archive",
+      "web_search"
+    ],
+    "completeness_score": 85,
+    "quotes": [
+      {
+        "title": "La Patilla - Wikipedia (español)",
+        "url": "https://es.wikipedia.org/wiki/La_Patilla"
+      },
+      {
+        "title": "La Patilla - Wikipedia (English)",
+        "url": "https://en.wikipedia.org/wiki/La_Patilla"
+      },
+      {
+        "title": "LaPatilla.com 官网首页（JSON-LD组织信息、栏目与社交图标）",
+        "url": "https://www.lapatilla.com/"
+      },
+      {
+        "title": "RSF: Venezuela: liberated journalist Rory Branker still prosecuted, subject to restrictions",
+        "url": "https://rsf.org/en/venezuela-liberated-journalist-rory-branker-still-prosecuted-subject-restrictions"
+      },
+      {
+        "title": "PEN America: Rory Branker (writer at risk)",
+        "url": "https://pen.org/writer-at-risk/rory-branker/"
+      },
+      {
+        "title": "IACHR (OAS): precautionary measures in favor of journalist Rory Branker",
+        "url": "https://www.oas.org/en/IACHR/jsForm/?File=/en/iachr/media_center/PReleases/2025/178.asp"
+      },
+      {
+        "title": "LatAm Journalism Review: Venezuelan journalist Rory Branker released after nearly a year as a political prisoner",
+        "url": "https://latamjournalismreview.org/news/venezuelan-journalist-rory-branker-released-after-nearly-a-year-as-a-political-prisoner/"
+      },
+      {
+        "title": "LatAm Journalism Review/Efecto Cocuyo: Venezuelan NGO warns that censorship continues after partial unblocking of news websites",
+        "url": "https://latamjournalismreview.org/news/venezuelan-ngo-warns-that-censorship-continues-after-partial-unblocking-of-news-websites/"
+      },
+      {
+        "title": "The Rio Times: Venezuela Media Landscape Explained (2026)",
+        "url": "https://www.riotimesonline.com/venezuela-media-landscape-explained-2026/"
+      },
+      {
+        "title": "The Rio Times: Rory Branker Acquitted in Venezuela Terrorism Case",
+        "url": "https://www.riotimesonline.com/venezuela-rory-branker-la-patilla-full-freedom-2026/"
+      },
+      {
+        "title": "DW: Venezuela unblocks some news websites censored for years",
+        "url": "https://www.dw.com/en/venezuela-unblocks-some-news-websites-censored-for-years/a-79319441"
+      },
+      {
+        "title": "CPJ: Venezuelan journalist details complicated fight for amnesty post-Maduro",
+        "url": "https://cpj.org/2026/05/venezuelan-journalist-details-complicated-fight-for-amnesty-post-maduro/"
+      },
+      {
+        "title": "ecoi.net: Venezuela - journalist Rory Branker arrested (2025-02-25)",
+        "url": "https://www.ecoi.net/en/document/2123106.html"
+      },
+      {
+        "title": "WSJ (2014): Venezuela's Press Crackdown Stokes Growth of Online Media",
+        "url": "https://www.wsj.com/articles/venezuelas-press-crackdown-stokes-growth-of-online-media-1410136494"
+      }
+    ],
+    "notes": "画像经phase3富化。要点：(1) 中文名处理——中文媒体无「西瓜网」通行译名用例，故name_zh保留原名La Patilla，「西瓜网」（la patilla西语意为西瓜）作为民间俗称收录入aliases；(2) 创始人核实——西语/英语维基百科、WSJ、CPJ等多来源一致记载创始人为Alberto Federico Ravell（2010-06-11创办），任务提示中的「三人创办」说法未获任何独立来源佐证，故不采信；(3) 现任运营——骨架无key_people；据PEN America、RSF、IACHR、Rio Times等2025-2026年独立来源，现任编辑为Rory Branker（英语维基百科旧信息栏所列编辑David Moran系过时信息，未保留）；(4) 审查史——2012年、2018年6月起遭CANTV/Conatel指令封锁（据实中性记录），2026-09-17/25选择性解封不含La Patilla；(5) apec_stance按约束写明委内瑞拉非APEC成员；(6) recent_events聚焦2025-2026年该媒体自身事件（编辑被捕/获释/无罪、封锁与选择性解封）。"
+  }
+}

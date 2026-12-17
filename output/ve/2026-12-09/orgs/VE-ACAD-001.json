@@ -1,0 +1,359 @@
+{
+  "org_id": "VE-ACAD-001",
+  "basic_info": {
+    "name_original": "Universidad Central de Venezuela",
+    "name_zh": "委内瑞拉中央大学",
+    "name_en": "Central University of Venezuela",
+    "aliases": [
+      "Universidad Central de Venezuela",
+      "UCV",
+      "Universidad Central de Caracas"
+    ],
+    "org_type": "ACAD",
+    "org_subtype": "university",
+    "country_iso3": "VEN",
+    "hq_country_iso3": "VEN",
+    "founded_date": "1721-12-22",
+    "website": "https://www.ucv.ve/",
+    "wikidata_qid": "Q936476"
+  },
+  "social_accounts": [
+    {
+      "platform": "twitter",
+      "account_name": "UCV_Noticias",
+      "url": "https://twitter.com/UCV_Noticias",
+      "source": 3,
+      "source_note": "ucv.ve官网页脚链接（亦见于Wikidata）"
+    },
+    {
+      "platform": "instagram",
+      "account_name": "ucvnoticias",
+      "url": "https://www.instagram.com/ucvnoticias/",
+      "source": 8,
+      "source_note": "ucv.ve官网页脚链接"
+    },
+    {
+      "platform": "facebook",
+      "account_name": "DIC.UCV",
+      "url": "https://www.facebook.com/DIC.UCV/",
+      "source": 6,
+      "source_note": "ucv.ve官网页脚链接；DIC为校内「信息与传播司」(Dirección de Información y comunicaciones)"
+    },
+    {
+      "platform": "youtube",
+      "account_name": "DICUCV",
+      "url": "https://www.youtube.com/user/DICUCV/",
+      "source": 9,
+      "source_note": "ucv.ve官网页脚链接；UCV信息与传播司(DIC)频道"
+    },
+    {
+      "platform": "twitter",
+      "account_name": "ComisionElecUcv",
+      "url": "https://twitter.com/ComisionElecUcv",
+      "source": 3,
+      "source_note": "ucv.ve官网链接；UCV大学选举委员会官方账号"
+    }
+  ],
+  "digital_assets": [
+    {
+      "name": "UCV官方网站",
+      "url": "http://www.ucv.ve/index.php",
+      "description": "委内瑞拉中央大学官方网站（Typo3建站，Apache服务器）；https端口自境外经常不可达，http端口可达。",
+      "source": "curl实测(2026-12-09) http 200"
+    },
+    {
+      "name": "Saber UCV机构知识库",
+      "url": "http://saber.ucv.ve/",
+      "description": "UCV机构开放获取知识库（Saber UCV），收录本校学术成果与期刊，多采用CC-BY-NC-ND许可，使用Open Journal Systems平台。",
+      "source": "en.wikipedia (Saber UCV条目) + curl实测可达"
+    },
+    {
+      "name": "UCV中央图书馆门户",
+      "url": "http://www.ucv.ve/bibliotecacentral",
+      "description": "委内瑞拉第二大图书馆——UCV中央图书馆（Biblioteca Central）的门户页面。",
+      "source": "ucv.ve官网导航 + curl实测(302重定向)"
+    },
+    {
+      "name": "研究生学习门户",
+      "url": "http://www.ucv.ve/organizacion/vrac/direccion-central-de-estudios-de-postgrado.html",
+      "description": "研究生学习（Estudios de Postgrado）中央指导办公室门户：研究生招生流程、课程目录、规章下载。",
+      "source": "ucv.ve官网导航"
+    },
+    {
+      "name": "学术实习门户（appportal.rect.ucv.ve）",
+      "url": "http://appportal.rect.ucv.ve/vrac_pasantias/",
+      "description": "校长学术副校长区（VRAC）运营的学术实习（Pasantías Académicas）申请门户。",
+      "source": "ucv.ve官网导航"
+    },
+    {
+      "name": "跨学部合作计划门户（PCI）",
+      "url": "http://www.ucv.ve/docencia/pci-portal.html",
+      "description": "跨学部合作计划（Programa de Cooperación Interfacultades, PCI）门户，允许学生跨学部选课。",
+      "source": "ucv.ve官网导航"
+    }
+  ],
+  "key_people": [
+    {
+      "person_id": "VE-PERSON-000400",
+      "name": "维克托·拉戈·阿尔武哈斯（Víctor Rago Albujas）",
+      "title": "校长",
+      "title_description": "Rector",
+      "description": "人类学出身的教授。经2023年6月两轮投票当选校长（第二轮胜出），2023年7月初获胜、7月7日被正式确认为新任校长，接替2008-2023年在任的塞西莉亚·加西亚·阿罗查；官网校长名录页及2026年11月官方新闻均确认其在任。2025-2026年间未检索到独立的「连任争议」报道；围绕UCV的争议实为当局对大学自治与校领导选举进程的干预（2019-2020年最高法院曾要求并随后暂停校领导选举、2025年CNU招生权集中、2026年1月军警入校事件），各方口径已在 recent_events 如实记录。"
+    },
+    {
+      "person_id": "VE-PERSON-000401",
+      "name": "玛丽亚·法蒂玛·加尔塞斯（María Fátima Garcés）",
+      "title": "学术副校长",
+      "title_description": "Vicerrectora Académica",
+      "description": "UCV官网校长名录页与西语维基百科信息框均记载其为学术副校长（Vicerrectora Académica）。"
+    },
+    {
+      "person_id": "VE-PERSON-000419",
+      "name": "何塞·巴尔比诺·莱昂（José Balbino León）",
+      "title": "行政副校长",
+      "title_description": "Vicerrector Administrativo",
+      "description": "UCV官网校长名录页（ucv.ve/rectorado）记载其为行政副校长（Vicerrector Administrativo）。"
+    },
+    {
+      "person_id": "VE-PERSON-000402",
+      "name": "科里娜·阿里斯提穆尼奥（Corina Aristimuño）",
+      "title": "秘书长",
+      "title_description": "Secretaria General",
+      "description": "西语维基百科信息框记载其为秘书长；2025年7月Runrun.es报道中亦以「UCV秘书长」身份就招生自治争议与学生会会晤。"
+    }
+  ],
+  "departments": [
+    {
+      "name": "建筑与城市规划学部（Facultad de Arquitectura y Urbanismo）",
+      "dept_id": null,
+      "head": null,
+      "description": "位于加拉加斯大学城，含建筑、城市规划等专业。",
+      "parent_dept_id": null
+    },
+    {
+      "name": "农学学部（Facultad de Agronomía）",
+      "dept_id": null,
+      "head": null,
+      "description": "位于马拉凯（Maracay，阿拉瓜州埃尔利蒙校区），是11个学部中设于首都之外的两个学部之一。",
+      "parent_dept_id": null
+    },
+    {
+      "name": "牙科学学部（Facultad de Odontología）",
+      "dept_id": null,
+      "head": null,
+      "description": "位于加拉加斯大学城，培养牙科医生。",
+      "parent_dept_id": null
+    },
+    {
+      "name": "工程学部（Facultad de Ingeniería）",
+      "dept_id": null,
+      "head": null,
+      "description": "位于加拉加斯大学城，下设土木、电力、机械、石油、化学、矿业、冶金、测绘等专业；在卡瓜（Cagua）设有工程分校区。",
+      "parent_dept_id": null
+    },
+    {
+      "name": "人文与教育学学部（Facultad de Humanidades y Educación）",
+      "dept_id": null,
+      "head": null,
+      "description": "位于加拉加斯大学城，含艺术、教育、历史、图书馆学、文学、地理、哲学、心理学、新闻传播、现代语言等专业。",
+      "parent_dept_id": null
+    },
+    {
+      "name": "法律与政治学学部（Facultad de Ciencias Jurídicas y Políticas）",
+      "dept_id": null,
+      "head": null,
+      "description": "位于加拉加斯大学城，设法律与政治学两个专业。",
+      "parent_dept_id": null
+    },
+    {
+      "name": "医学学部（Facultad de Medicina）",
+      "dept_id": null,
+      "head": null,
+      "description": "位于加拉加斯大学城，设医学、生物分析、营养学、护理等专业，附属大学临床医院。",
+      "parent_dept_id": null
+    },
+    {
+      "name": "经济与社会学学部（Facultad de Ciencias Económicas y Sociales）",
+      "dept_id": null,
+      "head": null,
+      "description": "位于加拉加斯大学城，含人类学、工商管理、经济学、国际研究、统计学、社会学、社会工作等专业。",
+      "parent_dept_id": null
+    },
+    {
+      "name": "药学学部（Facultad de Farmacia）",
+      "dept_id": null,
+      "head": null,
+      "description": "位于加拉加斯大学城，培养药剂师。",
+      "parent_dept_id": null
+    },
+    {
+      "name": "理学学部（Facultad de Ciencias）",
+      "dept_id": null,
+      "head": null,
+      "description": "位于加拉加斯大学城，设生物、化学、计算机科学、地球化学、物理、数学等专业。",
+      "parent_dept_id": null
+    },
+    {
+      "name": "兽医学学部（Facultad de Ciencias Veterinarias）",
+      "dept_id": null,
+      "head": null,
+      "description": "位于马拉凯埃尔利蒙校区，是设于首都之外的两个学部之一。",
+      "parent_dept_id": null
+    }
+  ],
+  "recent_events": [
+    {
+      "date": "2023-07-01",
+      "title": "维克托·拉戈当选UCV校长，结束多年校领导选举僵局",
+      "description": "在拖延多年的校领导选举（2019年8月最高法院曾下令举行、2020年2月又暂停）之后，UCV于2023年6月9日举行首轮投票，维克托·拉戈以22.78%进入第二轮并最终胜出，接替塞西莉亚·加西亚·阿罗查出任校长；2023年7月7日其新任校长身份获正式确认，PROVEA同日发表《致UCV当选校长维克托·拉戈的公开信》。",
+      "impact": "完成自加西亚·阿罗查（2008-2023在任）以来的校长交接；拉戈任内持续面对政府预算与自治压力。",
+      "source": "https://efectococuyo.com/la-humanidad/victor-rago-rector-universidad-central-venezuela/"
+    },
+    {
+      "date": "2025-07-02",
+      "title": "全国大学理事会(CNU)集中招生权，UCV大学理事会决议继续自主招生(SIMADI)对抗",
+      "description": "CNU决定取消公立大学内部入学考试，将公立高校全部名额划归大学规划办公室(OPSU)的全国招生系统(SNI)，被UCV师生代表称为对宪法第109条大学自治的「攻击」；UCV大学理事会2025年7月2日常务会议以多数票决议继续举办SIMADI 2025第二阶段诊断测试。教师协会(APUCV)与大学联合会(FCU)分别发表声明谴责。",
+      "impact": "UCV与高等教育主管当局在入学自主权上的公开对抗；成为2025年委内瑞拉大学自治危机的标志性事件。",
+      "source": "https://runrunes.org/inicio/585020/autonomia-de-universidades-esta-bajo-amenaza/"
+    },
+    {
+      "date": "2026-01-31",
+      "title": "UCV大学理事会抗议德尔西·罗德里格斯到访期间军警大规模部署，称其侵犯大学自治",
+      "description": "2026年1月31日，UCV大学理事会发表声明，抗议政府高级官员德尔西·罗德里格斯到访校园期间的军事与警察部署，称该部署「不成比例」，构成对大学自治的侵犯，并要求停止侵害校园社区人身与心理完整的介入行为。",
+      "impact": "当局高官造访引发自治危机新焦点；UCV再次成为政府与大学自治权冲突的中心。",
+      "source": "https://elpitazo.net/regiones/gran-caracas/autoridades-de-la-ucv-rechazan-despliegue-militar-y-policial-durante-visita-de-delcy-rodriguez-es-una-violacion-a-la-autonomia/"
+    },
+    {
+      "date": "2026-02-02",
+      "title": "全国高校院长要求改善薪资；UCV校长拉戈披露教授月薪仅25-30美元",
+      "description": "委内瑞拉各大学院长集体要求改善教师待遇；UCV校长维克托·拉戈表示UCV专职教授月收入仅约25-30美元。此前监测机构Aula Abierta（2026年1月15日）指出委内瑞拉大学专职教授基本工资折算不足每月2美元（约1.58美元），高校薪资危机全面公开化。",
+      "impact": "教师大规模流失与教学质量风险加剧；大学多次以司法途径向政府追讨欠薪。",
+      "source": "https://eldiario.com/2026/02/02/decanos-universidades-venezolanas-exigieron-mejoras-salariales/"
+    },
+    {
+      "date": "2026-11-11",
+      "title": "校长拉戈就《大学法》更新表态",
+      "description": "UCV官方新闻门户（UCV Noticias）报道，校长维克托·拉戈表示《大学法》的更新应回应国家的各项要求；《大学法》修订是2025-2026年委内瑞拉高教界与当局博弈的核心议题之一。",
+      "impact": "UCV以官方口径参与《大学法》修订讨论，涉及自治权、招生与预算等条款走向。",
+      "source": "https://ucvnoticias.ucv.ve/ucv/rector-victor-rago-universidades/"
+    },
+    {
+      "date": "2026-11-25",
+      "title": "诺贝尔和平奖得主玛丽亚·科里娜·马查多到访UCV大礼堂，承诺「大学自治将是完全的」",
+      "description": "反对派领袖、诺贝尔和平奖得主玛丽亚·科里娜·马查多于2026年11月25日出席在UCV大礼堂(Aula Magna)举行的「云下的和平之声」(Voces de paz bajo las nubes)活动，与UCV当局及学生会面，表示「诞生的共和国不会把大学视为威胁」「大学自治将是完全的」，并谈及教授体面工资等问题。",
+      "impact": "UCV大礼堂再度成为全国政治议程的舞台；大学自治被纳入政治过渡讨论的公开承诺。",
+      "source": "https://monitoreamos.com/venezuela/maria-corina-machado-ucv-autonomia-universitaria-sera-plena"
+    }
+  ],
+  "related_entities": [
+    {
+      "org_id": "VE-GOV-009",
+      "org_name": "委内瑞拉大学教育部（Ministerio del Poder Popular para la Educación Universitaria）",
+      "org_type": "GOV",
+      "org_description": "委内瑞拉主管高等教育的政府部门；UCV大学理事会章程设高等教育部长代表一席。2025年7月CNU集中招生权、2026年11月9日CNU特别会议（由大学教育部长安娜·玛丽亚·桑胡安主持、UCV校长拉戈出席）均在该部门主导下进行，UCV与之存在持续的自治权博弈。",
+      "relationship_type": "regulator"
+    },
+    {
+      "org_id": "VE-GOV-008",
+      "org_name": "委内瑞拉教育部（Ministerio del Poder Popular para la Educación）",
+      "org_type": "GOV",
+      "org_description": "委内瑞拉基础教育部；2025年7月取消公立大学内部入学考试、将名额划归OPSU全国招生系统的CNU决定即由该部门系统发出（时任部长里卡多·桑切斯拒绝会见UCV秘书长），是2025年UCV自治冲突的行政相对方之一。",
+      "relationship_type": "affiliated"
+    },
+    {
+      "org_id": "VE-GOV-015",
+      "org_name": "委内瑞拉最高法院（Tribunal Supremo de Justicia de Venezuela）",
+      "org_type": "GOV",
+      "org_description": "委内瑞拉终审司法机关。2019年8月裁定要求UCV举行校领导选举、2020年2月又暂停该决定；2026年UCV教师亦曾就欠薪向其起诉政府。最高法院与UCV在大学自治、选举与预算争议中多次交手，是UCV自治争议的主要司法场域。",
+      "relationship_type": "affiliated"
+    },
+    {
+      "org_id": "VE-ACAD-002",
+      "org_name": "西蒙·玻利瓦尔大学（Universidad Simón Bolívar）",
+      "org_type": "ACAD",
+      "org_description": "委内瑞拉著名公立理工大学（加拉加斯萨尔蒂涅哈斯），与UCV同为委内瑞拉顶尖公立大学，共同面对预算与自治危机。",
+      "relationship_type": "sibling"
+    },
+    {
+      "org_id": "VE-ACAD-003",
+      "org_name": "安第斯大学（Universidad de Los Andes）",
+      "org_type": "ACAD",
+      "org_description": "位于梅里达的公立大学，1810年由UCV前身皇家与教皇大学的梅里达神学院分院独立而成，与UCV有直接历史渊源；其校领导选举亦遭最高法院暂停，与UCV同处自治危机。",
+      "relationship_type": "sibling"
+    },
+    {
+      "org_id": "VE-ACAD-004",
+      "org_name": "苏利亚大学（Universidad del Zulia）",
+      "org_type": "ACAD",
+      "org_description": "位于马拉开波的公立大学，与UCV同为委内瑞拉主要公立自治大学。",
+      "relationship_type": "sibling"
+    },
+    {
+      "org_id": "VE-ACAD-005",
+      "org_name": "安德烈斯·贝约天主教大学（Universidad Católica Andrés Bello）",
+      "org_type": "ACAD",
+      "org_description": "委内瑞拉主要私立大学（加拉加斯），与UCV同为加拉加斯主要高等学府。",
+      "relationship_type": "sibling"
+    }
+  ],
+  "core_business": "委内瑞拉中央大学（UCV）是委内瑞拉历史最悠久的公立大学，1721年12月22日由西班牙国王费利佩五世颁布皇家敕令设立（1722年获教皇英诺森十三世敕谕确认为皇家与教皇大学），总部设在加拉加斯大学城（Ciudad Universitaria de Caracas）。该校是一所自治公立大学，设有11个学部：9个位于加拉加斯大学城，农学学部与兽医学学部位于马拉凯，另在卡瓜设工程分校区、在巴基西梅托设建筑分校区，并监管5个大学学习中心与12个实验站。据西班牙语维基百科，全校学生约6.25万人（本科5.42万、研究生0.83万）、教师约8600人；英语维基百科则记载学生41059人、教师5176人、行政人员9778人（两处口径不一，均为维基社区数据，如实并存）。研究生院创立于1941年，提供222个专门化课程、109个硕士与40个博士项目。主校区由建筑师卡洛斯·劳尔·维利亚努埃瓦设计，占地约202公顷、含70余栋建筑，汇集亚历山大·考尔德《浮动云朵》、维多·瓦沙雷利壁画等现代主义艺术品，2000年被联合国教科文组织列入世界遗产名录。据QS 2025年排名，UCV位居委内瑞拉全国第一、拉丁美洲第30位。校友中产生了二十余位委内瑞拉总统及多位国家级奖项得主。依据1958年《大学法》享有学术自治，为委内瑞拉高等教育与科研体系的核心机构。",
+  "industries": [
+    "higher_education"
+  ],
+  "apec_stance": "委内瑞拉不是APEC成员（APEC现有21个成员经济体，委内瑞拉未加入），委内瑞拉中央大学与APEC机制无任何组织关联，不存在涉APEC立场或活动。UCV的国际合作属学术范畴：据西语维基百科信息框，其为拉美与加勒比大学联盟（UDUAL）成员；作为委内瑞拉旗舰公立大学，其国际交往据实记录于学术合作领域，不涉及APEC内容。",
+  "profile": {
+    "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Logo_Universidad_Central_de_Venezuela.svg/330px-Logo_Universidad_Central_de_Venezuela.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "local_path": null
+  },
+  "collection_meta": {
+    "collection_date": "2026-12-10",
+    "phase": "phase3_enriched",
+    "data_sources": [
+      "wikipedia_es",
+      "wikipedia_en",
+      "official_website",
+      "news_search",
+      "ngo_press_release"
+    ],
+    "completeness_score": 96,
+    "notes": "VE-ACAD-001 委内瑞拉中央大学(UCV)画像完成（phase3_enriched）。核实依据：es/en Wikipedia双版本（1721-12-22费利佩五世敕令设立、2000年大学城世界遗产、Carlos Raúl Villanueva设计、11学部）、官网ucv.ve（curl http实测；页脚社媒、校长名录页ucv.ve/rectorado）、Runrun.es/El Pitazo/eldiario.com/Efecto Cocuyo/PROVEA/monitoreamos/Guacamaya等新闻源。校长任职双源核实：拉戈2023年7月当选（Efecto Cocuyo、PROVEA），2026年11月在任（官网名录+官方新闻）；未检索到独立的2025-2026「连任争议」，相关争议实为当局干预大学自治与选举（TSJ 2019-2020、CNU 2025招生权集中、2026-01-31军警入校），各方口径已如实记录。name_zh 依据中文通行译法重写为简体规范译名「委内瑞拉中央大学」。委内瑞拉不是APEC成员，apec_stance据实说明。学生/教师数两语维基口径不一（62539 vs 41059），均如实记录；学部部长（decano）姓名未逐一核实，head留空。缺失项：departments[].head（各学部院长未逐一核实）、key_people的person_id（索引中无UCV人物映射）。",
+    "quotes": [
+      {
+        "title": "Una amenaza encara autonomía de las universidades (Runrun.es, 2025-07-04)",
+        "url": "https://runrunes.org/inicio/585020/autonomia-de-universidades-esta-bajo-amenaza/"
+      },
+      {
+        "title": "Autoridades de la UCV rechazan despliegue militar y policial durante visita de Delcy Rodríguez (El Pitazo, 2026-01-31)",
+        "url": "https://elpitazo.net/regiones/gran-caracas/autoridades-de-la-ucv-rechazan-despliegue-militar-y-policial-durante-visita-de-delcy-rodriguez-es-una-violacion-a-la-autonomia/"
+      },
+      {
+        "title": "Víctor Rago gana el rectorado de la Universidad Central de Venezuela (Efecto Cocuyo, 2023-07-01)",
+        "url": "https://efectococuyo.com/la-humanidad/victor-rago-rector-universidad-central-venezuela/"
+      },
+      {
+        "title": "Carta abierta al profesor Víctor Rago, rector electo de la UCV (PROVEA, 2023-07-07)",
+        "url": "https://provea.org/comunicados/carta-abierta-al-profesor-victor-rago-rector-electo-de-la-ucv-n/"
+      },
+      {
+        "title": "Decanos venezolanos exigieron mejoras salariales (eldiario.com, 2026-02-02)",
+        "url": "https://eldiario.com/2026/02/02/decanos-universidades-venezolanas-exigieron-mejoras-salariales/"
+      },
+      {
+        "title": "María Corina Machado desde la UCV: La autonomía universitaria será plena (Monitoreamos, 2026-11-25)",
+        "url": "https://monitoreamos.com/venezuela/maria-corina-machado-ucv-autonomia-universitaria-sera-plena"
+      },
+      {
+        "title": "Universidad Central de Venezuela - Wikipedia (español)",
+        "url": "https://es.wikipedia.org/wiki/Universidad_Central_de_Venezuela"
+      },
+      {
+        "title": "Central University of Venezuela - Wikipedia (English)",
+        "url": "https://en.wikipedia.org/wiki/Central_University_of_Venezuela"
+      },
+      {
+        "title": "Rectorado - Universidad Central de Venezuela (官网校长名录)",
+        "url": "http://www.ucv.ve/rectorado"
+      }
+    ]
+  }
+}

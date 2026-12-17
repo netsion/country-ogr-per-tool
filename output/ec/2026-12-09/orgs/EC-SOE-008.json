@@ -1,0 +1,206 @@
+{
+  "org_id": "EC-SOE-008",
+  "wikidata_qid": "Q5172896",
+  "basic_info": {
+    "name_original": "Correos del Ecuador EP (Empresa Pública Correos del Ecuador, CDE E.P., En Liquidación)",
+    "name_zh": "厄瓜多尔邮政",
+    "name_en": "Correos del Ecuador EP",
+    "aliases": [
+      "CDE EP",
+      "Empresa Pública Correos del Ecuador（清算中官方法人全称）",
+      "Unidad Postal del Ecuador EP（2003-2007年承继机构用名）",
+      "Empresa Nacional de Correos del Ecuador（1972-1994年前身名称）",
+      "Dirección General de Correos（1884-1972年前身机构）",
+      "Administración General de Correos del Ecuador（1834-1884年前身机构）"
+    ],
+    "org_type": "SOE",
+    "org_subtype": "state_owned_enterprise",
+    "country_iso3": "ECU",
+    "hq_country_iso3": "ECU",
+    "founded_date": "1831-05-02",
+    "website": "https://www.gob.ec/cde"
+  },
+  "social_accounts": [],
+  "digital_assets": [
+    {
+      "name": "原官方网站域名 correosdelecuador.gob.ec（已失效）",
+      "url": "https://www.correosdelecuador.gob.ec",
+      "description": "公司清算前的官方网站域名。2026-12-10 核查时该域名 DNS 已无法解析、页面下线，反映公司停业清算后的数字资产处置状态；其政府统一门户机构页仍保留登记信息。",
+      "source": "direct_dns_http_check_2026-12-10"
+    },
+    {
+      "name": "厄瓜多尔政府统一门户机构页（CDE）",
+      "url": "https://www.gob.ec/cde",
+      "description": "英语维基百科当前标注的公司官方站点入口，属厄瓜多尔政府 gob.ec 统一门户下的机构页面；本采集环境直连该站受网络限制未能打开全文，予以标注。",
+      "source": "english_wikipedia"
+    }
+  ],
+  "key_people": [
+    {
+      "person_id": null,
+      "name": "阿莱杭德拉·埃斯特法尼亚·穆尼奥斯·阿曼 (Alexandra Estefanía Muñoz Amán)",
+      "title": "清算人 (Liquidadora)",
+      "title_description": "2025-12-08 经董事会第 DIR-CDE.EP.L-06-2025 号决议任命，现任",
+      "description": "公司清算期间的法定代表人。官方公报 Registro Oficial 第418号副刊（2026-11-27 刊载）所载董事会决议记录其于2025年12月8日接替德尔·波索出任清算人；vLex 刊载的公司2026年11月第 CDE-EP-LQ-2026-020-R 号决议与官方公报第419号副刊（2026-11-30）均以其清算人身份签署，构成三源交叉确认。依《公共企业组织法》第59条，其职权包括对内对外代表公司、变卖资产、清偿债权人并负责注销公共登记等。"
+    },
+    {
+      "person_id": null,
+      "name": "伊万·奥雷利奥·德尔·波索·阿尔萨莫拉 (Iván Aurelio Del Pozo Alzamora)",
+      "title": "前清算人 (Liquidador anterior)",
+      "title_description": "2025-12-08 被董事会决议撤免",
+      "description": "官方公报 Registro Oficial 第418号副刊所载董事会第 DIR-CDE.EP.L-06-2025 号决议记录其被免去清算人职务并由穆尼奥斯·阿曼接任，为清算程序中期的主要负责人之一。"
+    },
+    {
+      "person_id": null,
+      "name": "拜伦·马德罗·巴伦西亚 (Byron Madera Valencia)",
+      "title": "末任总经理 (Gerente General, 2020-2021)",
+      "title_description": "西语维基百科厄瓜多尔邮政主管名录所载清算启动期最后一任总经理",
+      "description": "西语维基百科「El Servicio Postal en el Ecuador」主管沿革表显示其于2020-2021年出任总经理，为清算程序启动后该职务的最后一任；此后公司治理转入清算人主导模式，不再设总经理。单一名录来源，职务沿革供参考。"
+    }
+  ],
+  "departments": [
+    {
+      "name": "清算人办公室 (Liquidación)",
+      "dept_id": "EC-SOE-008-DEPT-001",
+      "head": "阿莱杭德拉·埃斯特法尼亚·穆尼奥斯·阿曼 (Alexandra Estefanía Muñoz Amán)",
+      "description": "清算期公司治理核心，依《公共企业组织法》第59-60条行使清算人职权：法律与司法内外代表公司、组织资产负债移交、向债权人付款，并须在完成清算后向董事会报送管理账目。清算人对公司资产处置负个人责任。",
+      "parent_dept_id": null
+    },
+    {
+      "name": "行政财务负责人办公室 (Responsable Administrativo Financiero)",
+      "dept_id": "EC-SOE-008-DEPT-002",
+      "head": null,
+      "description": "2026年4月22日第 CDE-EP-LQ-2026-012-R 号决议（刊载于官方公报第418号副刊）将原财务处（Dirección Financiera）、行政处（Dirección Administrativa）及司库（Tesorero）职能合并改组而成，负责清算期财务与行政事务；该决议于2026年11月27日经官方公报正式刊布。",
+      "parent_dept_id": null
+    },
+    {
+      "name": "法律负责人办公室 (Responsable Jurídico)",
+      "dept_id": "EC-SOE-008-DEPT-003",
+      "head": null,
+      "description": "由原法律咨询、代理与强制执行处（Dirección de Asesoría, Patrocinio y Coactiva）经2026年4月22日第 CDE-EP-LQ-2026-012-R 号决议改组而来，负责清算期法律事务及公司债权强制执行（coactiva）程序。",
+      "parent_dept_id": null
+    }
+  ],
+  "recent_events": [
+    {
+      "date": "2020-05-19",
+      "title": "第1056号行政令决定终止公司存续并启动清算",
+      "description": "莫雷诺总统签署第1056号行政令（刊于6月16日官方公报第225号副刊），责令厄瓜多尔邮政公共企业（CDE EP）终止（extinción），初始清算期限60天、其后修订为290天；电信部同步公告称决定源于公司深陷流动性危机与低效管理模式，并将同时撤销国家邮政管理机构 Arcopostal、分立设立新邮政公司。2020年6月曾发生员工抗议。",
+      "impact": "公司自2020年起退出正常经营，国家邮政服务进入重组过渡期；清算期限此后多次延长，成为延续至2026年的长期程序。",
+      "source": "https://www.telecomunicaciones.gob.ec/comunicado-oficial-correos-del-ecuador/"
+    },
+    {
+      "date": "2021-02-23",
+      "title": "第1244号行政令从清算中分立设立SPE EP承接邮政服务",
+      "description": "拉索总统签署第1244号行政令，决定在公司清算过程中实施分立（escisión），设立厄瓜多尔邮政服务公司（Empresa Pública Servicios Postales del Ecuador, SPE EP），初始资本50万美元，作为法定邮政指定运营商；El Comercio 当日报道、El Universo 次日跟进。2022年1月前后完成邮政过渡交接（新运营商公告称已接收逾24万封普遍服务信函）。",
+      "impact": "CDE EP 彻底退出邮政运营，国家邮政职能由新设公司承担；公司自此转为专职清算实体，仅处理资产移交与债务了结。",
+      "source": "https://www.elcomercio.com/actualidad/negocios/gobierno-creacion-empresa-servicios-postales/"
+    },
+    {
+      "date": "2025-12-08",
+      "title": "董事会撤换清算人：穆尼奥斯·阿曼接任",
+      "description": "公司董事会经第 DIR-CDE.EP.L-06-2025 号决议免去伊万·奥雷利奥·德尔·波索·阿尔萨莫拉的清算人职务，任命阿莱杭德拉·埃斯特法尼亚·穆尼奥斯·阿曼为清算人；该决议全文经2026年11月27日官方公报第418号副刊刊布，vLex 刊载的2026年11月第 CDE-EP-LQ-2026-020-R 号决议由其以清算人身份签署，构成三源交叉确认。",
+      "impact": "清算程序由新清算人主导推进，与行政令层面的清算延期安排相衔接；清算人更替亦反映主管部门对清算进度的问责。",
+      "source": "https://strapi.lexis.com.ec/uploads/Registro_Oficial_Ano_ll_Primer_Suplemento_No_418_del_27_de_noviembre_de_2026_LEXIS_ECUADOR_e7e4ae2144.pdf"
+    },
+    {
+      "date": "2025-12-26",
+      "title": "第267号行政令将清算期限延长至2026年6月30日",
+      "description": "诺博亚总统签署第267号行政令，将公司清算期限在2025年6月第29号行政令所定2025年12月31日到期基础上，再延长至2026年6月30日；Primicias、Expreso、El Diario 等多家媒体当日报道，官方公报与 Lexis 法律新闻数据库收录。",
+      "impact": "清算程序再度延期，反映资产负债移交与债务处置进度未达预期；清算时限已较2020年原计划大幅超出。",
+      "source": "https://www.primicias.ec/economia/correos-ecuador-ampliacion-plazo-liquidacion-junio2026-112614/"
+    },
+    {
+      "date": "2026-06-29",
+      "title": "第434号行政令再度延长清算45天并部署资产移交与登记注销",
+      "description": "诺博亚总统签署第434号行政令，依据公司董事会2026年6月26日第 DIR CDE-EP-01-2026 号决议及电信部6月28日呈文，将清算期限自2026年7月1日起再延长45天；行政令要求电信部配合将全部资产、负债及涉诉权利依第778号行政令框架经公证书完成移交，清算人须代表公司办妥纳税人统一登记（RUC）、供应商登记、雇主号及央行账户等公共登记的最终注销。",
+      "impact": "清算收尾仍在进行，公司法人地位至少延续至2026年8月中；移交完成后公司公共登记将被最终注销，实体正式消亡。此前历次延长依据包括第491、492号（2022-07-12）、第778号（2023-06-13）、第29号（2025-06-13）行政令。",
+      "source": "https://www.lexis.com.ec/noticias/decreto-ejecutivo-434-amplia-el-plazo-de-liquidacion-de-correos-del-ecuador"
+    }
+  ],
+  "related_entities": [
+    {
+      "org_id": null,
+      "org_name": "厄瓜多尔邮政服务公司 (Servicios Postales del Ecuador SPE EP)",
+      "org_type": "SOE",
+      "org_description": "2021年2月23日经第1244号行政令自本公司清算过程中分立设立的承继公共企业，2022年初起承接全国邮政普遍服务，并经电信部2021年第 MINTEL-MINTEL-2021-0009 号部令确认为法定邮政指定运营商（UPU 框架下），现用品牌 Ecuador Post，官网 serviciopostal.gob.ec；其总经理沿革（Alcívar、Lúa、Patiño、Cabrera Andrade、Burgos Pazmiño）见西语维基邮政主管名录。本实体接替本公司成为厄瓜多尔在 UPU 体系内的运营主体。",
+      "relationship_type": "successor"
+    },
+    {
+      "org_id": null,
+      "org_name": "厄瓜多尔电信与信息社会部 (Ministerio de Telecomunicaciones y de la Sociedad de la Información)",
+      "org_type": "government_ministry",
+      "org_description": "公司的行业主管部门与清算资产接收方。2020年清算启动后依第1056、491、434号行政令，公司全部资产、负债及涉诉权利须以公证书形式移交该部；第434号行政令并责成其为移交与登记注销提供便利。",
+      "relationship_type": "regulated_by"
+    },
+    {
+      "org_id": null,
+      "org_name": "万国邮政联盟 (Universal Postal Union, UPU)",
+      "org_type": "international_organization",
+      "org_description": "厄瓜多尔于1880年7月1日加入 UPU。本公司清算期间及此前长期作为厄瓜多尔在 UPU 框架下的指定邮政运营商承担国际邮件交换职能；2021年起该地位由承继方 SPE EP 履行。需说明 UPU 成员为主权国家，公司与联盟的关系为指定运营商层面的参与。",
+      "relationship_type": "partner"
+    }
+  ],
+  "core_business": "厄瓜多尔邮政（Correos del Ecuador EP）是厄瓜多尔的国家邮政运营机构，也是该国存续历史最悠久的公共机构之一：1831年5月2日由总统胡安·何塞·弗洛雷斯创设全国邮政管理体系，此后历经总邮政管理局（Administración General de Correos，1834-1884）、邮政总局（Dirección General de Correos，1884-1972）、国家邮政公司（Empresa Nacional de Correos del Ecuador，1972-1994）、厄瓜多尔邮政单位（Unidad Postal del Ecuador，2003-2007）等形态演变，2007年起以公共企业法人「厄瓜多尔邮政EP」（Empresa Pública Correos del Ecuador, CDE EP）运作。其核心业务为提供邮政普遍服务（Servicio Postal Universal），包括国内与国际信函、印刷品及包裹的收寄、分拣、运输与投递，并作为万国邮政联盟框架下厄瓜多尔的指定邮政运营商承担国际邮件互换职能。2020年5月，因长期亏损与流动性危机，莫雷诺政府以第1056号行政令决定终止公司存续并启动清算；2021年2月拉索政府以第1244号行政令从清算中分立设立厄瓜多尔邮政服务公司（SPE EP）承接全国邮政普遍服务。目前该公司不再提供任何邮政业务，仅以「清算中」法人形态存在，依行政令办理资产、负债及涉诉权利向电信与信息社会部的移交，并推进税务、供应商、雇主号及央行账户等公共登记的注销，清算期限经2022-2026年间多次行政令延长，截至2026年7月仍在收尾。",
+  "industries": [
+    "logistics_warehousing",
+    "transportation",
+    "ecommerce"
+  ],
+  "apec_stance": "厄瓜多尔不是APEC成员（截至2026年12月，APEC 21个成员经济体不含厄瓜多尔），公司层面亦无任何APEC相关活动记录。其实际国际合作框架为邮政领域多边体系：厄瓜多尔系万国邮政联盟（UPU）成员国（1880-07-01加入），公司长期作为UPU框架下厄瓜多尔的指定邮政运营商承担国际邮件互换职能，清算期间该地位由2021年设立的承继企业SPE EP履行；厄瓜多尔自1911年起亦为美洲、西班牙和葡萄牙邮政联盟（UPAEP）成员。",
+  "profile": null,
+  "collection_meta": {
+    "collection_date": "2026-12-09",
+    "phase": "phase3_enriched",
+    "data_sources": [
+      "wikidata",
+      "wikipedia_en",
+      "wikipedia_es",
+      "official_gazette_registro_oficial",
+      "ministry_website_telecomunicaciones_gob_ec",
+      "lexis_ecuador_legal_news",
+      "primicias",
+      "el_comercio",
+      "el_universo",
+      "serviciopostal_gob_ec",
+      "vlex",
+      "news_search"
+    ],
+    "quotes": [
+      {
+        "title": "英语维基百科：Correos del Ecuador（1831年创立、2020年清算、标注Defunct）",
+        "url": "https://en.wikipedia.org/wiki/Correos_del_Ecuador"
+      },
+      {
+        "title": "西语维基百科：Historia postal de Ecuador（机构沿革、历任主管名录、1880年加入UPU）",
+        "url": "https://es.wikipedia.org/wiki/Historia_postal_de_Ecuador"
+      },
+      {
+        "title": "厄瓜多尔电信与信息社会部：COMUNICADO OFICIAL CORREOS DEL ECUADOR（流动性危机、清算与SPE分立公告）",
+        "url": "https://www.telecomunicaciones.gob.ec/comunicado-oficial-correos-del-ecuador/"
+      },
+      {
+        "title": "LEXIS法律新闻：Decreto Ejecutivo 434 amplía el plazo de liquidación de Correos del Ecuador（2026-06-30）",
+        "url": "https://www.lexis.com.ec/noticias/decreto-ejecutivo-434-amplia-el-plazo-de-liquidacion-de-correos-del-ecuador"
+      },
+      {
+        "title": "Primicias：Noboa amplía el plazo de liquidación de Correos del Ecuador hasta junio de 2026（2025-12-26）",
+        "url": "https://www.primicias.ec/economia/correos-ecuador-ampliacion-plazo-liquidacion-junio2026-112614/"
+      },
+      {
+        "title": "官方公报Registro Oficial第418号副刊（2026-11-27）：Resolución CDE-EP-LQ-2026-012-R（含清算人任命沿革与法令历史）",
+        "url": "https://strapi.lexis.com.ec/uploads/Registro_Oficial_Ano_ll_Primer_Suplemento_No_418_del_27_de_noviembre_de_2026_LEXIS_ECUADOR_e7e4ae2144.pdf"
+      },
+      {
+        "title": "vLex：Resoluciones CDE-EP-LQ-2026-020-R（清算人Muñoz Amán签署的公司决议）",
+        "url": "https://vlex.ec/vid/resoluciones-cde-ep-lq-1139964786"
+      },
+      {
+        "title": "El Comercio：Gobierno dispuso la creación de la empresa de Servicios Postales del Ecuador（2021-02-23）",
+        "url": "https://www.elcomercio.com/actualidad/negocios/gobierno-creacion-empresa-servicios-postales/"
+      }
+    ],
+    "completeness_score": 75,
+    "notes": "Phase3 enrichment 2026-12-10. 存续核实结论：CDE EP 自2020-05-19（Decreto Ejecutivo 1056）起处于清算状态（En Liquidación），不再提供邮政服务；2021-02-23设立SPE EP承接邮政业务并于2022年初完成交接；清算期限经Decreto 491/492(2022)、778(2023)、29(2025)、267(2025-12-26)、434(2026-06-29, +45天自2026-07-01)多次延长，截至采集日法人仍存续待注销。现任清算人 Alexandra Estefanía Muñoz Amán 经 Registro Oficial 418/419 与 vLex 三源确认（双源达标）。官网域名 correosdelecuador.gob.ec 经DNS与HTTP核查已失效，website 字段采用英语维基标注的 gob.ec/cde 政府门户机构页，本环境直连失败已标注。La Hora 2026-06-30 报道全文受 CloudFront 地区封锁（source_blocked_cloudflare），改以 Lexis+Primicias+官方公报替代并交叉验证；Wikipedia 直连受DNS污染限制，经 search-read 代理获取。key_people 三人及 SPE EP/MINTEL/UPU 未在 id 索引中注册，org_id/person_id 均写 null，待主会话统一批量注册。departments 为清算期改组后架构（2026-04-22决议），非正常经营期部门。"
+  }
+}
