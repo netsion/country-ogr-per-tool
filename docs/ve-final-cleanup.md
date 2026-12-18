@@ -28,7 +28,7 @@
 ### 4. 头像
 - 176 张采集期已在盘；两轮慢速补下共 **133 张**（一轮 124 + 二轮 60 分钟冷却后 12）
 - **最终 309/325（95%）**、死路径 0
-- 剩余 10 张（Wikimedia 二轮 429 遗留 + 委国站点死链），重跑 `scripts_tmp/ve_avatar_retry.py` 自动续传
+- 新代理后补扫，**最终 314/325（97%）**；剩余 5 张委国死站（inti.gob.ve SSL、tsjlegitimo 403、chevron 等）
 - 清单：`output/_id_audit/ve_avatar_final_missing.json`
 
 ### 5. 收尾验证

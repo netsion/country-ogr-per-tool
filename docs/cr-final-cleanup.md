@@ -30,7 +30,7 @@
 - 首轮快速扫触发 Wikimedia 429（浏览器 UA 无节奏），全挂
 - 冷却 10 分钟后慢速配方（dataset UA + 7s 间隔）救回 180 张
 - 二轮（40 分钟冷却 + 16 秒慢速）再救 11 张，**最终 191/226（85%）**
-- 剩余 35 张：Wikimedia 27（当日累计下载量触发深度 429，冷却后重跑 `scripts_tmp/cr_avatar_retry.py` 即可自动续传）+ 哥国机构站死链 8
+- 新代理补扫后 **最终 197/226（87%）**；剩余 29 张（Wikimedia 24——多国累计下载致新 IP 也进入深度 429，隔夜冷却后重跑 `scripts_tmp/cr_avatar_retry.py` 续传 + 哥国机构站死链 5）
 - 清单：`output/_id_audit/cr_avatar_final_missing.json`
 
 ### 4. 收尾验证
