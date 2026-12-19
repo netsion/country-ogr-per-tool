@@ -1,0 +1,237 @@
+{
+  "org_id": "AZ-MEDIA-002",
+  "wikidata_qid": "Q343446",
+  "basic_info": {
+    "name_original": "İctimai Televiziya",
+    "name_zh": "阿塞拜疆公共电视台",
+    "name_en": "İctimai Television",
+    "aliases": [
+      "ITV",
+      "Ictimai Television",
+      "İctimai TV",
+      "İctimai Televiziya",
+      "İctimai Televiziya və Radio Yayımları Şirkəti"
+    ],
+    "org_type": "MEDIA",
+    "org_subtype": "broadcaster",
+    "country_iso3": "AZE",
+    "hq_country_iso3": "AZE",
+    "founded_date": "2005-08-29",
+    "website": "https://itv.az/"
+  },
+  "social_accounts": [
+    {
+      "platform": "facebook",
+      "account_name": "ictimai.tv",
+      "url": "https://www.facebook.com/ictimai.tv/",
+      "source": 6,
+      "source_note": "official İTV YouTube channel description + wikidata"
+    },
+    {
+      "platform": "youtube",
+      "account_name": "ictimaitvofficial",
+      "url": "https://www.youtube.com/channel/UCCYhaH52lUEmfUjX-_OBAHg",
+      "source": 9,
+      "source_note": "official İCTİMAİ TV channel (@ictimaitvofficial), verified via broadcaster's own video description"
+    },
+    {
+      "platform": "instagram",
+      "account_name": "ictimaitv.official",
+      "url": "https://www.instagram.com/ictimaitv.official/",
+      "source": 8,
+      "source_note": "official İTV YouTube channel description"
+    },
+    {
+      "platform": "telegram",
+      "account_name": "tvictimai",
+      "url": "https://t.me/tvictimai",
+      "source": 19,
+      "source_note": "official İTV YouTube channel description (Teleqram)"
+    },
+    {
+      "platform": "whatsapp",
+      "account_name": "0029Va8QgvE5fM5Yy1EyAy0K",
+      "url": "https://whatsapp.com/channel/0029Va8QgvE5fM5Yy1EyAy0K",
+      "source": 20,
+      "source_note": "official İTV WhatsApp channel, listed in broadcaster's own video description (channel ID used as account_name)"
+    }
+  ],
+  "digital_assets": [
+    {
+      "name": "İTV网络直播门户",
+      "url": "https://live.itv.az/",
+      "description": "İTV电视频道的官方在线直播页面，官网页脚「Canlı（直播）」按钮指向该地址。",
+      "source": "itv.az官方前端代码（main.js）中硬编码链接"
+    },
+    {
+      "name": "İTV电视HLS直播流",
+      "url": "https://stream.itv.az/live/itvstream/playlist.m3u8",
+      "description": "İTV主频道的官方HLS在线直播流地址，用于官网及客户端播放。",
+      "source": "itv.az官方前端代码（main.js）中硬编码链接"
+    },
+    {
+      "name": "İctimai Radio广播直播流",
+      "url": "https://stream.itv.az/rtmp:/radio/playlist.m3u8",
+      "description": "İTV旗下公共广播电台İctimai Radio的官方在线直播流地址。",
+      "source": "itv.az官方前端代码（main.js）中硬编码链接"
+    },
+    {
+      "name": "İCTİMAİ TV官方移动应用",
+      "url": "https://play.google.com/store/apps/details?id=az.safaroff.ictimaitv",
+      "description": "阿塞拜疆公共电视台官方移动应用（Google Play），提供新闻与节目点播、直播等功能。",
+      "source": "Google Play应用商店页面（标注为Official mobile application of the Public Television）"
+    }
+  ],
+  "key_people": [
+    {
+      "person_id": "AZ-PERSON-000036",
+      "name": "巴拉基希·卡西莫夫 (Balakişi Qasımov)",
+      "title": "台长 (Baş direktor)",
+      "title_description": "即总干事（Director General），负责协调公共广播机构的创作与经营活动，对整体播出组织工作负总责，由广播委员会选举产生、任期4年并经总统批准",
+      "description": "自2018年6月1日起担任İTV台长；2026年5月25日经广播委员会8名成员一致投票再次当选，开启新的4年任期。此前历任台长为İsmayıl Ömərov（2005-2013）与Cəmil Quliyev（2013-2018）。"
+    },
+    {
+      "person_id": "AZ-PERSON-000347",
+      "name": "泰穆尔·卡里姆利 (Teymur Kərimli)",
+      "title": "广播委员会主席 (Yayım Şurasının sədri)",
+      "title_description": "主持9人广播委员会（İTV最高治理机构）的工作",
+      "description": "学者（院士）出身；2023年7月经公开投票一致当选İTV广播委员会主席，任期至2029年，接替此前的委员会领导层（该职位此前曾长期由Cahangir Məmmədli担任）。现任名单经itv.az官方页面（api.itv.az）核实。"
+    }
+  ],
+  "departments": [
+    {
+      "name": "广播委员会 (Yayım Şurası)",
+      "dept_id": "AZ-MEDIA-002-DEPT-001",
+      "head": "泰穆尔·卡里姆利 (Teymur Kərimli)",
+      "description": "İTV的9人最高治理机构：成员由工会、青年组织、新闻委员会、企业家组织、宗教团体、妇女团体、创作组织和体育联合会等社会各界产生并经总统批准；负责选举台长并监督其编辑方针的独立性。",
+      "parent_dept_id": null
+    },
+    {
+      "name": "公共广播电台 (İctimai Radio)",
+      "dept_id": "AZ-MEDIA-002-DEPT-002",
+      "head": null,
+      "description": "与İTV同属一法人的公共广播电台，2006年1月10日开播；官网提供在线直播入口，与İTV电视频道构成公司完整的电视+广播公共广播体系。",
+      "parent_dept_id": null
+    }
+  ],
+  "recent_events": [
+    {
+      "date": "2026-05-25",
+      "title": "巴拉基希·卡西莫夫再次当选İTV台长",
+      "description": "İctimai Televiziya və Radio Yayımları Şirkəti广播委员会举行会议，经8名成员一致投票，时任台长巴拉基希·卡西莫夫再次当选公司台长（Baş direktor）；台长由广播委员会选举产生、任期4年。卡西莫夫自2018年6月1日起执掌İTV，Xalqqazeti、Report.az、Pressklub等多家媒体当日报道。",
+      "impact": "İTV管理层保持连续性，现有编辑方针与经营策略预计延续；其「广播委员会选举台长」的治理架构再次得到确认。",
+      "source": "https://xalqqazeti.az/az/sosial-heyat/264988-balakisi-qasimov-itv-yeniden-bas"
+    },
+    {
+      "date": "2026-03-06",
+      "title": "İTV宣布JIVA代表阿塞拜疆参加2026年欧洲歌唱大赛",
+      "description": "İTV于2026年3月6日宣布女歌手JIVA将代表阿塞拜疆参加5月在维也纳举行的第70届欧洲歌唱大赛；该决定公布后引发部分舆论批评，İTV于3月11日公开发声为选拔方式辩护。",
+      "impact": "İTV作为国家公共广播机构继续承担欧歌赛参赛组织职能，欧洲歌唱大赛仍是其最具国际影响力的年度项目。",
+      "source": "https://www.eurovision.com/stories/jiva-will-sing-for-azerbaijan-vienna-2026/"
+    },
+    {
+      "date": "2025-12-15",
+      "title": "İTV启动2026年欧洲歌唱大赛内部选拔",
+      "description": "İTV于2025年12月15日宣布，阿塞拜疆2026年欧洲歌唱大赛的参赛歌手与歌曲将通过内部选拔产生，不再举办公开海选；2026年3月6日公布入选歌手JIVA。",
+      "impact": "延续İTV近年的内部选拔模式，参赛人选决策权集中于台内音乐团队与台管理层。",
+      "source": "https://eurovisionfun.com/en/2025/12/azerbaijan-opens-the-door-to-eurovision-2026-itv-begins-internal-selection/"
+    },
+    {
+      "date": "2025-08-29",
+      "title": "İTV开播20周年并启动20周年纪念播出季",
+      "description": "İTV迎来开播20周年，自2025年8月29日起以20周年纪念季阵容开启新一播出季，推出新节目并改版栏目；10月20日起早间旗舰栏目《Sabahın xeyir, Azərbaycan!》启用新演播室。",
+      "impact": "İTV借周年节点强化其公共媒体品牌与本土收视市场地位。",
+      "source": "https://az.wikipedia.org/wiki/İctimai_TV"
+    },
+    {
+      "date": "2026-03-29",
+      "title": "假面竞猜综艺《Maska》第二季在İTV开播",
+      "description": "基于韩国MBC《Masked Singer》模式授权的阿塞拜疆版《Maska》第二季于2026年3月29日在İTV开播（首季于2023年12月至2024年2月播出），5月31日收官；歌手Ilkin Dovlatov以「Qırat」面具夺冠。",
+      "impact": "大型授权综艺模式继续成为İTV周末黄金档的核心收视产品。",
+      "source": "https://www.youtube.com/watch?v=LN44pW6bY9c"
+    }
+  ],
+  "related_entities": [
+    {
+      "org_id": "AZ-GOV-001",
+      "org_name": "阿塞拜疆总统 (President of the Republic of Azerbaijan)",
+      "org_type": "GOV",
+      "org_description": "阿塞拜疆国家元首；İTV依据2004年1月《公共电视与广播法》及2004年11月5日总统令设立",
+      "relationship_type": "regulated_by"
+    },
+    {
+      "org_id": "AZ-MEDIA-001",
+      "org_name": "阿塞拜疆电视台 (Azerbaijan Television and Radio Broadcasting (AzTV))",
+      "org_type": "MEDIA",
+      "org_description": "阿塞拜疆国家电视台；İTV设立时接收了原国家电视二台（AzTV 2）及国家广播一台的全部资产与设备",
+      "relationship_type": "affiliated"
+    },
+    {
+      "org_id": null,
+      "org_name": "国家电视与广播委员会 (Milli Televiziya və Radio Şurası)",
+      "org_type": "GOV",
+      "org_description": "阿塞拜疆广播监管机构，2005年8月22日向İTV颁发电视广播许可",
+      "relationship_type": "regulator"
+    },
+    {
+      "org_id": null,
+      "org_name": "欧洲广播联盟 (European Broadcasting Union)",
+      "org_type": "INTL",
+      "org_description": "欧洲公共广播机构联合组织；İTV于2007年7月5日加入，从而获得参与欧洲歌唱大赛等联合转播与制作活动的资格",
+      "relationship_type": "member_of"
+    }
+  ],
+  "core_business": "阿塞拜疆公共电视台（İTV）是阿塞拜疆的公共电视广播机构，2005年8月29日正式开播，是该国首家独立于国家电视台的公共广播媒体。公司依据2004年1月《公共电视与广播法》及2004年11月5日总统令设立，接管原国家电视二台资产；治理机构为9人广播委员会，成员经总统批准，台长由委员会选举并经总统批准、任期4年。İTV全天24小时向全国播出，节目以阿塞拜疆语为主（约占80%），内容涵盖新闻（İTV Xəbər）、时政、综艺、影视、体育与大型娱乐节目（如《Səs Azərbaycan》（The Voice阿塞拜疆版）与《Maska》（Masked Singer阿塞拜疆版）等）；通过Azerspace-1与Eutelsat Hotbird卫星、地面及有线电视网络覆盖全国，2022年1月28日起经Azerspace-1卫星以高清（HD）格式播出。经费主要来自广告收入与国家拨款（法定的收视费条款至今未实施）。旗下公共广播电台İctimai Radio于2006年1月10日开播。总部位于巴库市谢里夫扎德街241号（邮编AZ1012），官网itv.az并提供在线直播与官方移动应用。",
+  "industries": [
+    "broadcasting"
+  ],
+  "apec_stance": "阿塞拜疆不是APEC成员（APEC现有21个成员经济体，南高加索国家均未加入），İTV不存在任何APEC框架下的立场、活动或参与记录。本次检索实际验证的国际框架为：İTV系欧洲广播联盟（EBU）成员，2007年7月5日加入（英语与阿塞拜疆语维基百科交叉一致），并以此身份自2008年起参与欧洲歌唱大赛、于2012年在巴库主办该赛事；截至本次检索，未发现İTV与APEC有任何关联。",
+  "profile": {
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/4/43/%C4%B0ctimai_TV_%282021%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "local_path": "minio-store/default/popular-org-profile/az/AZ-MEDIA-002.png",
+    "minio_path": "default/popular-org-profile/az/AZ-MEDIA-002.png"
+  },
+  "collection_meta": {
+    "collection_date": "2026-12-14",
+    "phase": "phase3_enriched",
+    "data_sources": [
+      "wikidata",
+      "wikipedia_en",
+      "wikipedia_az",
+      "official_website",
+      "official_api_api_itv_az",
+      "youtube_official_channel",
+      "news_media_az",
+      "eurovision_official_site",
+      "google_play"
+    ],
+    "quotes": [
+      {
+        "title": "İctimai Television - Wikipedia (EN)",
+        "url": "https://en.wikipedia.org/wiki/İctimai_Television"
+      },
+      {
+        "title": "İctimai TV - Vikipediya (AZ)",
+        "url": "https://az.wikipedia.org/wiki/İctimai_TV"
+      },
+      {
+        "title": "İTV official website - Yayım şurası (Broadcasting Council)",
+        "url": "https://itv.az/about/yayim"
+      },
+      {
+        "title": "Balakişi Qasımov İTV-yə yenidən baş direktor təyin olunub - Xalqqazeti (25.05.2026)",
+        "url": "https://xalqqazeti.az/az/sosial-heyat/264988-balakisi-qasimov-itv-yeniden-bas"
+      },
+      {
+        "title": "JIVA will sing for Azerbaijan in Vienna - Eurovision.tv (06.03.2026)",
+        "url": "https://www.eurovision.com/stories/jiva-will-sing-for-azerbaijan-vienna-2026/"
+      },
+      {
+        "title": "Azerbaijan Opens the Door to Eurovision 2026: İTV Begins Internal Selection - EurovisionFun (15.12.2025)",
+        "url": "https://eurovisionfun.com/en/2025/12/azerbaijan-opens-the-door-to-eurovision-2026-itv-begins-internal-selection/"
+      }
+    ],
+    "completeness_score": 87,
+    "notes": "Phase3 enrichment (2026-12-16): leadership cross-verified (DG Balakişi Qasımov re-elected 2026-05-25 via xalqqazeti/report.az/pressklub; Council chair Teymur Kərimli via official api.itv.az + July 2023 press). Socials and digital assets from broadcaster's own YouTube description and itv.az front-end/official API. oxu.az and report.az pages blocked by Cloudflare challenge (source_blocked_cloudflare) — alternative sources used; no bypass attempted. org_subtype corrected digital_media->broadcaster; founded_date refined to broadcast launch 2005-08-29; wikidata_qid moved to top level; name_zh converted to simplified Chinese."
+  }
+}
