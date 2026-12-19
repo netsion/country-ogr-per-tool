@@ -1,0 +1,810 @@
+{
+  "phase": "P4_person_enrichment",
+  "started_at": "2026-12-19T11:34:00",
+  "last_updated": "2026-12-19T22:46:06",
+  "concurrency": 4,
+  "completed": [
+    {
+      "org_id": "ZA-PERSON-000002",
+      "score": 100
+    },
+    {
+      "org_id": "ZA-PERSON-000003",
+      "score": 84
+    },
+    {
+      "org_id": "ZA-PERSON-000004",
+      "score": 91
+    },
+    {
+      "org_id": "ZA-PERSON-000001",
+      "score": 95
+    },
+    {
+      "org_id": "ZA-PERSON-000010",
+      "score": 94
+    },
+    {
+      "org_id": "ZA-PERSON-000012",
+      "score": 95
+    },
+    {
+      "org_id": "ZA-PERSON-000014",
+      "score": 95
+    },
+    {
+      "org_id": "ZA-PERSON-000011",
+      "score": 96
+    },
+    {
+      "org_id": "ZA-PERSON-000007",
+      "score": 93
+    },
+    {
+      "org_id": "ZA-PERSON-000009",
+      "score": 88
+    },
+    {
+      "org_id": "ZA-PERSON-000008",
+      "score": 96
+    },
+    {
+      "org_id": "ZA-PERSON-000013",
+      "score": 96
+    },
+    {
+      "org_id": "ZA-PERSON-000016",
+      "score": 94
+    },
+    {
+      "org_id": "ZA-PERSON-000015",
+      "score": 93
+    },
+    {
+      "org_id": "ZA-PERSON-000019",
+      "score": 94
+    },
+    {
+      "org_id": "ZA-PERSON-000020",
+      "score": 95
+    },
+    {
+      "org_id": "ZA-PERSON-000018",
+      "score": 88
+    },
+    {
+      "org_id": "ZA-PERSON-000017",
+      "score": 93
+    },
+    {
+      "org_id": "ZA-PERSON-000021",
+      "score": 94
+    },
+    {
+      "org_id": "ZA-PERSON-000023",
+      "score": 94
+    },
+    {
+      "org_id": "ZA-PERSON-000022",
+      "score": 91
+    },
+    {
+      "org_id": "ZA-PERSON-000024",
+      "score": 96
+    },
+    {
+      "org_id": "ZA-PERSON-000026",
+      "score": 95
+    },
+    {
+      "org_id": "ZA-PERSON-000028",
+      "score": 86
+    },
+    {
+      "org_id": "ZA-PERSON-000025",
+      "score": 86
+    },
+    {
+      "org_id": "ZA-PERSON-000029",
+      "score": 90
+    },
+    {
+      "org_id": "ZA-PERSON-000027",
+      "score": 96
+    },
+    {
+      "org_id": "ZA-PERSON-000032",
+      "score": 78
+    },
+    {
+      "org_id": "ZA-PERSON-000031",
+      "score": 94
+    },
+    {
+      "org_id": "ZA-PERSON-000030",
+      "score": 99
+    },
+    {
+      "org_id": "ZA-PERSON-000040",
+      "score": 95
+    },
+    {
+      "org_id": "ZA-PERSON-000041",
+      "score": 90
+    },
+    {
+      "org_id": "ZA-PERSON-000042",
+      "score": 96
+    },
+    {
+      "org_id": "ZA-PERSON-000055",
+      "score": 85
+    },
+    {
+      "org_id": "ZA-PERSON-000043",
+      "score": 91
+    },
+    {
+      "org_id": "ZA-PERSON-000066",
+      "score": 91
+    },
+    {
+      "org_id": "ZA-PERSON-000048",
+      "score": 84
+    },
+    {
+      "org_id": "ZA-PERSON-000065",
+      "score": 98
+    },
+    {
+      "org_id": "ZA-PERSON-000069",
+      "score": 81
+    },
+    {
+      "org_id": "ZA-PERSON-000064",
+      "score": 95
+    },
+    {
+      "org_id": "ZA-PERSON-000071",
+      "score": 86
+    },
+    {
+      "org_id": "ZA-PERSON-000073",
+      "score": 83
+    },
+    {
+      "org_id": "ZA-PERSON-000070",
+      "score": 93
+    },
+    {
+      "org_id": "ZA-PERSON-000072",
+      "score": 94
+    },
+    {
+      "org_id": "ZA-PERSON-000076",
+      "score": 100
+    },
+    {
+      "org_id": "ZA-PERSON-000078",
+      "score": 88
+    },
+    {
+      "org_id": "ZA-PERSON-000075",
+      "score": 94
+    },
+    {
+      "org_id": "ZA-PERSON-000084",
+      "score": 90
+    },
+    {
+      "org_id": "ZA-PERSON-000091",
+      "score": 74
+    },
+    {
+      "org_id": "ZA-PERSON-000089",
+      "score": 77
+    },
+    {
+      "org_id": "ZA-PERSON-000086",
+      "score": 86
+    },
+    {
+      "org_id": "ZA-PERSON-000088",
+      "score": 90
+    },
+    {
+      "org_id": "ZA-PERSON-000095",
+      "score": 80
+    },
+    {
+      "org_id": "ZA-PERSON-000099",
+      "score": 86
+    },
+    {
+      "org_id": "ZA-PERSON-000100",
+      "score": 91
+    },
+    {
+      "org_id": "ZA-PERSON-000103",
+      "score": 99
+    },
+    {
+      "org_id": "ZA-PERSON-000107",
+      "score": 90
+    },
+    {
+      "org_id": "ZA-PERSON-000105",
+      "score": 90
+    },
+    {
+      "org_id": "ZA-PERSON-000110",
+      "score": 94
+    },
+    {
+      "org_id": "ZA-PERSON-000108",
+      "score": 84
+    },
+    {
+      "org_id": "ZA-PERSON-000113",
+      "score": 95
+    },
+    {
+      "org_id": "ZA-PERSON-000112",
+      "score": 98
+    },
+    {
+      "org_id": "ZA-PERSON-000148",
+      "score": 79
+    },
+    {
+      "org_id": "ZA-PERSON-000171",
+      "score": 95
+    },
+    {
+      "org_id": "ZA-PERSON-000187",
+      "score": 78
+    },
+    {
+      "org_id": "ZA-PERSON-000175",
+      "score": 83
+    },
+    {
+      "org_id": "ZA-PERSON-000200",
+      "score": 70
+    },
+    {
+      "org_id": "ZA-PERSON-000194",
+      "score": 86
+    },
+    {
+      "org_id": "ZA-PERSON-000218",
+      "score": 83
+    },
+    {
+      "org_id": "ZA-PERSON-000217",
+      "score": 78
+    },
+    {
+      "org_id": "ZA-PERSON-000219",
+      "score": 84
+    },
+    {
+      "org_id": "ZA-PERSON-000231",
+      "score": 67
+    },
+    {
+      "org_id": "ZA-PERSON-000220",
+      "score": 86
+    },
+    {
+      "org_id": "ZA-PERSON-000230",
+      "score": 80
+    },
+    {
+      "org_id": "ZA-PERSON-000265",
+      "score": 84
+    },
+    {
+      "org_id": "ZA-PERSON-000275",
+      "score": 78
+    },
+    {
+      "org_id": "ZA-PERSON-000240",
+      "score": 83
+    },
+    {
+      "org_id": "ZA-PERSON-000335",
+      "score": 72
+    },
+    {
+      "org_id": "ZA-PERSON-000289",
+      "score": 77
+    },
+    {
+      "org_id": "ZA-PERSON-000383",
+      "score": 84
+    },
+    {
+      "org_id": "ZA-PERSON-000382",
+      "score": 81
+    },
+    {
+      "org_id": "ZA-PERSON-000290",
+      "score": 69
+    },
+    {
+      "org_id": "ZA-PERSON-000406",
+      "score": 93
+    },
+    {
+      "org_id": "ZA-PERSON-000258",
+      "score": 79
+    },
+    {
+      "org_id": "ZA-PERSON-000376",
+      "score": 79
+    },
+    {
+      "org_id": "ZA-PERSON-000420",
+      "score": 88
+    },
+    {
+      "org_id": "ZA-PERSON-000442",
+      "score": 85
+    },
+    {
+      "org_id": "ZA-PERSON-000417",
+      "score": 88
+    },
+    {
+      "org_id": "ZA-PERSON-000447",
+      "score": 93
+    },
+    {
+      "org_id": "ZA-PERSON-000037",
+      "score": 81
+    },
+    {
+      "org_id": "ZA-PERSON-000446",
+      "score": 81
+    },
+    {
+      "org_id": "ZA-PERSON-000077",
+      "score": 83
+    },
+    {
+      "org_id": "ZA-PERSON-000101",
+      "score": 78
+    },
+    {
+      "org_id": "ZA-PERSON-000102",
+      "score": 78
+    },
+    {
+      "org_id": "ZA-PERSON-000111",
+      "score": 79
+    },
+    {
+      "org_id": "ZA-PERSON-000124",
+      "score": 78
+    },
+    {
+      "org_id": "ZA-PERSON-000136",
+      "score": 81
+    },
+    {
+      "org_id": "ZA-PERSON-000137",
+      "score": 84
+    },
+    {
+      "org_id": "ZA-PERSON-000138",
+      "score": 69
+    },
+    {
+      "org_id": "ZA-PERSON-000140",
+      "score": 63
+    },
+    {
+      "org_id": "ZA-PERSON-000241",
+      "score": 78
+    },
+    {
+      "org_id": "ZA-PERSON-000253",
+      "score": 69
+    },
+    {
+      "org_id": "ZA-PERSON-000259",
+      "score": 77
+    },
+    {
+      "org_id": "ZA-PERSON-000278",
+      "score": 64
+    },
+    {
+      "org_id": "ZA-PERSON-000281",
+      "score": 91
+    },
+    {
+      "org_id": "ZA-PERSON-000280",
+      "score": 74
+    },
+    {
+      "org_id": "ZA-PERSON-000364",
+      "score": 72
+    },
+    {
+      "org_id": "ZA-PERSON-000324",
+      "score": 74
+    },
+    {
+      "org_id": "ZA-PERSON-000374",
+      "score": 85
+    },
+    {
+      "org_id": "ZA-PERSON-000390",
+      "score": 75
+    },
+    {
+      "org_id": "ZA-PERSON-000400",
+      "score": 88
+    },
+    {
+      "org_id": "ZA-PERSON-000412",
+      "score": 83
+    },
+    {
+      "org_id": "ZA-PERSON-000414",
+      "score": 78
+    },
+    {
+      "org_id": "ZA-PERSON-000416",
+      "score": 80
+    },
+    {
+      "org_id": "ZA-PERSON-000005",
+      "score": 93
+    },
+    {
+      "org_id": "ZA-PERSON-000419",
+      "score": 70
+    },
+    {
+      "org_id": "ZA-PERSON-000432",
+      "score": 88
+    },
+    {
+      "org_id": "ZA-PERSON-000033",
+      "score": 90
+    },
+    {
+      "org_id": "ZA-PERSON-000034",
+      "score": 84
+    },
+    {
+      "org_id": "ZA-PERSON-000035",
+      "score": 86
+    },
+    {
+      "org_id": "ZA-PERSON-000038",
+      "score": 77
+    },
+    {
+      "org_id": "ZA-PERSON-000039",
+      "score": 78
+    },
+    {
+      "org_id": "ZA-PERSON-000047",
+      "score": 88
+    },
+    {
+      "org_id": "ZA-PERSON-000045",
+      "score": 98
+    },
+    {
+      "org_id": "ZA-PERSON-000049",
+      "score": 80
+    },
+    {
+      "org_id": "ZA-PERSON-000056",
+      "score": 80
+    },
+    {
+      "org_id": "ZA-PERSON-000051",
+      "score": 88
+    },
+    {
+      "org_id": "ZA-PERSON-000054",
+      "score": 90
+    },
+    {
+      "org_id": "ZA-PERSON-000431",
+      "score": 88
+    },
+    {
+      "org_id": "ZA-PERSON-000067",
+      "score": 79
+    },
+    {
+      "org_id": "ZA-PERSON-000426",
+      "score": 89
+    },
+    {
+      "org_id": "ZA-PERSON-000135",
+      "score": 81
+    },
+    {
+      "org_id": "ZA-PERSON-000418",
+      "score": 96
+    },
+    {
+      "org_id": "ZA-PERSON-000057",
+      "score": 86
+    },
+    {
+      "org_id": "ZA-PERSON-000058",
+      "score": 81
+    },
+    {
+      "org_id": "ZA-PERSON-000059",
+      "score": 86
+    },
+    {
+      "org_id": "ZA-PERSON-000060",
+      "score": 79
+    },
+    {
+      "org_id": "ZA-PERSON-000061",
+      "score": 86
+    },
+    {
+      "org_id": "ZA-PERSON-000063",
+      "score": 80
+    },
+    {
+      "org_id": "ZA-PERSON-000062",
+      "score": 73
+    },
+    {
+      "org_id": "ZA-PERSON-000079",
+      "score": 79
+    },
+    {
+      "org_id": "ZA-PERSON-000121",
+      "score": 74
+    },
+    {
+      "org_id": "ZA-PERSON-000116",
+      "score": 81
+    },
+    {
+      "org_id": "ZA-PERSON-000115",
+      "score": 94
+    },
+    {
+      "org_id": "ZA-PERSON-000090",
+      "score": 60
+    },
+    {
+      "org_id": "ZA-PERSON-000127",
+      "score": 80
+    },
+    {
+      "org_id": "ZA-PERSON-000114",
+      "score": 86
+    },
+    {
+      "org_id": "ZA-PERSON-000141",
+      "score": 85
+    },
+    {
+      "org_id": "ZA-PERSON-000172",
+      "score": 83
+    },
+    {
+      "org_id": "ZA-PERSON-000142",
+      "score": 73
+    },
+    {
+      "org_id": "ZA-PERSON-000164",
+      "score": 74
+    },
+    {
+      "org_id": "ZA-PERSON-000126",
+      "score": 93
+    },
+    {
+      "org_id": "ZA-PERSON-000154",
+      "score": 80
+    },
+    {
+      "org_id": "ZA-PERSON-000183",
+      "score": 88
+    },
+    {
+      "org_id": "ZA-PERSON-000181",
+      "score": 84
+    },
+    {
+      "org_id": "ZA-PERSON-000186",
+      "score": 86
+    },
+    {
+      "org_id": "ZA-PERSON-000185",
+      "score": 83
+    },
+    {
+      "org_id": "ZA-PERSON-000249",
+      "score": 95
+    },
+    {
+      "org_id": "ZA-PERSON-000245",
+      "score": 81
+    },
+    {
+      "org_id": "ZA-PERSON-000251",
+      "score": 89
+    },
+    {
+      "org_id": "ZA-PERSON-000270",
+      "score": 88
+    },
+    {
+      "org_id": "ZA-PERSON-000271",
+      "score": 77
+    },
+    {
+      "org_id": "ZA-PERSON-000273",
+      "score": 77
+    },
+    {
+      "org_id": "ZA-PERSON-000288",
+      "score": 75
+    },
+    {
+      "org_id": "ZA-PERSON-000292",
+      "score": 94
+    },
+    {
+      "org_id": "ZA-PERSON-000291",
+      "score": 85
+    },
+    {
+      "org_id": "ZA-PERSON-000298",
+      "score": 84
+    },
+    {
+      "org_id": "ZA-PERSON-000294",
+      "score": 78
+    },
+    {
+      "org_id": "ZA-PERSON-000318",
+      "score": 94
+    },
+    {
+      "org_id": "ZA-PERSON-000329",
+      "score": 79
+    },
+    {
+      "org_id": "ZA-PERSON-000303",
+      "score": 95
+    },
+    {
+      "org_id": "ZA-PERSON-000299",
+      "score": 88
+    },
+    {
+      "org_id": "ZA-PERSON-000300",
+      "score": 89
+    },
+    {
+      "org_id": "ZA-PERSON-000360",
+      "score": 80
+    },
+    {
+      "org_id": "ZA-PERSON-000361",
+      "score": 81
+    },
+    {
+      "org_id": "ZA-PERSON-000336",
+      "score": 100
+    },
+    {
+      "org_id": "ZA-PERSON-000341",
+      "score": 89
+    },
+    {
+      "org_id": "ZA-PERSON-000368",
+      "score": 89
+    },
+    {
+      "org_id": "ZA-PERSON-000369",
+      "score": 84
+    },
+    {
+      "org_id": "ZA-PERSON-000365",
+      "score": 93
+    },
+    {
+      "org_id": "ZA-PERSON-000370",
+      "score": 94
+    },
+    {
+      "org_id": "ZA-PERSON-000371",
+      "score": 80
+    },
+    {
+      "org_id": "ZA-PERSON-000378",
+      "score": 83
+    },
+    {
+      "org_id": "ZA-PERSON-000380",
+      "score": 88
+    },
+    {
+      "org_id": "ZA-PERSON-000387",
+      "score": 83
+    },
+    {
+      "org_id": "ZA-PERSON-000381",
+      "score": 84
+    },
+    {
+      "org_id": "ZA-PERSON-000388",
+      "score": 72
+    },
+    {
+      "org_id": "ZA-PERSON-000394",
+      "score": 91
+    },
+    {
+      "org_id": "ZA-PERSON-000403",
+      "score": 93
+    },
+    {
+      "org_id": "ZA-PERSON-000372",
+      "score": 98
+    },
+    {
+      "org_id": "ZA-PERSON-000398",
+      "score": 96
+    },
+    {
+      "org_id": "ZA-PERSON-000434",
+      "score": 77
+    },
+    {
+      "org_id": "ZA-PERSON-000428",
+      "score": 86
+    },
+    {
+      "org_id": "ZA-PERSON-000439",
+      "score": 81
+    },
+    {
+      "org_id": "ZA-PERSON-000435",
+      "score": 73
+    },
+    {
+      "org_id": "ZA-PERSON-000443",
+      "score": 88
+    },
+    {
+      "org_id": "ZA-PERSON-000189",
+      "score": 88
+    }
+  ],
+  "remaining": [],
+  "current": [],
+  "failed": [],
+  "retries": {
+    "ZA-PERSON-000065": 1,
+    "ZA-PERSON-000067": 1,
+    "ZA-PERSON-000418": 1,
+    "ZA-PERSON-000426": 1,
+    "ZA-PERSON-000135": 1,
+    "ZA-PERSON-000431": 1,
+    "ZA-PERSON-000294": 1,
+    "ZA-PERSON-000372": 1,
+    "ZA-PERSON-000189": 1
+  }
+}

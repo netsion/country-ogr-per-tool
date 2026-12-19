@@ -104,7 +104,7 @@ SCHEMAS = load_schemas()
 ORG_TOP_FIELDS = set(SCHEMAS.get("org", {}).get("properties", {}).keys())
 PERSON_TOP_FIELDS = set(SCHEMAS.get("person", {}).get("properties", {}).keys())
 # Legacy compatibility keys tolerated on person files (present in older data, not in schema)
-PERSON_TOP_STRICT_ALLOW = PERSON_TOP_FIELDS | {'org_ids', 'name_ko'}
+PERSON_TOP_STRICT_ALLOW = PERSON_TOP_FIELDS | {'org_ids', 'name_ko', 'name_local'}
 
 # Nested-array field whitelists (from rules handbook; strict mode flags anything else)
 # note: key_people.name_en is an accepted supplementary convention in org key_people entries

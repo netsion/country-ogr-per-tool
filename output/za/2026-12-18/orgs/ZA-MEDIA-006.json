@@ -1,0 +1,293 @@
+{
+  "org_id": "ZA-MEDIA-006",
+  "wikidata_qid": "Q2909223",
+  "basic_info": {
+    "name_original": "News24",
+    "name_zh": "News24 (南非)",
+    "name_en": "News24",
+    "aliases": [
+      "news24.com",
+      "SNL24"
+    ],
+    "org_type": "MEDIA",
+    "org_subtype": "digital_media",
+    "country_iso3": "ZAF",
+    "hq_country_iso3": "ZAF",
+    "founded_date": "1998-10-01",
+    "website": "https://www.news24.com/"
+  },
+  "social_accounts": [
+    {
+      "platform": "twitter",
+      "account_name": "News24",
+      "url": "https://twitter.com/News24",
+      "source": 3,
+      "source_note": "wikidata（phase2骨架继承）"
+    },
+    {
+      "platform": "facebook",
+      "account_name": "News24",
+      "url": "https://facebook.com/news24",
+      "source": 6,
+      "source_note": "wikidata（phase2骨架继承）"
+    }
+  ],
+  "digital_assets": [
+    {
+      "name": "News24 官方新闻网站",
+      "url": "https://www.news24.com/",
+      "description": "News24 核心数字资产，非洲最大的订阅制新闻网站；据其援引 Google Analytics，2025年6月月活跃用户约660万。提供新闻、政治、商业、体育、生活方式与娱乐等内容，突发新闻免费、深度内容付费。",
+      "source": "https://en.wikipedia.org/wiki/News24_(website)"
+    },
+    {
+      "name": "SecureDrop 匿名报料系统",
+      "url": "news24.securedrop.tor.onion",
+      "description": "2024年11月5日上线的吹哨人保护系统（自由新闻基金会管理的开源项目），信源须经 Tor 浏览器以洋葱站点匿名提交加密文件与信息，匿名性设计「连记者本人也无法获知」。一般报料邮箱为 tips@24.com。",
+      "source": "https://www.news24.com/tips/"
+    }
+  ],
+  "key_people": [
+    {
+      "person_id": "ZA-PERSON-000281",
+      "name": "阿德里安·巴松 (Adriaan Basson)",
+      "title": "主编 (Editor-in-chief)",
+      "title_description": "现任主编，自2016年4月起执掌 News24 编辑团队，2025-2026年在任",
+      "description": "资深调查记者，常驻开普敦，每周撰写时政专栏并多次著书；官网联络页列其为主编（读者查询第一联系人，邮箱 adriaan@24.com）。"
+    },
+    {
+      "person_id": "ZA-PERSON-000282",
+      "name": "本·维尔琼 (Ben Viljoen)",
+      "title": "出版人 (Publisher)",
+      "title_description": "Media24 英语媒体/SNL24 出版人，负责 News24 的运营管理",
+      "description": "Media24 官网 SNL24 团队页列其为出版人（Publisher: English Media），维基百科词条将其列为 News24 出版人。"
+    },
+    {
+      "person_id": "ZA-PERSON-000283",
+      "name": "艾哈迈德·阿雷夫 (Ahmed Areff)",
+      "title": "副主编 (Deputy Editor)",
+      "title_description": "News24 编辑部二号职位",
+      "description": "官网联络页列其为副主编（Deputy Editor，邮箱 ahmed.areff@media24.com）。"
+    },
+    {
+      "person_id": "ZA-PERSON-000284",
+      "name": "姆波·拉博里费 (Mpho Raborife)",
+      "title": "执行编辑 (Managing Editor)",
+      "title_description": "编辑部日常管理负责人",
+      "description": "官网联络页列其为执行编辑（Managing Editor，邮箱 mpho.raborife@24.com）。"
+    },
+    {
+      "person_id": "ZA-PERSON-000285",
+      "name": "彼得·杜托伊特 (Pieter du Toit)",
+      "title": "助理编辑（调查报道）(Assistant editor: Investigations)",
+      "title_description": "分管调查报道条线",
+      "description": "官网联络页列其为助理编辑（调查报道），负责深度调查新闻（邮箱 pdutoit@24.com）。"
+    },
+    {
+      "person_id": "ZA-PERSON-000286",
+      "name": "凯尔·考恩 (Kyle Cowan)",
+      "title": "调查记者 (Investigative journalist)",
+      "title_description": "调查报道团队核心成员",
+      "description": "2025年6月获标准银行 Sikuvile 新闻奖最高荣誉；长期负责 GuptaLeaks（古普塔邮件门）系列调查及 Babita Deokaran 遇害案追踪报道。"
+    },
+    {
+      "person_id": "ZA-PERSON-000287",
+      "name": "海伦娜·瓦瑟曼 (Helena Wasserman)",
+      "title": "商业主编 (Business editor)",
+      "title_description": "商业新闻条线负责人",
+      "description": "官网联络页列其为商业主编（Business editor，邮箱 helena@24.com）。"
+    }
+  ],
+  "departments": [
+    {
+      "name": "编辑部 (Newsroom)",
+      "dept_id": null,
+      "head": "阿德里安·巴松 (Adriaan Basson)",
+      "description": "由主编领导的核心新闻编辑室，拥有逾100名记者，常驻开普敦（Media24中心总部）、约翰内斯堡、比勒陀利亚、德班和伊丽莎白港五地，下设政治、突发新闻、观点等条线。",
+      "parent_dept_id": null
+    },
+    {
+      "name": "调查报道组 (Investigations)",
+      "dept_id": null,
+      "head": "彼得·杜托伊特 (Pieter du Toit)",
+      "description": "负责深度调查报道，运营 SecureDrop 匿名报料渠道与调查报料邮箱 tips@24.com；代表作为 GuptaLeaks 古普塔邮件门系列报道及吹哨人 Babita Deokaran 遇害案追踪。",
+      "parent_dept_id": null
+    },
+    {
+      "name": "虚假信息核查台 (Disinformation Desk)",
+      "dept_id": null,
+      "head": null,
+      "description": "2025年2月27日启动的全职事实核查团队，专注 debunk 假新闻与打击虚假信息（记者安德鲁·汤普森 Andrew Thompson 等参与）；公共编辑乔治·克拉森（George Claassen）同期撰文说明设立缘由。",
+      "parent_dept_id": null
+    },
+    {
+      "name": "商业新闻部 (Business desk)",
+      "dept_id": null,
+      "head": "海伦娜·瓦瑟曼 (Helena Wasserman)",
+      "description": "负责商业、公司与经济新闻报道。",
+      "parent_dept_id": null
+    },
+    {
+      "name": "体育新闻部 (Sport desk)",
+      "dept_id": null,
+      "head": "劳埃德·伯纳德 (Lloyd Burnard)",
+      "description": "负责体育新闻报道。",
+      "parent_dept_id": null
+    },
+    {
+      "name": "观点评论部 (Opinion desk)",
+      "dept_id": null,
+      "head": "凡妮莎·班顿 (Vanessa Banton)",
+      "description": "负责专栏、评论与读者来信（投稿邮箱 opinions@news24.com）。",
+      "parent_dept_id": null
+    }
+  ],
+  "recent_events": [
+    {
+      "date": "2024-10-31",
+      "title": "竞争当局放行，Media24 全面推进重组",
+      "description": "南非竞争当局批准 Media24 出售 On the Dot 发行业务及社区报纸组合，集团随即推进关闭 Beeld、Rapport、City Press、Daily Sun 纸质版的重组计划，资源向数字业务倾斜。",
+      "impact": "News24 作为集团数字旗舰与最大订阅制新闻平台，在 Media24 数字化转型中的核心地位得到巩固（依据 News24 报道及 Wikipedia 词条交叉印证）。",
+      "source": "https://www.news24.com/business/companies/media24-given-the-green-light-to-sell-distribution-business-community-newspapers-20241031/"
+    },
+    {
+      "date": "2024-11-05",
+      "title": "上线 SecureDrop 匿名报料系统保护吹哨人",
+      "description": "News24 宣布采用自由新闻基金会开源的 SecureDrop 系统，信源可经 Tor 网络匿名提交加密文件，被称为「改变游戏规则」的吹哨人保护技术。",
+      "impact": "显著增强调查报道的信源安全能力，与其 GuptaLeaks 等重磅调查的品牌定位形成配套。",
+      "source": "https://www.news24.com/opinions/reader-hub/news24-launches-game-changing-new-tech-to-protect-whistleblowers-20241105"
+    },
+    {
+      "date": "2025-02-27",
+      "title": "推出全职「虚假信息核查台」",
+      "description": "News24 宣布设立全职 Disinformation Desk，强化事实核查与打假日趋严重的虚假信息；2025年12月10日该核查台发布年度复盘文章。",
+      "impact": "成为南非主流媒体中较早设置专职事实核查架构的机构，支撑其「最受信任新闻品牌」定位。",
+      "source": "https://www.news24.com/opinions/reader-hub/but-is-it-true-news24-launches-full-time-disinformation-desk-to-debunk-fake-news-20250227"
+    },
+    {
+      "date": "2025-06-28",
+      "title": "成为2025标准银行 Sikuvile 新闻奖最大赢家",
+      "description": "News24 在2025年标准银行 Sikuvile 新闻奖中表现最佳，调查记者凯尔·考恩（Kyle Cowan）夺得最高荣誉。",
+      "impact": "印证其调查报道实力获行业认可。",
+      "source": "https://www.news24.com/southafrica/good-news/news24-wins-big-at-standard-bank-sikuvile-journalism-awards-20250628-1306/"
+    },
+    {
+      "date": "2026-02-27",
+      "title": "Media24 启动关闭 City Press 的员工磋商",
+      "description": "Media24 确认就关闭旗舰英语周报 City Press 启动员工磋商；2024年底集团已停印 Beeld、Rapport、Daily Sun、Volksblad 的纸质版。News24 订阅体系此前已整合 City Press、YOU、DRUM、True Love 等品牌的内容。",
+      "impact": "集团进一步收缩纸媒、聚焦数字平台，News24 作为内容分发枢纽的地位进一步凸显（依据 News24 与 Business Day 报道交叉印证）。",
+      "source": "https://www.news24.com/business/companies/media24-launches-staff-consultation-on-plans-to-close-city-press-20260227-0563"
+    },
+    {
+      "date": "2026-07-04",
+      "title": "2026 Sikuvile 新闻奖再获三项大奖",
+      "description": "News24 在2026年标准银行 Sikuvile 新闻奖中 scoop 三项大奖，再度跻身最大赢家之列。",
+      "impact": "连续两年在南非最重要的新闻奖项中表现突出，巩固行业头部地位。",
+      "source": "https://www.news24.com/southafrica/news/news24-dominates-at-sikuvile-awards-scooping-three-awards-20260704-0519/"
+    }
+  ],
+  "related_entities": [
+    {
+      "org_id": "ZA-MEDIA-003",
+      "org_name": "Media24 (Media24)",
+      "org_type": "MEDIA",
+      "org_description": "南非大型媒体集团，Naspers 子公司，总部开普敦 Media24 中心；News24 的直接所有者。",
+      "relationship_type": "parent_org"
+    },
+    {
+      "org_id": "ZA-CORP-001",
+      "org_name": "纳斯帕斯 (Naspers)",
+      "org_type": "CORPORATION",
+      "org_description": "南非跨国传媒与科技集团，1998年10月创办 News24（时任 CEO 科斯·贝克尔 Koos Bekker 主导互联网战略）。",
+      "relationship_type": "parent_org"
+    },
+    {
+      "org_id": null,
+      "org_name": "Netwerk24 (Netwerk24)",
+      "org_type": "MEDIA",
+      "org_description": "Media24 旗下阿非利卡语数字新闻订阅平台，与 News24 互为姊妹平台。",
+      "relationship_type": "sibling"
+    },
+    {
+      "org_id": null,
+      "org_name": "Daily Sun (Daily Sun)",
+      "org_type": "MEDIA",
+      "org_description": "Media24 旗下英语大众小报，News24 的姊妹报纸；纸质版于2024年底停印。",
+      "relationship_type": "sibling"
+    },
+    {
+      "org_id": null,
+      "org_name": "City Press (City Press)",
+      "org_type": "MEDIA",
+      "org_description": "Media24 旗下英语周报，其新闻内容纳入 News24 订阅服务；2026年2月 Media24 启动关闭该报的员工磋商。",
+      "relationship_type": "sibling"
+    },
+    {
+      "org_id": null,
+      "org_name": "Takealot (Takealot)",
+      "org_type": "CORPORATION",
+      "org_description": "Naspers 旗下南非头部电商平台；2025年7月起其 TakealotMORE 订阅捆绑赠送 News24 订阅。",
+      "relationship_type": "partner"
+    }
+  ],
+  "core_business": "News24 是南非最大的英语数字新闻平台（在线报纸），由 Media24 所有（Media24 为纳斯帕斯 Naspers 子公司），1998年10月由 Naspers 在互联网战略下创办，总部位于开普敦 Media24 中心，在约翰内斯堡、比勒陀利亚、德班和伊丽莎白港设有分支，拥有逾100名记者。核心业务为数字新闻内容的订阅制经营：2020年8月8日推出付费数字订阅（突发新闻免费，调查报道、观点与分析付费），2024年1月付费订户突破10万，2025年6月报告订户超过11万；据其援引 Google Analytics，2025年6月月活用户约660万，为南非流量最大的新闻网站，主要竞争对手包括 IOL、TimesLIVE、Daily Maverick、The Citizen、EWN、BusinessTech、SABC News 等。内容覆盖新闻、政治、商业、体育、生活方式与娱乐，并作为 Media24 英语品牌（City Press、YOU、DRUM、True Love）的数字内容枢纽；2020年改版上线订阅与邮件产品体系，2020年重新引入经 Coral 系统审核的读者评论。经营转型方面，随 Media24 重组（2024年10月获准关闭多家报纸纸质版、出售发行资产），集团资源持续向 News24 为核心的数字业务集中；2025年7月起 Takealot 的 TakealotMORE 订阅捆绑赠送 News24 订阅。调查报道为其旗舰产品线：GuptaLeaks 古普塔邮件门系列报道、吹哨人 Babita Deokaran 遇害案追踪等，2024年11月上线 SecureDrop 匿名报料系统；2025年2月设立全职虚假信息核查台。路透新闻研究所《数字新闻报告》连续七年（2018-2025）将其评为南非最受信任新闻品牌，2023年获 WAN-IFRA 数字媒体非洲奖「最佳新闻网站」，2025与2026年连续在标准银行 Sikuvile 新闻奖中成为最大赢家之一。",
+  "industries": [
+    "broadcasting"
+  ],
+  "apec_stance": "南非不是APEC成员（APEC现有21个成员经济体，非洲国家均未加入），因此 News24 不存在任何APEC相关的立场表态或议程。其实际国际联系限于全球新闻行业组织与研究机构（均为本次搜索核实）：路透新闻研究所（英国）《数字新闻报告》连续七年（2018-2025）将 News24 评为南非最受信任的新闻品牌；世界报业与新闻出版商协会（WAN-IFRA）2023年数字媒体非洲奖授予其「最佳新闻网站」；其调查报道使用的 SecureDrop 为自由新闻基金会（Freedom of the Press Foundation，美国）管理的开源项目。南非参与的国际经济合作框架（BRICS、G20 等）仅为其报道议题，与该媒体自身的国际合作无直接关联。",
+  "profile": {
+    "source_url": "https://upload.wikimedia.org/wikipedia/en/3/39/News24_Homepage.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "local_path": "minio-store/default/popular-org-profile/za/ZA-MEDIA-006.png",
+    "minio_path": "default/popular-org-profile/za/ZA-MEDIA-006.png"
+  },
+  "collection_meta": {
+    "collection_date": "2026-12-18",
+    "phase": "phase3_enriched",
+    "data_sources": [
+      "wikidata",
+      "wikipedia",
+      "official_website",
+      "news_search",
+      "media_awards_coverage"
+    ],
+    "completeness_score": 93,
+    "quotes": [
+      {
+        "title": "News24 (website) - Wikipedia（官网信息框：所有者 Media24、出版人 Ben Viljoen、主编 Adriaan Basson、1998年10月创刊、付费订阅数据）",
+        "url": "https://en.wikipedia.org/wiki/News24_(website)"
+      },
+      {
+        "title": "Confidential anonymous tips - News24（官方报料页：SecureDrop 洋葱站点 news24.securedrop.tor.onion、tips@24.com、开普敦与约翰内斯堡办公地址）",
+        "url": "https://www.news24.com/tips/"
+      },
+      {
+        "title": "News24 contact us（官方联络页：主编 Adriaan Basson、副主编 Ahmed Areff、调查助理编辑 Pieter du Toit、商业主编 Helena Wasserman 等现任编辑架构）",
+        "url": "https://news24.com/news24/About/contact-us-20200715-1177"
+      },
+      {
+        "title": "News24 launches 'game-changing' new tech to protect whistleblowers（2024-11-05 上线 SecureDrop）",
+        "url": "https://www.news24.com/opinions/reader-hub/news24-launches-game-changing-new-tech-to-protect-whistleblowers-20241105"
+      },
+      {
+        "title": "But is it true? News24 launches full-time disinformation desk to debunk fake news（2025-02-27 设立虚假信息核查台）",
+        "url": "https://www.news24.com/opinions/reader-hub/but-is-it-true-news24-launches-full-time-disinformation-desk-to-debunk-fake-news-20250227"
+      },
+      {
+        "title": "News24 wins big at Standard Bank Sikuvile Journalism Awards（2025-06-28，Kyle Cowan 获最高荣誉）",
+        "url": "https://www.news24.com/southafrica/good-news/news24-wins-big-at-standard-bank-sikuvile-journalism-awards-20250628-1306/"
+      },
+      {
+        "title": "News24 dominates at Sikuvile Awards, scooping three awards（2026-07-04）",
+        "url": "https://www.news24.com/southafrica/news/news24-dominates-at-sikuvile-awards-scooping-three-awards-20260704-0519/"
+      },
+      {
+        "title": "Media24 launches staff consultation on plans to close City Press（2026-02-27）",
+        "url": "https://www.news24.com/business/companies/media24-launches-staff-consultation-on-plans-to-close-city-press-20260227-0563"
+      },
+      {
+        "title": "Adriaan Basson - News24（作者页：editor-in-chief of News24，常驻开普敦，2026-12-09 仍在更新）",
+        "url": "https://www.news24.com/author/adriaan-basson/"
+      }
+    ],
+    "notes": "P3 enriched 2026-12-19: Wikipedia(EN) + 官网首页/tips页/联络页 + 2025-2026英语新闻多源交叉验证；确认现任主编 Adriaan Basson、出版人 Ben Viljoen、编辑部条线架构、SecureDrop、虚假信息核查台、Sikuvile 奖项、Media24 重组与 City Press 关闭磋商等"
+  }
+}
