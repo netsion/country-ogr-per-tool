@@ -23,9 +23,10 @@
 - 1 个骨架降级：引用置空 1 处、registry deprecated 1、备份至 `output/_id_audit/skeleton_downgrade_backup/az/`
 
 ### 4. 头像
-- 300 张采集期已在盘，本轮慢速配方补下 **106 张**（98 直连 + 8 og:image）
-- **当前 336/430（78%）**；剩余 88 张中 71 张 Wikimedia（当日累计下载量触发 429，60 分钟冷却二轮进行中，完成后补终数）
-- 清单：`output/_id_audit/az_avatar_missing.json`
+- 300 张采集期已在盘；三轮慢速配方补下共 **114 张**（换代理后两轮 115+117，含孤儿文件对账回收 67——被中断的后台任务已下载但 JSON 引用未更新，全部补挂）
+- **最终 414/430（96%）**、死路径 2（源文件已消失）
+- 剩余 14 张：AZ 本地站点死链（kapitalbank/report.az/vhp.az 等页面型源）+ 少量 Wikimedia 429 尾巴（重跑 `scripts_tmp/az_avatar_retry.py` 自动续传）
+- 清单：`output/_id_audit/az_avatar_final_missing.json`
 
 ### 5. 重复 QID
 - 4 组（法里德·盖伊博夫部长、沙欣·巴吉罗夫海关主席、达格贝伊·伊斯马伊洛夫 AZERTAC 副董、马廷·艾努拉耶夫 AIH 执行主席——均为转写变体双重收录）：保留信息更全档案，另一档 QID 置空并备注指向主档
